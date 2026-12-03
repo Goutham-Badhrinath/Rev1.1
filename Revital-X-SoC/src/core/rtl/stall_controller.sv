@@ -43,7 +43,7 @@ module stall_controller (
 
     // A request starts only while idle.
     // for one cycle so the completed result and its controls advance together.
-    assign mul_start = mul_req && !M_busy && !M_over && !rst;
+    assign mul_start = mul_req && !M_busy && !M_over && !lsu_busy && !rst;
 
     always_ff @(posedge clk) begin
         if (rst)

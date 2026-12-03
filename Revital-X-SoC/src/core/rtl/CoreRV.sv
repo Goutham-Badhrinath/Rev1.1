@@ -165,7 +165,7 @@ logic [31:0] trap_pc;
 logic mret_s1;
 logic take_mret;
 
-assign take_irq    = irq_req && !m_stall && !load_hazard && !redirect_flush_d;
+assign take_irq    = irq_req && !m_stall && !load_hazard && !redirect_flush_d && !branch_flush && !Jump;
 assign trap_enter  = take_irq;
 assign trap_is_irq = 1'b1;
 assign trap_cause  = irq_id_o;
