@@ -1,0 +1,181 @@
+- Starting Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702
+- V3Options.cpp:2322: Current working directory (CWD) is C:\Users\storm\Downloads\new\Rev1.1\Revital-X-SoC
+- Verilator.cpp:703:  Option --verilate: Start Verilation
+- V3File.cpp:229:        --check-times failed: no input sim_build_core_boot/Vcore_boot_mem_tb__verFiles.dat
+- V3ParseImp.cpp:383: parseFile: verilated_std_waiver
+- V3PreShell.cpp:90:  Preprocessing C:/msys64/clang64/share/verilator\include\verilated_std_waiver.vlt
+- V3PreShell.cpp:143:     Reading C:/msys64/clang64/share/verilator\include\verilated_std_waiver.vlt
+- V3ParseImp.cpp:499: Lexing C:/msys64/clang64/share/verilator\include\verilated_std_waiver.vlt
+- V3ParseImp.cpp:383: parseFile: verilated_std
+- V3PreShell.cpp:90:  Preprocessing C:/msys64/clang64/share/verilator\include\verilated_std.sv
+- V3PreShell.cpp:143:     Reading C:/msys64/clang64/share/verilator\include\verilated_std.sv
+- V3ParseImp.cpp:499: Lexing C:/msys64/clang64/share/verilator\include\verilated_std.sv
+- V3ParseImp.cpp:383: parseFile: alu
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/alu.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\alu.sv
+- V3ParseImp.cpp:455: Writing all preprocessed output to sim_build_core_boot/Vcore_boot_mem_tb__inputs.vpp
+- V3ParseImp.cpp:499: Lexing src/core/rtl/alu.sv
+- V3ParseImp.cpp:383: parseFile: alu_in1_mux
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/alu_in1_mux.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\alu_in1_mux.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/alu_in1_mux.sv
+- V3ParseImp.cpp:383: parseFile: alu_in2_mux
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/alu_in2_mux.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\alu_in2_mux.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/alu_in2_mux.sv
+- V3ParseImp.cpp:383: parseFile: alu_mul_csr_mux
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/alu_mul_csr_mux.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\alu_mul_csr_mux.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/alu_mul_csr_mux.sv
+- V3ParseImp.cpp:383: parseFile: Control_Unit
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/Control_Unit.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\Control_Unit.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/Control_Unit.sv
+- V3ParseImp.cpp:383: parseFile: CoreRV
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/CoreRV.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\CoreRV.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/CoreRV.sv
+- V3ParseImp.cpp:383: parseFile: csr_register_file
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/csr_register_file.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\csr_register_file.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/csr_register_file.sv
+- V3ParseImp.cpp:383: parseFile: csr_unit
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/csr_unit.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\csr_unit.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/csr_unit.sv
+- V3ParseImp.cpp:383: parseFile: data_ram
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/data_ram.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\data_ram.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/data_ram.sv
+- V3ParseImp.cpp:383: parseFile: dp_ram
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/dp_ram.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\dp_ram.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/dp_ram.sv
+- V3ParseImp.cpp:383: parseFile: immediate_generator
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/immediate_generator.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\immediate_generator.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/immediate_generator.sv
+- V3ParseImp.cpp:383: parseFile: instr_ram
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/instr_ram.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\instr_ram.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/instr_ram.sv
+- V3ParseImp.cpp:383: parseFile: interrupt_controller
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/interrupt_controller.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\interrupt_controller.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/interrupt_controller.sv
+- V3ParseImp.cpp:383: parseFile: LSU_RVX
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/LSU_RVX.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\LSU_RVX.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/LSU_RVX.sv
+- V3ParseImp.cpp:383: parseFile: Memory_Ctrl
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/Memory_Ctrl.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\Memory_Ctrl.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/Memory_Ctrl.sv
+- V3ParseImp.cpp:383: parseFile: memtoreg_mux
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/memtoreg_mux.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\memtoreg_mux.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/memtoreg_mux.sv
+- V3ParseImp.cpp:383: parseFile: pc_mux
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/pc_mux.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\pc_mux.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/pc_mux.sv
+- V3ParseImp.cpp:383: parseFile: Pipelined_M
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/Pipelined_M.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\Pipelined_M.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/Pipelined_M.sv
+- V3ParseImp.cpp:383: parseFile: register_file
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/register_file.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\register_file.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/register_file.sv
+- V3ParseImp.cpp:383: parseFile: sp_ram
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/sp_ram.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\sp_ram.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/sp_ram.sv
+- V3ParseImp.cpp:383: parseFile: Stage1
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/Stage1.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\Stage1.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/Stage1.sv
+- V3ParseImp.cpp:383: parseFile: Stage2
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/Stage2.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\Stage2.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/Stage2.sv
+- V3ParseImp.cpp:383: parseFile: stall_controller
+- V3PreShell.cpp:90:  Preprocessing src/core/rtl/stall_controller.sv
+- V3PreShell.cpp:143:     Reading src/core/rtl\stall_controller.sv
+- V3ParseImp.cpp:499: Lexing src/core/rtl/stall_controller.sv
+- V3ParseImp.cpp:383: parseFile: core_boot_mem_tb
+- V3PreShell.cpp:90:  Preprocessing src/tb/core_boot_mem_tb.sv
+- V3PreShell.cpp:143:     Reading src/tb\core_boot_mem_tb.sv
+- V3ParseImp.cpp:499: Lexing src/tb/core_boot_mem_tb.sv
+- V3LinkCells.cpp:485:Link --top-module: MODULE 0x25876ee21a0 <e30212#> {bb5ai} u1=0x25876d17ce0  core_boot_mem_tb  L0 D0 [1ns]
+- V3Global.cpp:157:   Removing unused std:: package
+- V3LinkLevel.cpp:42: modSortByLevel()
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_002_cellsort.tree
+- V3LinkDot.cpp:6353: linkDotPrimary:
+- V3LinkJump.cpp:612: linkJump:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_007_linkjump.tree
+- V3LinkInc.cpp:487:  linkIncrements:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_008_linkinc.tree
+- V3Param.cpp:3496:   param:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_009_param.tree
+- V3LinkDot.cpp:6359: linkDotParamed:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_010_linkdotparam.tree
+- V3Dead.cpp:611:     deadifyModules:
+- V3Width.cpp:10211:  width:
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x25876f799c0 <e164353#> {v619ar} @dt=this@(w64)  logic kwd=logic range=[63:0]
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x25876edfd60 <e446623#> {v57ab} @dt=this@(sw64)  logic kwd=logic range=[63:0]
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x258767f4ad0 <e92> {d53aw} @dt=this@(G/w1)  logic [GENERIC] kwd=logic
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x258767ef410 <e108> {d53bt} @dt=this@(G/w1)  bit [GENERIC] kwd=bit
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x25876f783d0 <e164375#> {v623ar} @dt=this@(w64)  logic kwd=logic range=[63:0]
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x25876ee00a0 <e446681#> {v79ab} @dt=this@(sw64)  logic kwd=logic range=[63:0]
+-arning-suppressed-WIDTHTRUNC: src/core/rtl\Stage1.sv:111:25: Operator ASSIGN expects 8 bits on the Assign RHS, but Assign RHS's SHIFTR generates 32 bits....
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x2587724b440 <e444693#> {p15am} @dt=this@(w1)  logic kwd=logic
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x258767ef410 <e108> {d53bt} @dt=this@(G/w1)  bit [GENERIC] kwd=bit
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x2587724a190 <e444765#> {p18am} @dt=this@(w32)  logic kwd=logic range=[31:0]
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x2587683ac90 <e1353> {e11at} @dt=this@(G/w32)  bit [GENERIC] kwd=bit range=[31:0]
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x25877248ba0 <e444776#> {p20am} @dt=this@(w1)  logic kwd=logic
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x258767ef410 <e108> {d53bt} @dt=this@(G/w1)  bit [GENERIC] kwd=bit
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x2587724bac0 <e444784#> {p21am} @dt=this@(w4)  logic kwd=logic range=[3:0]
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x2587683afd0 <e1374> {e16an} @dt=this@(G/w4)  bit [GENERIC] kwd=bit range=[3:0]
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x25876edd730 <e446279#> {v21at} @dt=this@(sw32)  logic kwd=logic range=[31:0]
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x25877028f90 <e453381#> {z51af} @dt=this@(w32)  logic kwd=logic range=[31:0]
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x25876edec50 <e446287#> {v22at} @dt=this@(sw32)  logic kwd=logic range=[31:0]
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x25877027f50 <e453389#> {z51af} @dt=this@(w32)  logic kwd=logic range=[31:0]
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x25876ede5d0 <e446295#> {v23at} @dt=this@(sw32)  logic kwd=logic range=[31:0]
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x25877025920 <e453306#> {z43af} @dt=this@(w32)  logic kwd=logic range=[31:0]
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x258770b5800 <e455575#> {j19am} @dt=this@(w32)  logic kwd=logic range=[31:0]
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x258767ef410 <e108> {d53bt} @dt=this@(G/w1)  bit [GENERIC] kwd=bit
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x258770b65d0 <e455578#> {j20am} @dt=this@(w1)  logic kwd=logic
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x258767ef410 <e108> {d53bt} @dt=this@(G/w1)  bit [GENERIC] kwd=bit
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x258770b4890 <e455581#> {j21am} @dt=this@(w1)  logic kwd=logic
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x258767ef410 <e108> {d53bt} @dt=this@(G/w1)  bit [GENERIC] kwd=bit
+- V3Width.cpp:7031:       Related lo: BASICDTYPE 0x258770b66a0 <e455589#> {j24am} @dt=this@(w32)  logic kwd=logic range=[31:0]
+- V3Width.cpp:7032:       Related hi: BASICDTYPE 0x258767ef410 <e108> {d53bt} @dt=this@(G/w1)  bit [GENERIC] kwd=bit
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_014_width.tree
+- V3WidthCommit.cpp:556:widthCommit:
+- V3Const.cpp:4792:   constifyAllLive:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_016_const.tree
+- V3Undriven.cpp:780: undrivenAll:
+- V3AssertNfa.cpp:3045:assertNfaAll:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_017_assertnfa.tree
+- V3AssertPre.cpp:1624:assertPreAll:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_018_assertpre.tree
+- V3Assert.cpp:1190:  assertAll:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_019_assert.tree
+- V3LinkLevel.cpp:163:wrapTop:
+- V3Const.cpp:4759:   constifyAllLint:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_021_const.tree
+- V3SplitVar.cpp:1395:splitVariable:
+- V3Inst.cpp:954:     dearrayAll:
+- V3LinkDot.cpp:6365: linkDotArrayed:
+- V3Fork.cpp:739:     makeDynamicScopes:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_026_fork_dynscope.tree
+- V3Fork.cpp:745:     makeTasks:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_027_fork_tasks.tree
+- V3Begin.cpp:492:    debeginAll:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_028_begin.tree
+- V3Tristate.cpp:2364:tristateAll:
+- V3Ast.cpp:1443:     Dumping sim_build_core_boot/Vcore_boot_mem_tb_029_tristate.tree
+- V3LiftExpr.c%Error: export VERILATOR_ROOT=/clang64/share/verilator
+%Error: ulimit -s unlimited 2>/dev/null; exec /clang64/bin/verilator_bin_dbg --binary --timing --debug --sv -Wno-fatal -Wno-WIDTHTRUNC --Mdir sim_build_core_boot --top-module core_boot_mem_tb src/core/rtl/alu.sv src/core/rtl/alu_in1_mux.sv src/core/rtl/alu_in2_mux.sv src/core/rtl/alu_mul_csr_mux.sv src/core/rtl/Control_Unit.sv src/core/rtl/CoreRV.sv src/core/rtl/csr_register_file.sv src/core/rtl/csr_unit.sv src/core/rtl/data_ram.sv src/core/rtl/dp_ram.sv src/core/rtl/immediate_generator.sv src/core/rtl/instr_ram.sv src/core/rtl/interrupt_controller.sv src/core/rtl/LSU_RVX.sv src/core/rtl/Memory_Ctrl.sv src/core/rtl/memtoreg_mux.sv src/core/rtl/pc_mux.sv src/core/rtl/Pipelined_M.sv src/core/rtl/register_file.sv src/core/rtl/sp_ram.sv src/core/rtl/Stage1.sv src/core/rtl/Stage2.sv src/core/rtl/stall_controller.sv src/tb/core_boot_mem_tb.sv
+%Error: Command Failed ulimit -s unlimited 2>/dev/null; exec /clang64/bin/verilator_bin_dbg --binary --timing --debug --sv -Wno-fatal -Wno-WIDTHTRUNC --Mdir sim_build_core_boot --top-module core_boot_mem_tb src/core/rtl/alu.sv src/core/rtl/alu_in1_mux.sv src/core/rtl/alu_in2_mux.sv src/core/rtl/alu_mul_csr_mux.sv src/core/rtl/Control_Unit.sv src/core/rtl/CoreRV.sv src/core/rtl/csr_register_file.sv src/core/rtl/csr_unit.sv src/core/rtl/data_ram.sv src/core/rtl/dp_ram.sv src/core/rtl/immediate_generator.sv src/core/rtl/instr_ram.sv src/core/rtl/interrupt_controller.sv src/core/rtl/LSU_RVX.sv src/core/rtl/Memory_Ctrl.sv src/core/rtl/memtoreg_mux.sv src/core/rtl/pc_mux.sv src/core/rtl/Pipelined_M.sv src/core/rtl/register_file.sv src/core/rtl/sp_ram.sv src/core/rtl/Stage1.sv src/core/rtl/Stage2.sv src/core/rtl/stall_controller.sv src/tb/core_boot_mem_tb.sv

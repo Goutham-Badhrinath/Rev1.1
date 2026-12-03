@@ -4,7 +4,9 @@ module CoreRV #(
     parameter INSTR_ADDR = 32'h0000_0100,
     parameter DATA_ADDR = 32'h0000_0200,
     parameter EXTERNAL_ADDR = 32'h0000_0300,
-    parameter DATA_SIZE = EXTERNAL_ADDR - DATA_ADDR
+    parameter DATA_SIZE = EXTERNAL_ADDR - DATA_ADDR,
+    parameter string BOOT_INIT_FILE  = "",
+    parameter string INSTR_INIT_FILE = ""
 )(
     input  logic clk,
     input  logic rst,
@@ -153,9 +155,9 @@ logic lsu_req_issued;
 logic [31:0] csr_mie;
 logic [31:0] csr_mip;
 logic csr_mstatus_mie;
-logic irq_req;
+(* mark_debug = "true" *) logic irq_req;
 
-logic take_irq;
+(* mark_debug = "true" *) logic take_irq;
 logic trap_enter;
 logic trap_is_irq;
 logic [4:0] trap_cause;
@@ -222,7 +224,9 @@ Stage1 #(
     .INSTR_WORDS(INSTR_WORDS),
     .BOOT_WORDS(BOOT_WORDS),
     .BOOT_ADDR(BOOT_ADDR),
-    .INSTR_ADDR(INSTR_ADDR)
+    .INSTR_ADDR(INSTR_ADDR),
+    .BOOT_INIT_FILE(BOOT_INIT_FILE),
+    .INSTR_INIT_FILE(INSTR_INIT_FILE)
 ) s1(
     .clk(clk),
     .rst(rst),

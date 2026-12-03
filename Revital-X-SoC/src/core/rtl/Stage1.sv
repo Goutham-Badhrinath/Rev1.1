@@ -5,7 +5,9 @@ module Stage1 #(
     parameter INSTR_WORDS      = 256,
     parameter BOOT_WORDS       = 256,
     parameter BOOT_ADDR = 32'h0000_0000,
-    parameter INSTR_ADDR = 32'h0000_8000
+    parameter INSTR_ADDR = 32'h0000_8000,
+    parameter string BOOT_INIT_FILE  = "",
+    parameter string INSTR_INIT_FILE = ""
 )(
     input logic clk,
     input logic rst,
@@ -114,7 +116,9 @@ instr_ram #(
     .INSTR_ADDR_WIDTH(INSTR_ADDR_WIDTH),
     .BOOT_ADDR_WIDTH(BOOT_ADDR_WIDTH),
     .INSTR_WORDS(INSTR_WORDS),
-    .BOOT_WORDS(BOOT_WORDS)
+    .BOOT_WORDS(BOOT_WORDS),
+    .BOOT_INIT_FILE(BOOT_INIT_FILE),
+    .INSTR_INIT_FILE(INSTR_INIT_FILE)
 )instr_mem(
     .clk(clk),
     .en_a_i(!pc_stall),

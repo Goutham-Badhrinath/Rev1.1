@@ -1,0 +1,67 @@
+`begin_keywords "1800-2023"
+`line 1 "src/core/rtl\\immediate_generator.sv" 1
+`timescale 1ns / 1ps
+module immediate_generator (
+    input  logic [31:0] instr,
+    output logic [31:0] imm_out
+);
+
+`line 7 "src/core/rtl\\immediate_generator.sv" 0
+    logic [6:0] opcode;
+    assign opcode = instr[6:0];
+
+`line 10 "src/core/rtl\\immediate_generator.sv" 0
+    always_comb begin
+        unique case (opcode)
+
+`line 13 "src/core/rtl\\immediate_generator.sv" 0
+             
+            7'b0010011,
+            7'b0000011,
+            7'b1100111: begin
+                imm_out = {{20{instr[31]}}, instr[31:20]};
+            end
+
+`line 20 "src/core/rtl\\immediate_generator.sv" 0
+             
+            7'b0100011: begin 
+                imm_out = {{20{instr[31]}}, instr[31:25], instr[11:7]};
+            end
+            
+             
+            7'b1100011: begin
+                imm_out = {{19{instr[31]}}, instr[31], instr[7],instr[30:25], instr[11:8], 1'b0};
+            end
+
+`line 30 "src/core/rtl\\immediate_generator.sv" 0
+             
+            7'b0110111,
+            7'b0010111: begin
+                imm_out = {instr[31:12], 12'b0}; 
+            end
+
+`line 36 "src/core/rtl\\immediate_generator.sv" 0
+             
+            7'b1101111: begin
+                imm_out = {{11{instr[31]}}, instr[31], instr[19:12],instr[20], instr[30:21], 1'b0};
+            end
+
+`line 41 "src/core/rtl\\immediate_generator.sv" 0
+             
+            7'b1110011: begin
+                imm_out = {27'd0, instr[19:15]};
+            end
+
+`line 46 "src/core/rtl\\immediate_generator.sv" 0
+            default: begin
+                imm_out = 32'd0;
+            end
+
+`line 50 "src/core/rtl\\immediate_generator.sv" 0
+        endcase
+    end
+
+`line 53 "src/core/rtl\\immediate_generator.sv" 0
+endmodule
+
+`line 55 "src/core/rtl\\immediate_generator.sv" 0

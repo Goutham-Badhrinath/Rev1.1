@@ -1,0 +1,51 @@
+`begin_keywords "1800-2023"
+`line 1 "src/core/rtl\\register_file.sv" 1
+`timescale 1ns/1ps
+module register_file (
+    input  logic        clk, rst,           
+    input  logic [4:0]  rs1, rs2, rd,       
+    input  logic [31:0] rd_value,           
+    input  logic        regwrite,           
+    output logic [31:0] rs1_value,          
+    output logic [31:0] rs2_value           
+);
+
+`line 11 "src/core/rtl\\register_file.sv" 0
+     
+
+`line 13 "src/core/rtl\\register_file.sv" 0
+    logic [31:0] regfile [31:0];
+
+
+`line 16 "src/core/rtl\\register_file.sv" 0
+     
+    
+    always_ff @(posedge clk) begin
+        if (rst) begin
+            for (int i = 0; i < 32; i++)
+                regfile[i] <= 32'b0;
+        end
+        else if (regwrite && (rd != 5'd0)) begin
+             
+            regfile[rd] <= rd_value;
+        end
+    end
+
+`line 29 "src/core/rtl\\register_file.sv" 0
+  
+     
+     
+     
+     
+     
+
+`line 36 "src/core/rtl\\register_file.sv" 0
+assign rs1_value =(rs1 == 5'd0) ? 32'd0 :(regwrite && (rd != 5'd0) && (rs1 == rd)) ? rd_value : regfile[rs1];
+
+`line 38 "src/core/rtl\\register_file.sv" 0
+assign rs2_value =(rs2 == 5'd0) ? 32'd0 :(regwrite && (rd != 5'd0) && (rs2 == rd)) ? rd_value : regfile[rs2];
+
+`line 40 "src/core/rtl\\register_file.sv" 0
+endmodule  
+
+`line 42 "src/core/rtl\\register_file.sv" 0

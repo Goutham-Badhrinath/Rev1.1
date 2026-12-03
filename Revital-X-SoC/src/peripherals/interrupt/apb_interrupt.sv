@@ -33,8 +33,10 @@ module apb_interrupt
     assign PREADY  = 1'b1;
     assign PSLVERR = 1'b0;
 
-    logic [31:0] enable;
-    logic [31:0] pending;
+    // Debug visibility of the two registers decides whether a peripheral
+    // request is merely pending or is actually enabled to reach the CPU.
+    (* mark_debug = "true" *) logic [31:0] enable;
+    (* mark_debug = "true" *) logic [31:0] pending;
     logic [4:0]  claim_id, claim_id_reg;
     logic [31:0] hw_irq;
     logic has_active_int;

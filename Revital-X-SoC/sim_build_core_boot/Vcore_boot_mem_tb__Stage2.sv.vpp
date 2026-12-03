@@ -1,0 +1,175 @@
+`begin_keywords "1800-2023"
+`line 1 "src/core/rtl\\Stage2.sv" 1
+`timescale 1ns / 1ps
+module Stage2(
+    input logic clk,
+    input logic rst,
+    input logic [31:0] pc_in_2,
+    input logic [31:0] imm,
+    input logic [31:0] rs1_value,
+    input logic [31:0] rs2_value,
+    input logic [4:0] rd,
+    input logic [19:0] ctrl_s1,
+    input logic [1:0] ForwardA,
+    input logic [1:0] ForwardB,
+    input logic [31:0] Fwd_rd_value1,  
+    input logic [31:0] Fwd_rd_value2,  
+    input logic mul_start,
+
+`line 17 "src/core/rtl\\Stage2.sv" 0
+     
+    input logic [2:0] func3_csr,
+    input logic [31:0] csr_rdata,
+    input logic [11:0] csr_addr,
+    output logic [31:0] csr_wdata,
+    output logic csr_we_back,
+    output logic [11:0] csr_addr_back,
+
+`line 25 "src/core/rtl\\Stage2.sv" 0
+    output logic [31:0] exec_result,  
+    output logic [4:0] rd_out,
+    output logic [31:0] rs2_value_out,
+    output logic branch_flush,
+    output logic [8:0] ctrl_s2,
+    output logic [31:0] BranchAddr,
+    output logic [31:0] ALUResult,  
+    output logic [31:0] pc_out_s2,
+    output logic M_over,
+    output logic Jump
+);
+    logic compare_out;
+     
+    logic csr_en;
+    logic csr_we;
+    logic [31:0] csr_result;
+
+`line 42 "src/core/rtl\\Stage2.sv" 0
+    logic [31:0] alu_result;
+    logic [31:0] mul_result;
+    logic [31:0] alu_in1;
+    logic [31:0] alu_in2;
+    logic [3:0] ALUControl;
+    logic [1:0] MemtoReg;
+    logic [1:0] lsu_type;
+    logic RegWrite, ALUSrc, Lui, Branch, Mul, M_ctrl, lsu_req, lsu_we, lsu_sign_ext;
+     
+    logic [31:0] rs1_val_after, rs2_val_after;
+    assign {
+    csr_en,           
+    csr_we,           
+    RegWrite,         
+    MemtoReg,         
+    ALUSrc,           
+    Lui,              
+    ALUControl,       
+    Jump,             
+    Branch,           
+    Mul,              
+    M_ctrl,           
+    lsu_req,          
+    lsu_we,           
+    lsu_type,         
+    lsu_sign_ext      
+                      
+    } = ctrl_s1;
+
+`line 71 "src/core/rtl\\Stage2.sv" 0
+always_comb begin
+    case(ForwardA)
+        2'b00: rs1_val_after = rs1_value;
+        2'b01: rs1_val_after = Fwd_rd_value1;
+        2'b10: rs1_val_after = Fwd_rd_value2;
+        default: rs1_val_after = rs1_value;
+    endcase
+    case(ForwardB)
+        2'b00: rs2_val_after = rs2_value;
+        2'b01: rs2_val_after = Fwd_rd_value1;
+        2'b10: rs2_val_after = Fwd_rd_value2;
+        default: rs2_val_after = rs2_value;
+    endcase
+end
+
+`line 86 "src/core/rtl\\Stage2.sv" 0
+alu_in1_mux mux1 (
+    .rs1(rs1_val_after),
+    .imm(imm),
+    .Lui(Lui),
+    .alu_in1(alu_in1)
+);
+
+`line 93 "src/core/rtl\\Stage2.sv" 0
+alu_in2_mux mux2 (
+    .rs2(rs2_val_after),
+    .imm(imm),
+    .pc(pc_in_2),
+    .Lui(Lui),
+    .ALUSrc(ALUSrc),
+    .alu_in2(alu_in2)
+);
+
+`line 102 "src/core/rtl\\Stage2.sv" 0
+alu alu (
+    .a(alu_in1),
+    .b(alu_in2),
+    .Control(ALUControl),
+    .branch(Branch),
+    .result(alu_result),
+    .compare_out(compare_out)
+);
+
+`line 111 "src/core/rtl\\Stage2.sv" 0
+csr_unit csr (
+    .csr_en(csr_en),
+    .csr_op(func3_csr),
+    .rs1_value(rs1_val_after),
+    .csr_old(csr_rdata),
+    .uimm(imm),
+    .csr_result(csr_result),
+    .csr_wdata(csr_wdata)
+);
+
+`line 121 "src/core/rtl\\Stage2.sv" 0
+Pipelined_M multi (
+    .A(rs1_val_after),
+    .B(rs2_val_after),
+    .clk(clk),
+    .rst(rst),
+    .P_32(mul_result),
+    .M_ctrl(M_ctrl),
+    .start(mul_start),
+    .M_over(M_over)
+);
+
+`line 132 "src/core/rtl\\Stage2.sv" 0
+alu_mul_csr_mux mux3 (
+    .alu_result(alu_result),
+    .mul_result(mul_result),
+    .csr_result(csr_result),
+    .Mul(Mul),
+    .csr_en(csr_en),
+    .exec_result(exec_result)
+);
+
+`line 141 "src/core/rtl\\Stage2.sv" 0
+    assign branch_flush = compare_out & Branch;
+    assign BranchAddr = Branch ? (pc_in_2 + imm) : 32'b0;
+    assign ctrl_s2 = {
+        csr_en,          
+        MemtoReg,        
+        RegWrite,        
+        lsu_req,         
+        lsu_we,          
+        lsu_type,        
+        lsu_sign_ext     
+                         
+    };
+    assign rd_out = rd;
+    assign ALUResult = alu_result;  
+    assign rs2_value_out = rs2_val_after; 
+    assign pc_out_s2 = pc_in_2;
+    
+    assign csr_we_back = csr_we;  
+    assign csr_addr_back = csr_addr;
+endmodule
+
+`line 162 "src/core/rtl\\Stage2.sv" 0

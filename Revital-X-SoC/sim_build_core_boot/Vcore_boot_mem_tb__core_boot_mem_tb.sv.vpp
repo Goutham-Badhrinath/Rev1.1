@@ -1,0 +1,96 @@
+`begin_keywords "1800-2023"
+`line 1 "src/tb\\core_boot_mem_tb.sv" 1
+`timescale 1ns/1ps
+
+`line 3 "src/tb\\core_boot_mem_tb.sv" 0
+ 
+ 
+module core_boot_mem_tb;
+  logic clk = 1'b0;
+  logic rst = 1'b1;
+  logic [31:0] data_addr, data_wdata;
+  logic data_we, data_req;
+  logic [3:0] data_be;
+
+`line 12 "src/tb\\core_boot_mem_tb.sv" 0
+  always #5 clk = ~clk;
+
+`line 14 "src/tb\\core_boot_mem_tb.sv" 0
+  CoreRV #(
+    .BOOT_ADDR       (32'h0000_0000),
+    .INSTR_ADDR      (32'h0000_0400),
+    .DATA_ADDR       (32'h0000_1000),
+    .DATA_SIZE       (32'h0000_1000),
+    .EXTERNAL_ADDR   (32'h4000_0000),
+    .BOOT_INIT_FILE  ("firmware/max30102_boot.mem"),
+    .INSTR_INIT_FILE ("firmware/max30102_main.mem")
+  ) dut (
+    .clk,
+    .rst,
+    .data_addr_o  (data_addr),
+    .data_wdata_o (data_wdata),
+    .data_we_o    (data_we),
+    .data_req_o   (data_req),
+    .data_be_o    (data_be),
+    .data_rdata_i ('0),
+    .data_gnt_i   (1'b1),
+    .data_rvalid_i(1'b0),
+    .irq_i        ('0),
+    .irq_ack_o    (),
+    .irq_id_o     ()
+  );
+
+`line 38 "src/tb\\core_boot_mem_tb.sv" 0
+   
+   
+  always @(posedge clk) begin
+    if (!rst) begin
+      assert (!$isunknown(dut.boot_mode))
+        else $fatal(1, "boot_mode became X/Z");
+      assert (!$isunknown(dut.Mem_Ctrl_PC))
+        else $fatal(1, "program counter became X/Z");
+      assert (data_req == 1'b0)
+        else $fatal(1, "Placeholder firmware unexpectedly issued bus request at PC=%h", dut.Mem_Ctrl_PC);
+    end
+  end
+
+`line 51 "src/tb\\core_boot_mem_tb.sv" 0
+  initial begin
+    #1;
+    assert (dut.s1.instr_mem.ram1.mem[0] == 32'h0000_0013)
+      else $fatal(1, "Boot image was not loaded into ram1");
+    assert (dut.s1.instr_mem.ram1.mem[255] == 32'h0000_0013)
+      else $fatal(1, "Boot image did not fill the final boot-RAM word");
+    assert (dut.s1.instr_mem.ram3.mem[0] == 32'h0000_006f)
+      else $fatal(1, "Instruction image was not loaded into ram3");
+
+`line 60 "src/tb\\core_boot_mem_tb.sv" 0
+    repeat (5) @(posedge clk);
+    rst = 1'b0;
+
+`line 63 "src/tb\\core_boot_mem_tb.sv" 0
+     
+    repeat (1200) begin
+      @(posedge clk);
+      if (!dut.boot_mode) begin
+         
+         
+         
+        repeat (12) begin
+          @(posedge clk);
+          assert (dut.boot_mode == 1'b0)
+            else $fatal(1, "Core returned to boot mode");
+          assert (dut.Mem_Ctrl_PC >= 32'h0000_0400 && dut.Mem_Ctrl_PC < 32'h0000_1000)
+            else $fatal(1, "Instruction image left instruction-RAM range; PC=%h", dut.Mem_Ctrl_PC);
+        end
+        $display("PASS: boot image loaded and CoreRV remained in instruction RAM at PC=%h", dut.Mem_Ctrl_PC);
+        $finish;
+      end
+    end
+
+`line 82 "src/tb\\core_boot_mem_tb.sv" 0
+    $fatal(1, "Timed out waiting for boot-to-instruction-RAM handoff");
+  end
+endmodule
+
+`line 86 "src/tb\\core_boot_mem_tb.sv" 0
