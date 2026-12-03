@@ -2,6 +2,8 @@
 // Solderpad Hardware License, Version 0.51, see LICENSE for details.
 // SPDX-License-Identifier: SHL-0.51
 
+`ifndef CC_PKG_SV
+`define CC_PKG_SV
 package cc_pkg;
 
   //--------------------------------------------------------------------------
@@ -155,3 +157,4 @@ package cc_pkg;
   } cdc_clear_seq_phase_e;
 
 endpackage
+`endif

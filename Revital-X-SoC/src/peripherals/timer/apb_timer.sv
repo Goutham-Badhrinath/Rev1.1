@@ -1,12 +1,11 @@
-`include "peripherals_pkg.sv" // can remove these include files while synthesis
-`include "timer.sv"
-import timer_pkg::*;
 
 module apb_timer
+  import timer_pkg::*;
 #(
     parameter APB_ADDR_WIDTH = 12,  //APB slaves are 4KB by default
     parameter TIMER_CNT = 2 // how many timers should be instantiated
 )
+  
 (
     input  logic                      HCLK,
     input  logic                      HRESETn,

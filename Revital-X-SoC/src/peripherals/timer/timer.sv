@@ -1,9 +1,9 @@
-import timer_pkg::*;
-
 module timer
+  import timer_pkg::*;
 #(
     parameter APB_ADDR_WIDTH = 12  //APB slaves are 4KB by default
 )
+  
 (
     input  logic                      HCLK,
     input  logic                      HRESETn,

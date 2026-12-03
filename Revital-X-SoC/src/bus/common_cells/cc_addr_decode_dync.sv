@@ -147,31 +147,28 @@ module cc_addr_decode_dync #(
   // check_start:        Enforces a smaller start than end address.
   // check_idx:          Enforces a valid index in the rule.
   // check_overlap:      Warns if there are overlapping address regions.
-  always_comb begin : proc_check_addr_map
+   always_comb begin : proc_check_addr_map
     if (!$isunknown(addr_map_i) && ~config_ongoing_i) begin
       for (int unsigned i = 0; i < NoRules; i++) begin
-        `ASSUME_I(check_start, Napot || addr_map_i[i].start_addr < addr_map_i[i].end_addr ||
-          addr_map_i[i].end_addr == '0,
-          $sformatf("This rule has a higher start than end address!!!\n\
-              Violating rule %d.\n\
-              Rule> IDX: %h START: %h END: %h\n\
-              #####################################################",
-              i ,addr_map_i[i].idx, addr_map_i[i].start_addr, addr_map_i[i].end_addr))
+        `ASSUME_I(check_start,
+                  Napot || addr_map_i[i].start_addr < addr_map_i[i].end_addr ||
+                  addr_map_i[i].end_addr == '0,
+                  $sformatf("Rule %0d has start > end. IDX: %h START: %h END: %h",
+                            i, addr_map_i[i].idx, addr_map_i[i].start_addr,
+                            addr_map_i[i].end_addr))
         for (int unsigned j = i + 1; j < NoRules; j++) begin
           // overlap check
-          `ASSUME_I(check_overlap, Napot ||
-                                  !((addr_map_i[j].start_addr < addr_map_i[i].end_addr) &&
-                                    (addr_map_i[j].end_addr > addr_map_i[i].start_addr)) ||
-                                  !((addr_map_i[i].end_addr == '0) &&
-                                    (addr_map_i[j].end_addr > addr_map_i[i].start_addr)) ||
-                                  !((addr_map_i[j].start_addr < addr_map_i[i].end_addr) &&
-                                    (addr_map_i[j].end_addr == '0)),
-              $sformatf("Overlapping address region found!!!\n\
-              Rule %d: IDX: %h START: %h END: %h\n\
-              Rule %d: IDX: %h START: %h END: %h\n\
-              #####################################################",
-              i, addr_map_i[i].idx, addr_map_i[i].start_addr, addr_map_i[i].end_addr,
-              j, addr_map_i[j].idx, addr_map_i[j].start_addr, addr_map_i[j].end_addr))
+          `ASSUME_I(check_overlap,
+                    Napot ||
+                    !((addr_map_i[j].start_addr < addr_map_i[i].end_addr) &&
+                      (addr_map_i[j].end_addr > addr_map_i[i].start_addr)) ||
+                    !((addr_map_i[i].end_addr == '0) &&
+                      (addr_map_i[j].end_addr > addr_map_i[i].start_addr)) ||
+                    !((addr_map_i[j].start_addr < addr_map_i[i].end_addr) &&
+                      (addr_map_i[j].end_addr == '0)),
+                    $sformatf("Overlap: Rule %0d (IDX %h START %h END %h) and Rule %0d (IDX %h START %h END %h)",
+                              i, addr_map_i[i].idx, addr_map_i[i].start_addr, addr_map_i[i].end_addr,
+                              j, addr_map_i[j].idx, addr_map_i[j].start_addr, addr_map_i[j].end_addr))
         end
       end
     end

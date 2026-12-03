@@ -1,9 +1,11 @@
-import i2c_pkg::*;
 
-module i2c_master_byte_ctrl (
+
+module i2c_master_byte_ctrl
+  import i2c_pkg::*;
+  (
 	clk, nReset, ena, clk_cnt, start, stop, read, write, ack_in, din,
 	cmd_ack, ack_out, dout, i2c_busy, i2c_al, scl_i, scl_o, scl_oen, sda_i, sda_o, sda_oen );
-
+  
 	//
 	// inputs & outputs
 	//

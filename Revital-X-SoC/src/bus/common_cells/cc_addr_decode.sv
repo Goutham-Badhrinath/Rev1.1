@@ -95,6 +95,7 @@ module cc_addr_decode #(
 
   // wraps the dynamic configuration version of the address decoder
   cc_addr_decode_dync #(
+    .NoIndices ( NoIndices ),
     .NoRules   ( NoRules   ),
     .addr_t    ( addr_t    ),
     .rule_t    ( rule_t    ),

@@ -1,10 +1,10 @@
-`include "peripherals_pkg.sv"
-import gpio_pkg::*;
 
 module apb_gpio
+   import gpio_pkg::*;
 #(
     parameter APB_ADDR_WIDTH = 12  //APB slaves are 4KB by default
 )
+ 
 (
     input  logic                      HCLK,
     input  logic                      HRESETn,

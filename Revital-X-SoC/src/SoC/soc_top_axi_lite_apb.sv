@@ -12,8 +12,9 @@ module soc_top_axi_lite_apb
   output logic       spi_flash_clk_o,
   output logic       spi_flash_csn_o,
   output logic [1:0] spi_flash_mode_o,
-  output logic [3:0] spi_flash_sdo_o,
-  input  logic [3:0] spi_flash_sdi_i,
+  output logic       spi_flash_sdo_o,
+  input  logic       spi_flash_sdi_i,
+  
 
   input  logic scl_pad_i,
   output logic scl_pad_o,
@@ -22,12 +23,13 @@ module soc_top_axi_lite_apb
   output logic sda_pad_o,
   output logic sda_padoen_o,
 
-  // MAX30102 INT is an active-low, open-drain data-ready indication.
-  input  logic max30102_int_n_i,
+  input  logic uart_rx_i,
+  output logic uart_tx_o,
 
-  output logic [7:0] periph_irq_o
+  output logic [8:0] periph_irq_o
 );
-  
+//our peripherals does not support byte enables, so we can just tie this to all 1s
+  assign pstrb_o = 4'b1111;
   AXI_LITE #(
     .AXI_ADDR_WIDTH(32),
     .AXI_DATA_WIDTH(32))
@@ -42,25 +44,28 @@ module soc_top_axi_lite_apb
     .core_axi_lite_master(core_lite_bus)
   );
 
-  addr_rule_t [4:0] addr_map;
+  addr_rule_t [5:0] addr_map;
   assign addr_map[0] = GPIO_RULE;
   assign addr_map[1] = TIMER_RULE;
   assign addr_map[2] = SPI_RULE;
   assign addr_map[3] = I2C_RULE;
-  assign addr_map[4] = INTC_RULE;
+  assign addr_map[4] = UART_RULE;
+  assign addr_map[5] = INTC_RULE;
 
   logic [31:0] paddr, pwdata;
   logic [2:0]  pprot;
-  logic [4:0]  pselx, pready, pslverr;
-  logic [4:0][31:0] prdata;
+  logic [5:0]  pselx, pready, pslverr;
+  logic [5:0][31:0] prdata;
   logic penable, pwrite;
   logic [3:0] pstrb;
 
   axi_lite_to_apb_intf #(
-    .NoApbSlaves(5),
-    .NoRules(5),
+    .NoApbSlaves(6),
+    .NoRules(6),
     .AddrWidth(32),
     .DataWidth(32),
+    .PipelineRequest (1'b1),
+    .PipelineResponse(1'b1),
     .rule_t(addr_rule_t)
   )
   i_axi_lite_to_apb (
@@ -80,15 +85,10 @@ module soc_top_axi_lite_apb
     .addr_map_i(addr_map)
   );
 
-  logic gpio_irq, i2c_irq;
-  // Explicit ILA probes for the MAX30102 interrupt path.  These aliases keep
-  // their diagnostic names through synthesis without changing the logic.
-  (* mark_debug = "true" *) logic dbg_i2c_done_irq;
-  (* mark_debug = "true" *) logic dbg_max30102_irq;
-  (* mark_debug = "true" *) logic dbg_irq_valid;
+  logic gpio_irq, i2c_irq, uart_irq;
   logic [3:0] timer_irq;
   logic [1:0] spi_events;
-  assign periph_irq_o = {timer_irq, spi_events, i2c_irq, gpio_irq};
+  assign periph_irq_o = {timer_irq, spi_events, i2c_irq, uart_irq, gpio_irq};
 
   apb_gpio i_gpio (
     .HCLK(clk),
@@ -124,32 +124,49 @@ module soc_top_axi_lite_apb
   );
 
   apb_spi_master i_spi (
-    .HCLK(clk),
-    .HRESETn(~rst),
-    .PADDR(paddr[11:0]),
-    .PWDATA(pwdata),
-    .PWRITE(pwrite),
-    .PSEL(pselx[2]),
-    .PENABLE(penable),
-    .PRDATA(prdata[2]),
-    .PREADY(pready[2]),
-    .PSLVERR(pslverr[2]),
-    .events_o(spi_events),
-    .spi_clk(spi_flash_clk_o),
-    .spi_csn0(spi_flash_csn_o),
-    .spi_csn1(),   // unused: only one flash device on this bus
-    .spi_csn2(),
-    .spi_csn3(),
-    .spi_mode(spi_flash_mode_o),
-    .spi_sdo0(spi_flash_sdo_o[0]),
-    .spi_sdo1(spi_flash_sdo_o[1]),
-    .spi_sdo2(spi_flash_sdo_o[2]),
-    .spi_sdo3(spi_flash_sdo_o[3]),
-    .spi_sdi0(spi_flash_sdi_i[0]),
-    .spi_sdi1(spi_flash_sdi_i[1]),
-    .spi_sdi2(spi_flash_sdi_i[2]),
-    .spi_sdi3(spi_flash_sdi_i[3])
+    .HCLK       (clk),
+    .HRESETn    (~rst),
+
+    // APB interface
+    .PADDR      (paddr[11:0]),
+    .PWDATA     (pwdata),
+    .PWRITE     (pwrite),
+    .PSEL       (pselx[2]),
+    .PENABLE    (penable),
+    .PRDATA     (prdata[2]),
+    .PREADY     (pready[2]),
+    .PSLVERR    (pslverr[2]),
+
+    // SPI interrupt/events
+    .events_o   (spi_events),
+
+    // SPI clock and mode
+    .spi_clk    (spi_flash_clk_o),
+    .spi_mode   (spi_flash_mode_o),
+
+    // Single-bit chip select and data output
+    .spi_csn0   (spi_flash_csn_o),
+    .spi_sdo0   (spi_flash_sdo_o),
+
+    // Single-bit data input
+    .spi_sdi0   (spi_flash_sdi_i),
+
+    // Unused chip-select outputs
+    .spi_csn1   (),
+    .spi_csn2   (),
+    .spi_csn3   (),
+
+    // Unused data outputs
+    .spi_sdo1   (),
+    .spi_sdo2   (),
+    .spi_sdo3   (),
+
+    // Unused quad data inputs: prevent floating inputs
+    .spi_sdi1   (1'b0),
+    .spi_sdi2   (1'b0),
+    .spi_sdi3   (1'b0)
   );
+
 
   apb_i2c i_i2c (
     .HCLK(clk),
@@ -171,36 +188,48 @@ module soc_top_axi_lite_apb
     .sda_padoen_o(sda_padoen_o)
   );
 
+  apb_uart_sv i_uart (
+    .CLK(clk),
+    .RSTN(~rst),
+    .PADDR(paddr[11:0]),
+    .PWDATA(pwdata),
+    .PWRITE(pwrite),
+    .PSEL(pselx[4]),
+    .PENABLE(penable),
+    .PRDATA(prdata[4]),
+    .PREADY(pready[4]),
+    .PSLVERR(pslverr[4]),
+    .rx_i(uart_rx_i),
+    .tx_o(uart_tx_o),
+    .event_o(uart_irq)
+  );
+
   logic irq_valid;
-logic spi_irq;
+  logic spi_irq;
 
-assign dbg_i2c_done_irq = i2c_irq;
-assign dbg_max30102_irq = ~max30102_int_n_i;
-assign dbg_irq_valid    = irq_valid;
+  assign spi_irq = |spi_events;
 
-assign spi_irq = |spi_events;
+  apb_interrupt i_interrupt (
+      .HCLK     (clk),
+      .HRESETn  (~rst),
+      .PADDR    (paddr[11:0]),
+      .PWDATA   (pwdata),
+      .PWRITE   (pwrite),
+      .PSEL     (pselx[5]),
+      .PENABLE  (penable),
+      .PRDATA   (prdata[5]),
+      .PREADY   (pready[5]),
+      .PSLVERR  (pslverr[5]),
 
-apb_interrupt i_interrupt (
-    .HCLK     (clk),
-    .HRESETn  (~rst),
-    .PADDR    (paddr[11:0]),
-    .PWDATA   (pwdata),
-    .PWRITE   (pwrite),
-    .PSEL     (pselx[4]),
-    .PENABLE  (penable),
-    .PRDATA   (prdata[4]),
-    .PREADY   (pready[4]),
-    .PSLVERR  (pslverr[4]),
-
-    .i2c0     (i2c_irq),
-    .i2c1     (~max30102_int_n_i),
+    .i2c    (i2c_irq),
+    // .i2c1     (1'b0),          // second I2C is not present yet
     .spi      (spi_irq),
-    .tc0      (1'b0),
-    .to0      (1'b0),
-    .tc1      (1'b0),
-    .to1      (1'b0),
-    .uart     (1'b0),          // UART is not present yet
-    .gpio     (1'b0),
+    .tc0(timer_irq[1]),
+    .to0(timer_irq[0]),
+    .tc1(timer_irq[3]),
+    .to1(timer_irq[2]),
+    .uart     (uart_irq),      // UART now integrated
+    .gpio     (gpio_irq),
 
     .irq_valid(irq_valid)
 );

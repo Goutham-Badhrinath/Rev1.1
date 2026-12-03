@@ -40,8 +40,10 @@ logic [3:0] be_2_i;
 logic [3:0] be_b_i_reg;
 logic sign_ext_b_i_reg;
 always_ff @(posedge clk) begin
+  if(en_b_i) begin
     be_b_i_reg <= be_b_i;
     sign_ext_b_i_reg <= sign_ext_b_i;
+  end
 end
 always_comb begin
   en_1_i    = 1'b0;

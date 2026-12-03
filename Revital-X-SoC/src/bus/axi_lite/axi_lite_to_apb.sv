@@ -15,50 +15,37 @@
 
 // Description: AXI4-Lite to APB4 bridge
 //
-// This module has one AXI4-Lite slave port and is capable of generating
-// APB4 requests for multiple APB4 slave modules. The address and data widths
-// of AXI4-Lite and APB4 have to be the same for both ports and are enforced over assertions.
-// The selection of the APB4 slave is handled by the `addr_decode` module from `common_cells`.
-// This module will answer with a `axi_pkg::RESP_DECERR` when a AXI4-Lite AW or AR request
-// is not in the address map of the module and `no` APB4 request is made.
+// One AXI4-Lite slave port, APB4 requests for multiple APB4 slaves.
+// Address and data widths of AXI4-Lite and APB4 must match (checked by assertions).
+// Slave selection is done by `cc_addr_decode`.
+// Answers with `axi_pkg::RESP_DECERR` when an AW or AR request is not in the address
+// map; in that case no APB request is made.
 //
-// The type of the APB4 request is required to look like:
+// apb_req_t must look like:
 //   typedef struct packed {
-//     addr_t paddr;   // same as AXI4-Lite
-//     prot_t pprot;   // same as AXI4-Lite, specification is the same
-//     logic  psel;    // each APB4 slave has its own single-bit psel
-//     logic  penable; // enable signal shows second APB4 cycle
-//     logic  pwrite;  // write enable
-//     data_t pwdata;  // write data, comes from W channel
-//     strb_t pstrb;   // write strb, comes from W channel
+//     addr_t paddr; prot_t pprot; logic psel; logic penable;
+//     logic pwrite; data_t pwdata; strb_t pstrb;
 //   } apb_req_t;
-// For every APB4 slave, the `psel` field is only asserted when the decoded address matches that
-// slave.  If `psel` is deasserted, the value of the other fields may be undefined.
-//
-// The type of the APB4 response is required to look like:
-//  typedef struct packed {
-//    logic  pready;   // slave signals that it is ready
-//    data_t prdata;   // read data, connects to R channel
-//    logic  pslverr;  // gets translated into either `axi_pkg::RESP_OK` or `axi_pkg::RESP_SLVERR`
-//  } apb_resp_t;
-// Each connected `apb_resp`, has to be connected to the corresponding port index. The module
-// routes the response depending on the `apb_req.psel` bit and `apb_req.pwrite` either to the
-// AXI4Lite B channel for writes and to the R channel for reads.
+// apb_resp_t must look like:
+//   typedef struct packed { logic pready; data_t prdata; logic pslverr; } apb_resp_t;
+// pslverr is translated to `axi_pkg::RESP_OKAY` or `axi_pkg::RESP_SLVERR`.
 
 `include "registers.svh"
+`include "typedef.svh"
+`include "assign.svh"
 
 module axi_lite_to_apb #(
-  parameter int unsigned NoApbSlaves = 32'd4,  // Number of connected APB slaves (Updated to 4)
-  parameter int unsigned NoRules     = 32'd4,  // Number of APB address rules (Updated to 4)
+  parameter int unsigned NoApbSlaves = 32'd6,  // Number of connected APB slaves
+  parameter int unsigned NoRules     = 32'd6,  // Number of APB address rules
   parameter int unsigned AddrWidth   = 32'd32, // Address width
   parameter int unsigned DataWidth   = 32'd32, // Data width
-  parameter bit PipelineRequest      = 1'b0,   // Pipeline request path
-  parameter bit PipelineResponse     = 1'b0,   // Pipeline response path
+  parameter bit PipelineRequest      = 1'b1,   // Pipeline request path
+  parameter bit PipelineResponse     = 1'b1,   // Pipeline response path
   parameter type      axi_lite_req_t = logic,  // AXI4-Lite request struct
-  parameter type     axi_lite_resp_t = logic,  // AXI4-Lite response sruct
+  parameter type     axi_lite_resp_t = logic,  // AXI4-Lite response struct
   parameter type           apb_req_t = logic,  // APB4 request struct
   parameter type          apb_resp_t = logic,  // APB4 response struct
-  parameter type              rule_t = logic   // Address Decoder rule from `common_cells`
+  parameter type              rule_t = logic   // Address decoder rule
 ) (
   input  logic                        clk_i,     // Clock
   input  logic                        rst_ni,    // Asynchronous reset active low
@@ -68,39 +55,38 @@ module axi_lite_to_apb #(
   // APB master port
   output apb_req_t  [NoApbSlaves-1:0] apb_req_o,
   input  apb_resp_t [NoApbSlaves-1:0] apb_resp_i,
-  // APB Slave Address Map
-  input  rule_t     [NoRules-1:0]      addr_map_i
+  // APB slave address map
+  input  rule_t     [NoRules-1:0]     addr_map_i
 );
-  localparam logic RD = 1'b0; // Encode index of a read request
-  localparam logic WR = 1'b1; // Encode index of a write request
+  localparam logic RD = 1'b0; // Index of a read request
+  localparam logic WR = 1'b1; // Index of a write request
   localparam int unsigned SelIdxWidth = (NoApbSlaves > 32'd1) ? $clog2(NoApbSlaves) : 32'd1;
-  typedef logic [AddrWidth-1:0]   addr_t;    // AXI4-Lite, APB4 and rule_t addr width
-  typedef logic [DataWidth-1:0]   data_t;    // AXI4-Lite and APB4 data width
-  typedef logic [DataWidth/8-1:0] strb_t;    // AXI4-Lite and APB4 strb width
-  typedef logic [SelIdxWidth-1:0] sel_idx_t; // Selection index from addr_decode
+  typedef logic [AddrWidth-1:0]   addr_t;
+  typedef logic [DataWidth-1:0]   data_t;
+  typedef logic [DataWidth/8-1:0] strb_t;
+  typedef logic [SelIdxWidth-1:0] sel_idx_t; // Selection index from cc_addr_decode
 
   typedef struct packed {
     addr_t          addr;
-    axi_pkg::prot_t prot; // prot has the exact same bit mapping in AXI4-Lite as In APB v2.0
+    axi_pkg::prot_t prot; // same bit mapping in AXI4-Lite and APB
     data_t          data;
     strb_t          strb;
     logic           write;
-  } int_req_t; // request type generated by the read and write channel, internal
+  } int_req_t; // internal request type of the read and write channel
   typedef struct packed {
     data_t          data; // read data from APB
-    axi_pkg::resp_t resp; // response bit from APB
-  } int_resp_t; // internal
+    axi_pkg::resp_t resp; // response from APB
+  } int_resp_t;
   typedef enum logic {
-    Setup  = 1'b0, // APB in Idle or Setup
-    Access = 1'b1  // APB in Access
+    Setup  = 1'b0, // APB idle or setup phase
+    Access = 1'b1  // APB access phase
   } apb_state_e;
-
 
   // Signals from AXI4-Lite slave to arbitration tree
   int_req_t [1:0] axi_req;
   logic [1:0]     axi_req_valid, axi_req_ready;
 
-  // Signals from response spill registers
+  // Signals from the response registers
   axi_pkg::resp_t axi_bresp;
   logic           axi_bresp_valid, axi_bresp_ready;
   int_resp_t      axi_rresp;
@@ -128,16 +114,17 @@ module axi_lite_to_apb #(
   };
   assign axi_req_valid[WR] = axi_lite_req_i.aw_valid & axi_lite_req_i.w_valid;
   assign axi_lite_resp_o = '{
-    aw_ready: axi_req_valid[WR] & axi_req_ready[WR],        // if AXI AW & W valid & tree gnt_o[WR]
-    w_ready:  axi_req_valid[WR] & axi_req_ready[WR],        // if AXI AW & W valid & tree gnt_o[WR]
-    b:       '{resp: axi_bresp},                            // from spill reg
-    b_valid:  axi_bresp_valid,                              // from spill reg
-    ar_ready: axi_req_valid[RD] & axi_req_ready[RD],        // if AXI AR valid and tree gnt[RD]
-    r:       '{data: axi_rresp.data, resp: axi_rresp.resp}, // from spill reg
-    r_valid:  axi_rresp_valid                               // from spill reg
+    aw_ready: axi_req_valid[WR] & axi_req_ready[WR],
+    w_ready:  axi_req_valid[WR] & axi_req_ready[WR],
+    b:       '{resp: axi_bresp},
+    b_valid:  axi_bresp_valid,
+    ar_ready: axi_req_valid[RD] & axi_req_ready[RD],
+    r:       '{data: axi_rresp.data, resp: axi_rresp.resp},
+    r_valid:  axi_rresp_valid
   };
+
   // -----------------------------------------------------------------------------------------------
-  // Arbitration between write and read plus spill register for request and response
+  // Arbitration between write and read, plus request and response registers
   // -----------------------------------------------------------------------------------------------
   int_req_t       arb_req,                           apb_req;
   logic           arb_req_valid,   arb_req_ready,   apb_req_valid,   apb_req_ready;
@@ -146,16 +133,16 @@ module axi_lite_to_apb #(
   int_resp_t      apb_rresp;
   logic           apb_rresp_valid, apb_rresp_ready;
 
-  rr_arb_tree #(
-    .NumIn    ( 32'd2     ),
-    .DataType ( int_req_t ),
-    .ExtPrio  ( 1'b0      ),
-    .AxiVldRdy( 1'b1      ),
-    .LockIn   ( 1'b1      )
+  cc_rr_arb_tree #(
+    .NumIn     ( 32'd2     ),
+    .data_t    ( int_req_t ),
+    .ExtPrio   ( 1'b0      ),
+    .AxiVldRdy ( 1'b1      ),
+    .LockIn    ( 1'b1      )
   ) i_req_arb (
     .clk_i,
     .rst_ni,
-    .flush_i ( '0            ),
+    .clr_i   ( '0            ),
     .rr_i    ( '0            ),
     .req_i   ( axi_req_valid ),
     .gnt_o   ( axi_req_ready ),
@@ -167,12 +154,13 @@ module axi_lite_to_apb #(
   );
 
   if (PipelineRequest) begin : gen_req_spill
-    spill_register #(
-      .T      ( int_req_t ),
+    cc_spill_register #(
+      .data_t ( int_req_t ),
       .Bypass ( 1'b0      )
     ) i_req_spill (
       .clk_i,
       .rst_ni,
+      .clr_i   ( 1'b0          ),
       .valid_i ( arb_req_valid ),
       .ready_o ( arb_req_ready ),
       .data_i  ( arb_req       ),
@@ -181,100 +169,98 @@ module axi_lite_to_apb #(
       .data_o  ( apb_req       )
     );
   end else begin : gen_req_ft_reg
-    fall_through_register #(
-      .T  ( int_req_t )
+    cc_fall_through_register #(
+      .data_t ( int_req_t )
     ) i_req_ft_reg (
       .clk_i,
       .rst_ni,
-      .clr_i      ( 1'b0          ),
-      .testmode_i ( 1'b0          ),
-      .valid_i    ( arb_req_valid ),
-      .ready_o    ( arb_req_ready ),
-      .data_i     ( arb_req       ),
-      .valid_o    ( apb_req_valid ),
-      .ready_i    ( apb_req_ready ),
-      .data_o     ( apb_req       )
+      .clr_i   ( 1'b0          ),
+      .valid_i ( arb_req_valid ),
+      .ready_o ( arb_req_ready ),
+      .data_i  ( arb_req       ),
+      .valid_o ( apb_req_valid ),
+      .ready_i ( apb_req_ready ),
+      .data_o  ( apb_req       )
     );
   end
 
   if (PipelineResponse) begin : gen_resp_spill
-    spill_register #(
-      .T      ( axi_pkg::resp_t ),
+    cc_spill_register #(
+      .data_t ( axi_pkg::resp_t ),
       .Bypass ( 1'b0            )
     ) i_write_resp_spill (
       .clk_i,
       .rst_ni,
-      .valid_i ( apb_wresp_valid        ),
-      .ready_o ( apb_wresp_ready        ),
-      .data_i  ( apb_wresp              ),
-      .valid_o ( axi_bresp_valid        ),
-      .ready_i ( axi_lite_req_i.b_ready ),
-      .data_o  ( axi_bresp              )
+      .clr_i   ( 1'b0                    ),
+      .valid_i ( apb_wresp_valid         ),
+      .ready_o ( apb_wresp_ready         ),
+      .data_i  ( apb_wresp               ),
+      .valid_o ( axi_bresp_valid         ),
+      .ready_i ( axi_lite_req_i.b_ready  ),
+      .data_o  ( axi_bresp               )
     );
-    spill_register #(
-      .T      ( int_resp_t  ),
-      .Bypass ( 1'b0        )
+    cc_spill_register #(
+      .data_t ( int_resp_t ),
+      .Bypass ( 1'b0       )
     ) i_read_resp_spill (
       .clk_i,
       .rst_ni,
-      .valid_i ( apb_rresp_valid        ),
-      .ready_o ( apb_rresp_ready        ),
-      .data_i  ( apb_rresp              ),
-      .valid_o ( axi_rresp_valid        ),
-      .ready_i ( axi_lite_req_i.r_ready ),
-      .data_o  ( axi_rresp              )
+      .clr_i   ( 1'b0                    ),
+      .valid_i ( apb_rresp_valid         ),
+      .ready_o ( apb_rresp_ready         ),
+      .data_i  ( apb_rresp               ),
+      .valid_o ( axi_rresp_valid         ),
+      .ready_i ( axi_lite_req_i.r_ready  ),
+      .data_o  ( axi_rresp               )
     );
   end else begin : gen_resp_ft_reg
-    fall_through_register #(
-      .T  ( axi_pkg::resp_t )
+    cc_fall_through_register #(
+      .data_t ( axi_pkg::resp_t )
     ) i_write_resp_ft_reg (
       .clk_i,
       .rst_ni,
-      .clr_i      ( 1'b0                    ),
-      .testmode_i ( 1'b0                    ),
-      .valid_i    ( apb_wresp_valid         ),
-      .ready_o    ( apb_wresp_ready         ),
-      .data_i     ( apb_wresp               ),
-      .valid_o    ( axi_bresp_valid         ),
-      .ready_i    ( axi_lite_req_i.b_ready  ),
-      .data_o     ( axi_bresp               )
+      .clr_i   ( 1'b0                    ),
+      .valid_i ( apb_wresp_valid         ),
+      .ready_o ( apb_wresp_ready         ),
+      .data_i  ( apb_wresp               ),
+      .valid_o ( axi_bresp_valid         ),
+      .ready_i ( axi_lite_req_i.b_ready  ),
+      .data_o  ( axi_bresp               )
     );
-    fall_through_register #(
-      .T  ( int_resp_t )
+    cc_fall_through_register #(
+      .data_t ( int_resp_t )
     ) i_read_resp_ft_reg (
       .clk_i,
       .rst_ni,
-      .clr_i      ( 1'b0                    ),
-      .testmode_i ( 1'b0                    ),
-      .valid_i    ( apb_rresp_valid         ),
-      .ready_o    ( apb_rresp_ready         ),
-      .data_i     ( apb_rresp               ),
-      .valid_o    ( axi_rresp_valid         ),
-      .ready_i    ( axi_lite_req_i.r_ready  ),
-      .data_o     ( axi_rresp               )
+      .clr_i   ( 1'b0                    ),
+      .valid_i ( apb_rresp_valid         ),
+      .ready_o ( apb_rresp_ready         ),
+      .data_i  ( apb_rresp               ),
+      .valid_o ( axi_rresp_valid         ),
+      .ready_i ( axi_lite_req_i.r_ready  ),
+      .data_o  ( axi_rresp               )
     );
   end
 
   // -----------------------------------------------------------------------------------------------
   // APB master FSM
   // -----------------------------------------------------------------------------------------------
-  // APB access state machine
   apb_state_e apb_state_q, apb_state_d;
   logic       apb_update;
   // output of address decoder to determine PSELx signal
   logic     apb_dec_valid;
   sel_idx_t apb_sel_idx;
-  addr_decode #(
-    .NoIndices( NoApbSlaves ),
-    .NoRules  ( NoRules     ),
-    .addr_t   ( addr_t      ),
-    .rule_t   ( rule_t      )
+  cc_addr_decode #(
+    .NoIndices ( NoApbSlaves ),
+    .NoRules   ( NoRules     ),
+    .addr_t    ( addr_t      ),
+    .rule_t    ( rule_t      )
   ) i_apb_decode (
-    .addr_i            ( apb_req.addr  ),
-    .addr_map_i        ( addr_map_i    ),
-    .idx_o             ( apb_sel_idx   ),
-    .dec_valid_o       ( apb_dec_valid ), // when not valid -> decode error
-    .dec_error_o       ( /*not used*/  ),
+    .addr_i           ( apb_req.addr  ),
+    .addr_map_i       ( addr_map_i    ),
+    .idx_o            ( apb_sel_idx   ),
+    .dec_valid_o      ( apb_dec_valid ), // not valid -> decode error
+    .dec_error_o      ( /*not used*/  ),
     .en_default_idx_i ( '0            ),
     .default_idx_i    ( '0            )
   );
@@ -285,7 +271,7 @@ module axi_lite_to_apb #(
     apb_update      = 1'b0;
     apb_req_o       = '0;
     apb_req_ready   = 1'b0;
-    // response defaults to the two response spill registers
+    // response defaults to the response registers
     apb_wresp       = axi_pkg::RESP_SLVERR;
     apb_wresp_valid = 1'b0;
     apb_rresp       = '{data: data_t'(32'hDEA110C8), resp: axi_pkg::RESP_SLVERR};
@@ -293,16 +279,14 @@ module axi_lite_to_apb #(
 
     unique case (apb_state_q)
       Setup: begin
-        // `Idle` and `Setup` steps
-        // can check here for readiness, because the response goes into spill_registers
+        // Idle and Setup steps. Readiness can be checked here because the response
+        // goes into registers.
         if (apb_req_valid && apb_wresp_ready && apb_rresp_ready) begin
           if (apb_dec_valid && ((apb_req.write && (|apb_req.strb)) || (!apb_req.write))) begin
-            // `Setup` step
-            // set the request output
+            // Setup step. Align paddr: an unaligned APB paddr can cause unpredictable
+            // behavior (APB spec 2.1.1).
             apb_req_o[apb_sel_idx] = '{
-              // Align address as an unaligned APB paddr can cause unpredictable behavior (APB spec 2.1.1)
-              // AXI-lite data is always bus-aligned, even if address is not
-              paddr:   axi_pkg::aligned_addr(axi_pkg::largest_addr_t'(apb_req.addr), $clog2(DataWidth/8)),
+              paddr:   addr_t'(axi_pkg::aligned_addr(axi_pkg::largest_addr_t'(apb_req.addr), $clog2(DataWidth/8))),
               pprot:   apb_req.prot,
               psel:    1'b1,
               penable: 1'b0,
@@ -313,7 +297,7 @@ module axi_lite_to_apb #(
             apb_state_d = Access;
             apb_update  = 1'b1;
           end else begin
-            // decode error, generate error and do not generate APB request, pop it
+            // decode error: respond with an error, do not generate an APB request, pop it
             apb_req_ready = 1'b1;
             if (apb_req.write) begin
               apb_wresp       = ~(|apb_req.strb) ? axi_pkg::RESP_OKAY : axi_pkg::RESP_DECERR;
@@ -326,11 +310,8 @@ module axi_lite_to_apb #(
         end
       end
       Access: begin
-        // `Access` step
         apb_req_o[apb_sel_idx] = '{
-          // Align address as an unaligned APB paddr can cause unpredictable behavior (APB spec 2.1.1)
-          // AXI-lite data is always bus-aligned, even if address is not
-          paddr:   axi_pkg::aligned_addr(axi_pkg::largest_addr_t'(apb_req.addr), $clog2(DataWidth/8)),
+          paddr:   addr_t'(axi_pkg::aligned_addr(axi_pkg::largest_addr_t'(apb_req.addr), $clog2(DataWidth/8))),
           pprot:   apb_req.prot,
           psel:    1'b1,
           penable: 1'b1,
@@ -339,9 +320,8 @@ module axi_lite_to_apb #(
           pstrb:   apb_req.strb
         };
         if (apb_resp_i[apb_sel_idx].pready) begin
-          // transfer, pop the request, generate response and update state
+          // transfer done: pop the request, generate the response, return to Setup
           apb_req_ready = 1'b1;
-          // we are only in this state if the response spill registers are ready anyway
           if (apb_req.write) begin
             apb_wresp       = apb_resp_i[apb_sel_idx].pslverr ?
                                   axi_pkg::RESP_SLVERR : axi_pkg::RESP_OKAY;
@@ -381,18 +361,16 @@ module axi_lite_to_apb #(
   // pragma translate_on
 endmodule
 
-`include "typedef.svh"
-`include "assign.svh"
 
 module axi_lite_to_apb_intf #(
-  parameter int unsigned NoApbSlaves = 32'd4,  // Number of connected APB slaves (Updated to 4)
-  parameter int unsigned NoRules     = 32'd4,  // Number of APB address rules (Updated to 4)
+  parameter int unsigned NoApbSlaves = 32'd6,  // Number of connected APB slaves
+  parameter int unsigned NoRules     = 32'd6,  // Number of APB address rules
   parameter int unsigned AddrWidth   = 32'd32, // Address width
   parameter int unsigned DataWidth   = 32'd32, // Data width
-  parameter bit PipelineRequest      = 1'b0,   // Pipeline request path
-  parameter bit PipelineResponse     = 1'b0,   // Pipeline response path
-  parameter type          rule_t      = logic,  // Address Decoder rule from `common_cells`
-  // DEPENDENT PARAMERETS, DO NOT OVERWRITE!
+  parameter bit PipelineRequest      = 1'b1,   // Pipeline request path
+  parameter bit PipelineResponse     = 1'b1,   // Pipeline response path
+  parameter type          rule_t     = logic,  // Address decoder rule
+  // DEPENDENT PARAMETERS, DO NOT OVERWRITE!
   parameter type              addr_t = logic [AddrWidth-1:0],
   parameter type              data_t = logic [DataWidth-1:0],
   parameter type              strb_t = logic [DataWidth/8-1:0],
@@ -403,35 +381,35 @@ module axi_lite_to_apb_intf #(
   // AXI LITE slave port
   AXI_LITE.Slave                  slv,
   // APB master port
-  output addr_t                    paddr_o,
-  output logic  [2:0]              pprot_o,
-  output sel_t                     pselx_o,
+  output addr_t                   paddr_o,
+  output logic  [2:0]             pprot_o,
+  output sel_t                    pselx_o,
   output logic                    penable_o,
   output logic                    pwrite_o,
-  output data_t                    pwdata_o,
-  output strb_t                    pstrb_o,
+  output data_t                   pwdata_o,
+  output strb_t                   pstrb_o,
   input  logic  [NoApbSlaves-1:0] pready_i,
   input  data_t [NoApbSlaves-1:0] prdata_i,
-  input  logic  [NoApbSlaves-1:0] pslverr_i, // Added explicit 'logic' keyword for syntax safety
-  // APB Slave Address Map
-  input  rule_t [NoRules-1:0]      addr_map_i
+  input  logic  [NoApbSlaves-1:0] pslverr_i,
+  // APB slave address map
+  input  rule_t [NoRules-1:0]     addr_map_i
 );
   localparam int unsigned SelIdxWidth = NoApbSlaves > 1 ? $clog2(NoApbSlaves) : 1;
 
   typedef struct packed {
     addr_t          paddr;   // same as AXI4-Lite
-    axi_pkg::prot_t pprot;   // same as AXI4-Lite, specification is the same
-    logic           psel;    // onehot, one psel line per connected APB4 slave
-    logic           penable; // enable signal shows second APB4 cycle
+    axi_pkg::prot_t pprot;   // same as AXI4-Lite
+    logic           psel;    // one psel line per connected APB slave
+    logic           penable; // high in the second APB cycle
     logic           pwrite;  // write enable
-    data_t          pwdata;  // write data, comes from W channel
-    strb_t          pstrb;   // write strb, comes from W channel
+    data_t          pwdata;  // write data, from the W channel
+    strb_t          pstrb;   // write strobe, from the W channel
   } apb_req_t;
 
   typedef struct packed {
-    logic  pready;   // slave signals that it is ready
-    data_t prdata;   // read data, connects to R channel
-    logic  pslverr;  // gets translated into either `axi_pkg::RESP_OK` or `axi_pkg::RESP_SLVERR`
+    logic  pready;   // slave is ready
+    data_t prdata;   // read data, goes to the R channel
+    logic  pslverr;  // translated to RESP_OKAY or RESP_SLVERR
   } apb_resp_t;
 
   `AXI_LITE_TYPEDEF_AW_CHAN_T(aw_chan_t, addr_t)
@@ -442,8 +420,8 @@ module axi_lite_to_apb_intf #(
   `AXI_LITE_TYPEDEF_REQ_T(axi_req_t, aw_chan_t, w_chan_t, ar_chan_t)
   `AXI_LITE_TYPEDEF_RESP_T(axi_resp_t, b_chan_t, r_chan_t)
 
-  axi_req_t               axi_req;
-  axi_resp_t              axi_resp;
+  axi_req_t                     axi_req;
+  axi_resp_t                    axi_resp;
   apb_req_t   [NoApbSlaves-1:0] apb_req;
   apb_resp_t  [NoApbSlaves-1:0] apb_resp;
   logic       [SelIdxWidth-1:0] apb_sel;
@@ -451,11 +429,11 @@ module axi_lite_to_apb_intf #(
   `AXI_LITE_ASSIGN_TO_REQ(axi_req, slv)
   `AXI_LITE_ASSIGN_FROM_RESP(slv, axi_resp)
 
-  onehot_to_bin #(
-    .ONEHOT_WIDTH ( NoApbSlaves )
+  cc_onehot_to_bin #(
+    .OnehotWidth ( NoApbSlaves )
   ) i_onehot_to_bin (
-    .onehot ( pselx_o ),
-    .bin    ( apb_sel )
+    .onehot_i ( pselx_o ),
+    .bin_o    ( apb_sel )
   );
 
   assign paddr_o   = apb_req[apb_sel].paddr;
@@ -472,27 +450,27 @@ module axi_lite_to_apb_intf #(
   end
 
   axi_lite_to_apb #(
-    .NoApbSlaves      ( NoApbSlaves        ),
-    .NoRules          ( NoRules            ),
-    .AddrWidth        ( AddrWidth          ),
-    .DataWidth        ( DataWidth          ),
-    .PipelineRequest  ( PipelineRequest    ),
-    .PipelineResponse ( PipelineResponse  ),
-    .axi_lite_req_t   ( axi_req_t          ),
-    .axi_lite_resp_t  ( axi_resp_t         ),
-    .apb_req_t        ( apb_req_t          ),
-    .apb_resp_t       ( apb_resp_t         ),
-    .rule_t           ( rule_t             )
+    .NoApbSlaves      ( NoApbSlaves     ),
+    .NoRules          ( NoRules         ),
+    .AddrWidth        ( AddrWidth       ),
+    .DataWidth        ( DataWidth       ),
+    .PipelineRequest  ( PipelineRequest ),
+    .PipelineResponse ( PipelineResponse),
+    .axi_lite_req_t   ( axi_req_t       ),
+    .axi_lite_resp_t  ( axi_resp_t      ),
+    .apb_req_t        ( apb_req_t       ),
+    .apb_resp_t       ( apb_resp_t      ),
+    .rule_t           ( rule_t          )
   ) i_axi_lite_to_apb (
-    .clk_i,     // Clock
-    .rst_ni,    // Asynchronous reset active low
+    .clk_i,
+    .rst_ni,
     // AXI LITE slave port
     .axi_lite_req_i  ( axi_req  ),
     .axi_lite_resp_o ( axi_resp ),
     // APB master port
     .apb_req_o       ( apb_req  ),
     .apb_resp_i      ( apb_resp ),
-    // APB Slave Address Map
+    // APB slave address map
     .addr_map_i
   );
 endmodule

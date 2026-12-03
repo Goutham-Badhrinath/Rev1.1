@@ -21,7 +21,11 @@ package addr_map_pkg;
 
     localparam addr_rule_t TIMER_RULE =
         '{idx: 1, start_addr: 32'h4000_3000, end_addr: 32'h4000_4000};
-    localparam addr_rule_t INTC_RULE =
+
+    localparam addr_rule_t UART_RULE =
         '{idx: 4, start_addr: 32'h4000_4000, end_addr: 32'h4000_5000};
+    
+    localparam addr_rule_t INTC_RULE =
+        '{idx: 5, start_addr: 32'h4000_5000, end_addr: 32'h4000_6000};
 
 endpackage : addr_map_pkg

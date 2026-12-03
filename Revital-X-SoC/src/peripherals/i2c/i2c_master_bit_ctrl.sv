@@ -36,9 +36,10 @@
 // Tbuf        4.7us            1.3us   Bus free time between a stop and start condition
 //
 
-import i2c_pkg::*;
+
 
 module i2c_master_bit_ctrl
+  import i2c_pkg::*;
 (
     input             clk,      // system clock
     input             nReset,   // asynchronous active low reset
@@ -61,6 +62,7 @@ module i2c_master_bit_ctrl
     output            sda_o,    // i2c data line output
     output reg        sda_oen   // i2c data line output enable (active low)
 );
+  
 
 
     //
