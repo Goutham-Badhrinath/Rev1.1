@@ -1,1 +1,6 @@
 vcs -full64 -sverilog -timescale=1ns/1ps -debug_access+all -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_work/simv.vdb -cm_hier cov_hier.cfg $(find ../Revital-X-SoC/src -type d | sed 's|^|+incdir+|') ../Revital-X-SoC/src/bus/axi_lite/axi_pkg.sv $(find ../Revital-X-SoC/src -type f -name "*.sv" ! -name "axi_pkg.sv") *.sv -top tb_soc_top_axi_lite_apb -o simv
+
+
+find ../Revital-X-SoC/src -type f \( -name "*.sv" -o -name "*.svh" \) -print
+find ../Revital-X-SoC/src -type d
+$(find ../Revital-X-SoC/src -type d -printf '+incdir+%p ')
