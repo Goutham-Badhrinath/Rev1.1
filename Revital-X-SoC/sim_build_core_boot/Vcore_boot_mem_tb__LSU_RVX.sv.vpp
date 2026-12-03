@@ -1,0 +1,339 @@
+`begin_keywords "1800-2023"
+`line 1 "src/core/rtl\\LSU_RVX.sv" 1
+module LSU_RVX (
+  input  logic         clk,
+  input  logic         rst,
+
+`line 5 "src/core/rtl\\LSU_RVX.sv" 0
+   
+  output logic         data_req_o,
+  input  logic         data_gnt_i,
+  input  logic         data_rvalid_i,
+
+`line 10 "src/core/rtl\\LSU_RVX.sv" 0
+  output logic [31:0]  data_addr_o,
+  output logic         data_we_o,
+  output logic [3:0]   data_be_o,
+  output logic [31:0]  data_wdata_o,
+  input  logic [31:0]  data_rdata_i,
+
+`line 16 "src/core/rtl\\LSU_RVX.sv" 0
+   
+  input  logic         req_i,
+  input  logic         we_i,
+  input  logic [1:0]   type_i,       
+  input  logic         sign_ext_i,
+  input  logic [31:0]  addr_i,
+  input  logic [31:0]  wdata_i,
+
+`line 24 "src/core/rtl\\LSU_RVX.sv" 0
+   
+  output logic [31:0]  rdata_o,
+  output logic         rvalid_o,
+  output logic         busy_o
+);
+
+`line 30 "src/core/rtl\\LSU_RVX.sv" 0
+   
+   
+   
+  logic [31:0] addr_q;
+  logic [31:0] wdata_q;
+  logic [1:0]  type_q;
+  logic        we_q;
+  logic        sign_ext_q;
+  logic [1:0]  offset_q;
+
+`line 40 "src/core/rtl\\LSU_RVX.sv" 0
+  logic misaligned_q;
+  assign misaligned_q = (type_q == 2'b00 && offset_q != 2'b00) || (type_q == 2'b01 && offset_q == 2'b11);
+
+`line 43 "src/core/rtl\\LSU_RVX.sv" 0
+  logic [31:0] rdata_low_q;
+
+`line 45 "src/core/rtl\\LSU_RVX.sv" 0
+   
+   
+   
+  logic [1:0] offset;
+
+`line 50 "src/core/rtl\\LSU_RVX.sv" 0
+  assign offset = addr_i[1:0];
+
+
+`line 53 "src/core/rtl\\LSU_RVX.sv" 0
+   
+   
+   
+  typedef enum logic [2:0] {
+    IDLE,
+    REQ1,
+    WAIT_RVALID1,
+    REQ2,
+    WAIT_RVALID2
+  } state_e;
+
+`line 64 "src/core/rtl\\LSU_RVX.sv" 0
+  state_e state, next;
+
+`line 66 "src/core/rtl\\LSU_RVX.sv" 0
+   
+   
+   
+  always_ff @(posedge clk) begin
+    if (rst) begin
+      addr_q      <= 0;
+      wdata_q     <= 0;
+      type_q      <= 0;
+      we_q        <= 0;
+      sign_ext_q  <= 0;
+      offset_q    <= 0;
+    end else if (state == IDLE && req_i) begin
+      addr_q      <= addr_i;
+      wdata_q     <= wdata_i;
+      type_q      <= type_i;
+      we_q        <= we_i;
+      sign_ext_q  <= sign_ext_i;
+      offset_q    <= offset;
+    end
+  end
+
+`line 87 "src/core/rtl\\LSU_RVX.sv" 0
+   
+   
+   
+  always_comb begin
+    next = state;
+
+`line 93 "src/core/rtl\\LSU_RVX.sv" 0
+    case (state)
+
+`line 95 "src/core/rtl\\LSU_RVX.sv" 0
+      IDLE:
+        if (req_i) next = REQ1;
+
+`line 98 "src/core/rtl\\LSU_RVX.sv" 0
+      REQ1:
+        if (data_gnt_i)
+          next = WAIT_RVALID1;
+
+`line 102 "src/core/rtl\\LSU_RVX.sv" 0
+      WAIT_RVALID1:
+        if (data_rvalid_i)
+          next = misaligned_q ? REQ2 : IDLE;
+
+`line 106 "src/core/rtl\\LSU_RVX.sv" 0
+      REQ2:
+        if (data_gnt_i)
+          next = WAIT_RVALID2;
+
+`line 110 "src/core/rtl\\LSU_RVX.sv" 0
+      WAIT_RVALID2:
+        if (data_rvalid_i)
+          next = IDLE;
+
+`line 114 "src/core/rtl\\LSU_RVX.sv" 0
+    endcase
+  end
+
+`line 117 "src/core/rtl\\LSU_RVX.sv" 0
+  always_ff @(posedge clk) begin
+    if (rst)
+      state <= IDLE;
+    else
+      state <= next;
+  end
+
+`line 124 "src/core/rtl\\LSU_RVX.sv" 0
+  assign busy_o = (state != IDLE);
+
+`line 126 "src/core/rtl\\LSU_RVX.sv" 0
+   
+   
+   
+  logic [31:0] base_addr;
+
+`line 131 "src/core/rtl\\LSU_RVX.sv" 0
+  assign base_addr = {addr_q[31:2], 2'b00};
+
+`line 133 "src/core/rtl\\LSU_RVX.sv" 0
+  assign data_addr_o =
+      (state == REQ2 || state == WAIT_RVALID2)
+      ? ((base_addr + 32'd4))
+      : (base_addr);
+
+`line 138 "src/core/rtl\\LSU_RVX.sv" 0
+   
+   
+   
+   
+ assign data_we_o = we_q && data_req_o;
+   
+   
+   
+  always_comb begin
+    data_be_o = 4'b0000;
+
+`line 149 "src/core/rtl\\LSU_RVX.sv" 0
+    unique case (type_q)
+
+`line 151 "src/core/rtl\\LSU_RVX.sv" 0
+       
+      2'b00: begin
+        if (state == REQ1)
+          data_be_o = 4'b1111 << offset_q;
+        else
+          data_be_o = 4'b1111 >> (4 - offset_q);
+      end
+
+`line 159 "src/core/rtl\\LSU_RVX.sv" 0
+       
+      2'b01: begin
+        if (state == REQ1)
+          data_be_o = 4'b0011 << offset_q;
+        else
+          data_be_o = 4'b0001;
+      end
+
+`line 167 "src/core/rtl\\LSU_RVX.sv" 0
+       
+      default: begin
+        data_be_o = 4'b0001 << offset_q;
+      end
+
+`line 172 "src/core/rtl\\LSU_RVX.sv" 0
+    endcase
+  end
+
+`line 175 "src/core/rtl\\LSU_RVX.sv" 0
+   
+   
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+  always_comb begin
+    data_wdata_o = wdata_q;  
+
+`line 189 "src/core/rtl\\LSU_RVX.sv" 0
+    if (state == REQ2 || state == WAIT_RVALID2) begin
+       
+      case (offset_q)
+        2'b01: data_wdata_o = {24'b0, wdata_q[31:24]};
+        2'b10: data_wdata_o = {16'b0, wdata_q[31:16]};
+        2'b11: data_wdata_o = {8'b0,  wdata_q[31:8]};
+        default: data_wdata_o = wdata_q;
+      endcase
+    end else begin
+       
+      case (offset_q)
+        2'b00: data_wdata_o = wdata_q;
+        2'b01: data_wdata_o = {wdata_q[23:0], wdata_q[31:24]};
+        2'b10: data_wdata_o = {wdata_q[15:0], wdata_q[31:16]};
+        2'b11: data_wdata_o = {wdata_q[7:0],  wdata_q[31:8]};
+      endcase
+    end
+  end
+   
+   
+   
+  always_ff @(posedge clk) begin
+    if (state == WAIT_RVALID1 && data_rvalid_i)
+      rdata_low_q <= data_rdata_i;
+  end
+
+`line 215 "src/core/rtl\\LSU_RVX.sv" 0
+   
+   
+   
+  logic [31:0] merged;
+
+`line 220 "src/core/rtl\\LSU_RVX.sv" 0
+  always_comb begin
+    case (offset_q)
+      2'b00: merged = data_rdata_i;
+      2'b01: merged = {data_rdata_i[7:0],  rdata_low_q[31:8]};
+      2'b10: merged = {data_rdata_i[15:0], rdata_low_q[31:16]};
+      2'b11: merged = {data_rdata_i[23:0], rdata_low_q[31:24]};
+    endcase
+  end
+
+`line 229 "src/core/rtl\\LSU_RVX.sv" 0
+   
+   
+   
+  logic [7:0] byte_;
+  always_comb begin
+    case (type_q)
+
+`line 236 "src/core/rtl\\LSU_RVX.sv" 0
+       
+      2'b00: begin
+  if (!misaligned_q)
+    rdata_o = data_rdata_i;    
+  else
+    rdata_o = merged;          
+end
+
+`line 244 "src/core/rtl\\LSU_RVX.sv" 0
+       
+      2'b01: begin
+        logic [15:0] half;
+
+`line 248 "src/core/rtl\\LSU_RVX.sv" 0
+        case (offset_q)
+          2'b00: half = data_rdata_i[15:0];
+          2'b01: half = data_rdata_i[23:8];
+          2'b10: half = data_rdata_i[31:16];
+          2'b11: half = {data_rdata_i[7:0], rdata_low_q[31:24]};
+        endcase
+
+`line 255 "src/core/rtl\\LSU_RVX.sv" 0
+        rdata_o = sign_ext_q ? {{16{half[15]}}, half} : {16'b0, half};
+      end
+
+`line 258 "src/core/rtl\\LSU_RVX.sv" 0
+       
+      default: begin
+        
+
+`line 262 "src/core/rtl\\LSU_RVX.sv" 0
+        case (offset_q)
+          2'b00: byte_ = data_rdata_i[7:0];
+          2'b01: byte_ = data_rdata_i[15:8];
+          2'b10: byte_ = data_rdata_i[23:16];
+          2'b11: byte_ = data_rdata_i[31:24];
+        endcase
+
+`line 269 "src/core/rtl\\LSU_RVX.sv" 0
+        rdata_o = sign_ext_q ? {{24{byte_[7]}}, byte_} : {24'b0, byte_};
+      end
+
+`line 272 "src/core/rtl\\LSU_RVX.sv" 0
+    endcase
+  end
+
+`line 275 "src/core/rtl\\LSU_RVX.sv" 0
+   
+   
+   
+  assign data_req_o =
+      (state == REQ1) || (state == REQ2);
+
+`line 281 "src/core/rtl\\LSU_RVX.sv" 0
+   
+   
+   
+  assign rvalid_o =
+      (state == WAIT_RVALID1 && data_rvalid_i && !misaligned_q) ||
+      (state == WAIT_RVALID2 && data_rvalid_i);
+
+`line 288 "src/core/rtl\\LSU_RVX.sv" 0
+endmodule
+
+`line 290 "src/core/rtl\\LSU_RVX.sv" 0

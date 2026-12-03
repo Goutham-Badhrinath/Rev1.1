@@ -4,7 +4,9 @@ module instr_ram
     parameter INSTR_ADDR_WIDTH = 8,
     parameter BOOT_ADDR_WIDTH  = 8,
     parameter INSTR_WORDS      = 256,
-    parameter BOOT_WORDS       = 256
+    parameter BOOT_WORDS       = 256,
+    parameter string BOOT_INIT_FILE  = "",
+    parameter string INSTR_INIT_FILE = ""
   )(
     // Clock and Reset
     input  logic clk,
@@ -118,7 +120,8 @@ end
    sp_ram #(
     .ADDR_WIDTH(BOOT_ADDR_WIDTH), // INSTR_ADDR - BOOT_ADDR Space
     .DATA_WIDTH(32),
-    .NUM_WORDS(BOOT_WORDS)
+    .NUM_WORDS(BOOT_WORDS),
+    .INIT_FILE(BOOT_INIT_FILE)
    ) ram1(
     .clk(clk),
     .en_i(en_1_i),
@@ -133,7 +136,8 @@ end
    sp_ram #(
     .ADDR_WIDTH(INSTR_ADDR_WIDTH),  // DATA_ADDR - INSTR_ADDR Space
     .DATA_WIDTH(32),
-    .NUM_WORDS(INSTR_WORDS)
+    .NUM_WORDS(INSTR_WORDS),
+    .INIT_FILE(INSTR_INIT_FILE)
    ) ram3(
     .clk(clk),
     .en_i(en_2_i),

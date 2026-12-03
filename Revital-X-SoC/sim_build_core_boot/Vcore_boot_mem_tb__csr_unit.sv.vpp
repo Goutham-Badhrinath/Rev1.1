@@ -1,0 +1,72 @@
+`begin_keywords "1800-2023"
+`line 1 "src/core/rtl\\csr_unit.sv" 1
+`timescale 1ns / 1ps
+module csr_unit (
+    input logic csr_en, 
+    input logic [2:0] csr_op, 
+    input logic [31:0] rs1_value,  
+    input logic [31:0] csr_old,  
+    input logic [31:0] uimm,  
+    output logic [31:0] csr_result,  
+    output logic [31:0] csr_wdata  
+);
+ always_comb begin
+     
+    csr_result = 32'd0; 
+    csr_wdata = csr_old;
+    if (csr_en) begin
+      case (csr_op)
+          
+          
+          
+         3'b001: begin
+            csr_result = csr_old; 
+            csr_wdata = rs1_value; 
+         end
+          
+          
+          
+        3'b010: begin
+            csr_result = csr_old; 
+            csr_wdata = csr_old | rs1_value; 
+        end
+         
+         
+         
+        3'b011: begin
+            csr_result = csr_old; 
+            csr_wdata = csr_old & (~rs1_value); 
+        end
+         
+         
+         
+        3'b101: begin
+            csr_result = csr_old; 
+            csr_wdata = (uimm); 
+        end
+         
+         
+         
+        3'b110: begin
+            csr_result = csr_old; 
+            csr_wdata = csr_old | (uimm); 
+        end
+         
+         
+         
+        3'b111: begin
+            csr_result = csr_old; 
+            csr_wdata = csr_old & ~(uimm); 
+        end
+         
+         
+         
+        default: begin 
+            csr_result = 32'd0; 
+            csr_wdata = csr_old; 
+        end
+      endcase
+ end
+ end
+endmodule
+`line 70 "src/core/rtl\\csr_unit.sv" 0

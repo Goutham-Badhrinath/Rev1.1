@@ -1,0 +1,71 @@
+`begin_keywords "1800-2023"
+`line 1 "src/core/rtl\\stall_controller.sv" 1
+`timescale 1ns / 1ps
+module stall_controller (
+    input  logic clk,
+    input  logic rst,
+     
+    input logic [4:0] rs1E,rs2E,rdW,rdM,
+    input logic RegWriteW,RegWriteM,
+    output logic [1:0] ForwardAE,ForwardBE,
+     
+    input logic [4:0] rs1D,rs2D,rdE,
+    input logic uses_rs1D,uses_rs2D,loadE,
+    output logic load_hazard,
+     
+    input  logic mul_req,
+    input  logic M_over,
+    output logic mul_start,
+     
+    input  logic lsu_busy,
+     
+    output logic pipe_stall
+);
+    always_comb begin
+        ForwardAE = 2'b00;
+        ForwardBE = 2'b00;
+
+`line 26 "src/core/rtl\\stall_controller.sv" 0
+        if (!rst) begin
+             
+            if ((rs1E == rdM) && RegWriteM && (rdM != 0))
+                ForwardAE = 2'b10;
+            else if ((rs1E == rdW) && RegWriteW && (rdW != 0))
+                ForwardAE = 2'b01;
+
+`line 33 "src/core/rtl\\stall_controller.sv" 0
+            if ((rs2E == rdM) && RegWriteM && (rdM != 0))
+                ForwardBE = 2'b10;
+            else if ((rs2E == rdW) && RegWriteW && (rdW != 0))
+                ForwardBE = 2'b01;
+        end
+    end
+
+`line 40 "src/core/rtl\\stall_controller.sv" 0
+    assign load_hazard = loadE && (rdE != 5'd0) &&((uses_rs1D && (rs1D == rdE)) ||(uses_rs2D && (rs2D == rdE)));
+
+`line 42 "src/core/rtl\\stall_controller.sv" 0
+    logic M_busy;
+
+`line 44 "src/core/rtl\\stall_controller.sv" 0
+     
+     
+    assign mul_start = mul_req && !M_busy && !M_over && !rst;
+
+`line 48 "src/core/rtl\\stall_controller.sv" 0
+    always_ff @(posedge clk) begin
+        if (rst)
+            M_busy <= 1'b0;
+        else if (M_over)
+            M_busy <= 1'b0;
+        else if (mul_start)
+            M_busy <= 1'b1;
+    end
+
+`line 57 "src/core/rtl\\stall_controller.sv" 0
+    assign pipe_stall = lsu_busy || mul_start || (M_busy && !M_over);
+
+`line 59 "src/core/rtl\\stall_controller.sv" 0
+endmodule
+
+`line 61 "src/core/rtl\\stall_controller.sv" 0

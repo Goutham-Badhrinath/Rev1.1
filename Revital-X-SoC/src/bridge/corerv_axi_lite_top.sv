@@ -12,8 +12,19 @@ module corerv_axi_lite_top (
   
 
   CoreRV #(
-    .DATA_SIZE    (32'h0000_1000),
-    .EXTERNAL_ADDR(32'h4000_0000)
+    // The address boundaries determine the boot and instruction RAM depths.
+    // Boot:  0x0000_0000 - 0x0000_03ff (256 words)
+    // Instr: 0x0000_0400 - 0x0000_0fff (768 words)
+    // Data:  0x0000_1000 - 0x0000_1fff (1024 words)
+    .BOOT_ADDR       (32'h0000_0000),
+    .INSTR_ADDR      (32'h0000_0400),
+    .DATA_ADDR       (32'h0000_1000),
+    .DATA_SIZE       (32'h0000_1000),
+    .EXTERNAL_ADDR   (32'h4000_0000),
+    // Vivado stages Memory Initialization Files by basename in its run
+    // directory, so keep these names free of repository-relative paths.
+    .BOOT_INIT_FILE  ("max30102_boot.mem"),
+    .INSTR_INIT_FILE ("max30102_main.mem")
   ) core_i (
     .clk(clk), .rst(rst),
     .data_addr_o(data_addr), .data_wdata_o(data_wdata), .data_we_o(data_we),
@@ -32,6 +43,5 @@ module corerv_axi_lite_top (
     .master(core_axi_lite_master)
   );
 
-  // TODO: Connect data_err to a CoreRV synchronous bus-error exception once
-  // the CPU exception interface is defined.
+ 
 endmodule

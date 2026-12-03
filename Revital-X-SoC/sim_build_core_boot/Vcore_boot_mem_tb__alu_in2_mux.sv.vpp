@@ -1,0 +1,100 @@
+`begin_keywords "1800-2023"
+`line 1 "src/core/rtl\\alu_in2_mux.sv" 1
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+
+`line 27 "src/core/rtl\\alu_in2_mux.sv" 0
+ 
+`timescale 1ns / 1ps
+module alu_in2_mux #(
+    parameter WIDTH = 32    
+)(
+    input  logic [WIDTH-1:0] rs2,      
+    input  logic [WIDTH-1:0] imm,      
+    input  logic [WIDTH-1:0] pc,       
+    input  logic             Lui,      
+    input  logic             ALUSrc,   
+    output logic [WIDTH-1:0] alu_in2   
+);
+
+`line 40 "src/core/rtl\\alu_in2_mux.sv" 0
+     
+     
+     
+     
+    always_comb begin
+        alu_in2 = '0;
+        case ({Lui, ALUSrc})
+
+`line 48 "src/core/rtl\\alu_in2_mux.sv" 0
+             
+            2'b00: alu_in2 = rs2;
+
+`line 51 "src/core/rtl\\alu_in2_mux.sv" 0
+             
+            2'b01: alu_in2 = imm;
+
+`line 54 "src/core/rtl\\alu_in2_mux.sv" 0
+             
+            2'b10: alu_in2 = '0;
+
+`line 57 "src/core/rtl\\alu_in2_mux.sv" 0
+             
+            2'b11: alu_in2 = pc;
+
+`line 60 "src/core/rtl\\alu_in2_mux.sv" 0
+        endcase
+    end
+
+`line 63 "src/core/rtl\\alu_in2_mux.sv" 0
+endmodule
+
+`line 65 "src/core/rtl\\alu_in2_mux.sv" 0

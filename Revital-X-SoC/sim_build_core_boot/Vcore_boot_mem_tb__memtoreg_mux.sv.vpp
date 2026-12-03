@@ -1,0 +1,99 @@
+`begin_keywords "1800-2023"
+`line 1 "src/core/rtl\\memtoreg_mux.sv" 1
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+
+`line 34 "src/core/rtl\\memtoreg_mux.sv" 0
+ 
+`timescale 1ns / 1ps
+module memtoreg_mux #(
+    parameter WIDTH = 32    
+)(
+    input  logic [WIDTH-1:0] final_result,  
+    input  logic [WIDTH-1:0] mem_data,    
+    input  logic [WIDTH-1:0] pc,        
+    input  logic [1:0]       MemtoReg,    
+    output logic [WIDTH-1:0] wb_data      
+);
+     
+     
+     
+     
+    always_comb begin
+        wb_data = '0;
+        case (MemtoReg)
+             
+            2'b00: wb_data = final_result;
+             
+            2'b01: wb_data = mem_data;
+             
+            2'b10: wb_data = pc+4;
+             
+            default: wb_data = '0;
+        endcase
+    end
+endmodule
+
+`line 64 "src/core/rtl\\memtoreg_mux.sv" 0

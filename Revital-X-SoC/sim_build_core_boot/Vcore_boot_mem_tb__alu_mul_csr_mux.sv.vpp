@@ -1,0 +1,28 @@
+`begin_keywords "1800-2023"
+`line 1 "src/core/rtl\\alu_mul_csr_mux.sv" 1
+ 
+`timescale 1ns / 1ps
+module alu_mul_csr_mux #(
+    parameter WIDTH = 32                  
+)(
+    input  logic [WIDTH-1:0] csr_result,  
+    input  logic [WIDTH-1:0] alu_result,  
+    input  logic [WIDTH-1:0] mul_result,  
+    input  logic             Mul,         
+    input  logic             csr_en,      
+    output logic [WIDTH-1:0] exec_result
+);
+
+`line 14 "src/core/rtl\\alu_mul_csr_mux.sv" 0
+    always_comb begin
+        case ({csr_en, Mul})
+            2'b00: exec_result = alu_result;    
+            2'b01: exec_result = mul_result;    
+            2'b10: exec_result = csr_result;    
+            2'b11: exec_result = csr_result;    
+            default: exec_result = alu_result; 
+        endcase
+    end
+endmodule
+
+`line 25 "src/core/rtl\\alu_mul_csr_mux.sv" 0

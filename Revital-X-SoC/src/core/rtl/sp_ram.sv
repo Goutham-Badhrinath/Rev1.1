@@ -3,7 +3,9 @@ module sp_ram
   #(
     parameter ADDR_WIDTH = 8,
     parameter DATA_WIDTH = 32,
-    parameter NUM_WORDS  = 256
+    parameter NUM_WORDS  = 256,
+    // A word-per-line hexadecimal image.  Leave empty for an uninitialized RAM.
+    parameter string INIT_FILE = ""
   )(
     // Clock and Reset
     input  logic                    clk,
@@ -16,17 +18,21 @@ module sp_ram
     input  logic [DATA_WIDTH/8-1:0] be_i
   );
 
-  localparam int words = NUM_WORDS;
-
-  logic [DATA_WIDTH/8-1:0][7:0] mem[words];
-  logic [DATA_WIDTH/8-1:0][7:0] wdata;
-  logic [ADDR_WIDTH-1:0] addr;
+  // A flat, word-addressed array is the RAM inference template recognised by
+  // Vivado.  The former packed-byte array was implemented as tens of
+  // thousands of flip-flops instead of using the Spartan-7 block RAMs.
+  (* ram_style = "block" *)
+  logic [DATA_WIDTH-1:0] mem [0:NUM_WORDS-1];
 
   integer i;
 
-
-  assign addr = addr_i;
-
+  // Vivado uses this initialization when inferring the FPGA memory.  The
+  // condition keeps data RAMs and simulation-only RAMs uninitialized unless
+  // their enclosing block explicitly supplies an image.
+  initial begin
+    if (INIT_FILE != "")
+      $readmemh(INIT_FILE, mem);
+  end
 
   always @(posedge clk)
   begin
@@ -34,18 +40,11 @@ module sp_ram
     begin
       for (i = 0; i < DATA_WIDTH/8; i++) begin
         if (be_i[i])
-          mem[addr][i] <= wdata[i];
+          mem[addr_i][8*i +: 8] <= wdata_i[8*i +: 8];
       end
     end
     if(en_i)
-      rdata_o <= mem[addr];
+      rdata_o <= mem[addr_i];
   end
-
-  genvar w;
-  generate for(w = 0; w < DATA_WIDTH/8; w++)
-    begin
-      assign wdata[w] = wdata_i[(w+1)*8-1:w*8];
-    end
-  endgenerate
 
 endmodule

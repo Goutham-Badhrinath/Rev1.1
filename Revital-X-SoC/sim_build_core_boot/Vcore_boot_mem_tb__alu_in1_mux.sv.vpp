@@ -1,0 +1,23 @@
+`begin_keywords "1800-2023"
+`line 1 "src/core/rtl\\alu_in1_mux.sv" 1
+`timescale 1ns / 1ps
+module alu_in1_mux #(
+    parameter WIDTH = 32
+)(
+    input  logic [WIDTH-1:0] rs1,      
+    input  logic [WIDTH-1:0] imm,      
+    input  logic             Lui,      
+    output logic [WIDTH-1:0] alu_in1   
+);
+     
+    always_comb begin
+        if (Lui)
+            alu_in1 = imm;      
+        else
+            alu_in1 = rs1;     
+    end
+
+`line 18 "src/core/rtl\\alu_in1_mux.sv" 0
+endmodule
+
+`line 20 "src/core/rtl\\alu_in1_mux.sv" 0

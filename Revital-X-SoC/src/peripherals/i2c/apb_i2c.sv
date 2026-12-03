@@ -29,10 +29,10 @@ module apb_i2c
 
     // registers
     reg  [15:0] r_pre; // clock prescale register
-    reg  [ 7:0] r_ctrl;  // control register
-    reg  [ 7:0] r_tx;  // transmit register
+    (* mark_debug = "true" *) reg  [ 7:0] r_ctrl;  // control register
+    (* mark_debug = "true" *) reg  [ 7:0] r_tx;    // transmit register
     wire [ 7:0] s_rx;  // receive register
-    reg  [ 7:0] r_cmd;   // command register
+    (* mark_debug = "true" *) reg  [ 7:0] r_cmd;   // command register
     wire [ 7:0] s_status;   // status register
 
     // done signal: command completed, clear command register
@@ -45,8 +45,8 @@ module apb_i2c
     // status register signals
     wire s_irxack;
     reg  rxack;       // received aknowledge from slave
-    reg  tip;         // transfer in progress
-    reg  irq_flag;    // interrupt pending flag
+    (* mark_debug = "true" *) reg tip;         // transfer in progress
+    (* mark_debug = "true" *) reg irq_flag;    // interrupt pending flag
     wire i2c_busy;    // bus busy (start signal detected)
     wire i2c_al;      // i2c bus arbitration lost
     reg  al;          // status register arbitration lost bit

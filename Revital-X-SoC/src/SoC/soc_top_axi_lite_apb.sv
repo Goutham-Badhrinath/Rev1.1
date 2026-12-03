@@ -22,6 +22,9 @@ module soc_top_axi_lite_apb
   output logic sda_pad_o,
   output logic sda_padoen_o,
 
+  // MAX30102 INT is an active-low, open-drain data-ready indication.
+  input  logic max30102_int_n_i,
+
   output logic [7:0] periph_irq_o
 );
   
@@ -78,6 +81,11 @@ module soc_top_axi_lite_apb
   );
 
   logic gpio_irq, i2c_irq;
+  // Explicit ILA probes for the MAX30102 interrupt path.  These aliases keep
+  // their diagnostic names through synthesis without changing the logic.
+  (* mark_debug = "true" *) logic dbg_i2c_done_irq;
+  (* mark_debug = "true" *) logic dbg_max30102_irq;
+  (* mark_debug = "true" *) logic dbg_irq_valid;
   logic [3:0] timer_irq;
   logic [1:0] spi_events;
   assign periph_irq_o = {timer_irq, spi_events, i2c_irq, gpio_irq};
@@ -166,6 +174,10 @@ module soc_top_axi_lite_apb
   logic irq_valid;
 logic spi_irq;
 
+assign dbg_i2c_done_irq = i2c_irq;
+assign dbg_max30102_irq = ~max30102_int_n_i;
+assign dbg_irq_valid    = irq_valid;
+
 assign spi_irq = |spi_events;
 
 apb_interrupt i_interrupt (
@@ -181,14 +193,14 @@ apb_interrupt i_interrupt (
     .PSLVERR  (pslverr[4]),
 
     .i2c0     (i2c_irq),
-    .i2c1     (1'b0),          // second I2C is not present yet
+    .i2c1     (~max30102_int_n_i),
     .spi      (spi_irq),
-    .tc0      (timer_irq[0]),
-    .to0      (timer_irq[1]),
-    .tc1      (timer_irq[2]),
-    .to1      (timer_irq[3]),
+    .tc0      (1'b0),
+    .to0      (1'b0),
+    .tc1      (1'b0),
+    .to1      (1'b0),
     .uart     (1'b0),          // UART is not present yet
-    .gpio     (gpio_irq),
+    .gpio     (1'b0),
 
     .irq_valid(irq_valid)
 );
