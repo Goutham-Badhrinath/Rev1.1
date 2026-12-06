@@ -1,0 +1,30 @@
+Command: /home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/./simv -no_save +TESTNAME=TC_INT_04 -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_work/simv.vdb -cm_name TC_INT_04 -l regression_logs/TC_INT_04.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec  4 15:08 2026
+******************************************************************
+ Revital-X-SoC Full Verification Suite Starting (TESTNAME=TC_INT_04)
+******************************************************************
+
+==================================================================
+ Running TC_INT_04: Nested ISR Preemption & Context Recovery
+==================================================================
+
+******************************************************************
+ Revital-X-SoC Verification Summary (TESTNAME=TC_INT_04)
+   Total Scoreboard & Timing Checks : 3
+   Total Passed                     : 3
+   Total Failed                     : 0
+   OVERALL STATUS                   : *** TEST PASSED ***
+******************************************************************
+
+$finish called from file "tb_soc_top_axi_lite_apb.sv", line 1567.
+$finish at simulation time              2546000
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2546000 ps
+CPU Time:      0.190 seconds;       Data structure size:   2.3Mb
+Fri Dec  4 15:08:41 2026

@@ -1,0 +1,30 @@
+Command: /home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/./simv -no_save +TESTNAME=TC_BOOT_SPI_01 -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_work/simv.vdb -cm_name TC_BOOT_SPI_01 -l regression_logs/TC_BOOT_SPI_01.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec  4 15:08 2026
+******************************************************************
+ Revital-X-SoC Full Verification Suite Starting (TESTNAME=TC_BOOT_SPI_01)
+******************************************************************
+
+==================================================================
+ Running TC_BOOT_SPI_01: SPI Flash -> Boot RAM -> IMEM Remap
+==================================================================
+
+******************************************************************
+ Revital-X-SoC Verification Summary (TESTNAME=TC_BOOT_SPI_01)
+   Total Scoreboard & Timing Checks : 10
+   Total Passed                     : 10
+   Total Failed                     : 0
+   OVERALL STATUS                   : *** TEST PASSED ***
+******************************************************************
+
+$finish called from file "tb_soc_top_axi_lite_apb.sv", line 1567.
+$finish at simulation time             50056000
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 50056000 ps
+CPU Time:      0.220 seconds;       Data structure size:   2.3Mb
+Fri Dec  4 15:08:44 2026

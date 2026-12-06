@@ -1,0 +1,294 @@
+24       
+0 typedef.svh
+0 /home/install/synopsys_tools/VCS/vcs/U-2023.03/etc/systemverilog/typedef.svh
+0 ../Revital-X-SoC/src/typedef.svh
+0 ../Revital-X-SoC/src/SoC/typedef.svh
+0 ../Revital-X-SoC/src/bridge/typedef.svh
+0 ../Revital-X-SoC/src/bus/typedef.svh
+0 registers.svh
+0 /home/install/synopsys_tools/VCS/vcs/U-2023.03/etc/systemverilog/registers.svh
+0 ../Revital-X-SoC/src/registers.svh
+0 ../Revital-X-SoC/src/SoC/registers.svh
+0 ../Revital-X-SoC/src/bridge/registers.svh
+0 ../Revital-X-SoC/src/bus/registers.svh
+0 assign.svh
+0 /home/install/synopsys_tools/VCS/vcs/U-2023.03/etc/systemverilog/assign.svh
+0 ../Revital-X-SoC/src/assign.svh
+0 ../Revital-X-SoC/src/SoC/assign.svh
+0 ../Revital-X-SoC/src/bridge/assign.svh
+0 ../Revital-X-SoC/src/bus/assign.svh
+0 assertions.svh
+0 /home/install/synopsys_tools/VCS/vcs/U-2023.03/etc/systemverilog/assertions.svh
+0 ../Revital-X-SoC/src/assertions.svh
+0 ../Revital-X-SoC/src/SoC/assertions.svh
+0 ../Revital-X-SoC/src/bridge/assertions.svh
+0 ../Revital-X-SoC/src/bus/assertions.svh
+123
++error+100
++incdir+../Revital-X-SoC/src
++incdir+../Revital-X-SoC/src/SoC
++incdir+../Revital-X-SoC/src/bridge
++incdir+../Revital-X-SoC/src/bus
++incdir+../Revital-X-SoC/src/bus/axi_lite
++incdir+../Revital-X-SoC/src/bus/common_cells
++incdir+../Revital-X-SoC/src/core
++incdir+../Revital-X-SoC/src/core/rtl
++incdir+../Revital-X-SoC/src/peripherals
++incdir+../Revital-X-SoC/src/peripherals/apb
++incdir+../Revital-X-SoC/src/peripherals/gpio
++incdir+../Revital-X-SoC/src/peripherals/i2c
++incdir+../Revital-X-SoC/src/peripherals/interrupt
++incdir+../Revital-X-SoC/src/peripherals/spi
++incdir+../Revital-X-SoC/src/peripherals/timer
++incdir+../Revital-X-SoC/src/peripherals/uart
++itf+/home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/vcsdp_lite.tab
++vcsd1
++vpi
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/home/install/synopsys_tools/VCS/vcs/U-2023.03/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -rdynamic
+-Mobjects= /home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/libvirsim.so /home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/liberrorinf.so /home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/libsnpsmalloc.so /home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/libvfs.so
+-Mout=simv
+-Msaverestoreobj=/home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=/home/install/synopsys_tools/verdi/verdi/U-2023.03-SP1/share/PLI/VCS/LINUX64/pli.a -ldl
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/home/install/synopsys_tools/VCS/vcs/U-2023.03/include
+-Mxllcflags=
+-P
+-cm
+-cm_dir
+-cm_hier
+-debug_access+all
+-fsdb
+-full64
+-gen_obj
+-o simv
+-picarchive
+-sverilog
+-timescale=1ns/1ps
+-top
+/home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/bin/vcs1
+line+cond+fsm+tgl+branch+assert
+cov_work/simv.vdb
+cov_hier.cfg
+tb_soc_top_axi_lite_apb
+simv
+/home/install/synopsys_tools/verdi/verdi/U-2023.03-SP1/share/PLI/VCS/LINUX64/verdi.tab
+../Revital-X-SoC/src/bus/common_cells/cc_pkg.sv
+../Revital-X-SoC/src/bus/axi_lite/axi_pkg.sv
+../Revital-X-SoC/src/SoC/addr_map_pkg.sv
+../Revital-X-SoC/src/SoC/soc_top_axi_lite_apb.sv
+../Revital-X-SoC/src/bridge/core2axi_lite.sv
+../Revital-X-SoC/src/bridge/corerv_axi_lite_top.sv
+../Revital-X-SoC/src/bus/axi_lite/axi_intf.sv
+../Revital-X-SoC/src/bus/axi_lite/axi_lite_to_apb.sv
+../Revital-X-SoC/src/bus/axi_lite/peripherals_pkg.sv
+../Revital-X-SoC/src/bus/common_cells/cc_fall_through_register.sv
+../Revital-X-SoC/src/bus/common_cells/cc_fifo.sv
+../Revital-X-SoC/src/bus/common_cells/cc_lzc.sv
+../Revital-X-SoC/src/bus/common_cells/cc_onehot_to_bin.sv
+../Revital-X-SoC/src/bus/common_cells/cc_rr_arb_tree.sv
+../Revital-X-SoC/src/bus/common_cells/cc_spill_register.sv
+../Revital-X-SoC/src/bus/common_cells/cc_spill_register_flushable.sv
+../Revital-X-SoC/src/bus/common_cells/cc_addr_decode.sv
+../Revital-X-SoC/src/bus/common_cells/cc_addr_decode_dync.sv
+../Revital-X-SoC/src/core/rtl/Control_Unit.sv
+../Revital-X-SoC/src/core/rtl/LSU_RVX.sv
+../Revital-X-SoC/src/core/rtl/Memory_Ctrl.sv
+../Revital-X-SoC/src/core/rtl/Pipelined_M.sv
+../Revital-X-SoC/src/core/rtl/Stage1.sv
+../Revital-X-SoC/src/core/rtl/Stage2.sv
+../Revital-X-SoC/src/core/rtl/alu.sv
+../Revital-X-SoC/src/core/rtl/alu_in1_mux.sv
+../Revital-X-SoC/src/core/rtl/alu_in2_mux.sv
+../Revital-X-SoC/src/core/rtl/alu_mul_csr_mux.sv
+../Revital-X-SoC/src/core/rtl/csr_register_file.sv
+../Revital-X-SoC/src/core/rtl/csr_unit.sv
+../Revital-X-SoC/src/core/rtl/data_ram.sv
+../Revital-X-SoC/src/core/rtl/dp_ram.sv
+../Revital-X-SoC/src/core/rtl/immediate_generator.sv
+../Revital-X-SoC/src/core/rtl/interrupt_controller.sv
+../Revital-X-SoC/src/core/rtl/memtoreg_mux.sv
+../Revital-X-SoC/src/core/rtl/pc_mux.sv
+../Revital-X-SoC/src/core/rtl/register_file.sv
+../Revital-X-SoC/src/core/rtl/sp_ram.sv
+../Revital-X-SoC/src/core/rtl/CoreRV.sv
+../Revital-X-SoC/src/core/rtl/instr_ram.sv
+../Revital-X-SoC/src/core/rtl/stall_controller.sv
+../Revital-X-SoC/src/peripherals/apb/apb_if.sv
+../Revital-X-SoC/src/peripherals/apb/apb_master.sv
+../Revital-X-SoC/src/peripherals/gpio/apb_gpio.sv
+../Revital-X-SoC/src/peripherals/i2c/apb_i2c.sv
+../Revital-X-SoC/src/peripherals/i2c/i2c_master_bit_ctrl.sv
+../Revital-X-SoC/src/peripherals/i2c/i2c_master_byte_ctrl.sv
+../Revital-X-SoC/src/peripherals/interrupt/apb_interrupt.sv
+../Revital-X-SoC/src/peripherals/spi/spi_master_clkgen.sv
+../Revital-X-SoC/src/peripherals/spi/spi_master_fifo.sv
+../Revital-X-SoC/src/peripherals/spi/spi_master_rx.sv
+../Revital-X-SoC/src/peripherals/spi/spi_master_tx.sv
+../Revital-X-SoC/src/peripherals/spi/apb_spi_master.sv
+../Revital-X-SoC/src/peripherals/spi/spi_master_apb_if.sv
+../Revital-X-SoC/src/peripherals/spi/spi_master_controller.sv
+../Revital-X-SoC/src/peripherals/timer/apb_timer.sv
+../Revital-X-SoC/src/peripherals/timer/timer.sv
+../Revital-X-SoC/src/peripherals/uart/io_generic_fifo.sv
+../Revital-X-SoC/src/peripherals/uart/uart_interrupt.sv
+../Revital-X-SoC/src/peripherals/uart/uart_rx.sv
+../Revital-X-SoC/src/peripherals/uart/uart_tx.sv
+../Revital-X-SoC/src/peripherals/uart/apb_uart_sv.sv
+soc_coverage_and_assertions.sv
+soc_ref_model_and_scoreboard.sv
+soc_vips.sv
+tb_soc_top_axi_lite_apb.sv
+60
+XDG_SESSION_ID=2077
+XDG_RUNTIME_DIR=/run/user/1002
+XDG_DATA_DIRS=/home/user1/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+VMR_MODE_FLAG=64
+VERDI_HOME=/home/install/synopsys_tools/verdi/verdi/U-2023.03-SP1
+VCS_PATHMAP_PRELOAD_DONE=1
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_HOME=/home/install/synopsys_tools/VCS/vcs/U-2023.03
+VCS_EXEC_DONE=1
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=linux64
+UNAME=/bin/uname
+TOOL_HOME=/home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64
+STARRC_HOME=/home/install/synopsys_tools/starRC/starrc/U-2022.12-SP3
+SSH_TTY=/dev/pts/12
+SSH_CONNECTION=10.20.17.207 54128 10.20.31.216 22
+SSH_CLIENT=10.20.17.207 54128 22
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+SPYGLASS_HOME=/home/install/synopsys_tools/spyglass/spyglass/U-2023.03-SP2/SPYGLASS_HOME
+SNPS_VCS_CLANG_PATH=/home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/clang
+SNPS_INTERNAL_VCS_LINUX_OS=linux
+SELINUX_USE_CURRENT_RANGE=
+SELINUX_ROLE_REQUESTED=
+SELINUX_LEVEL_REQUESTED=
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+QT_PLUGIN_PATH=/usr/lib64/kde4/plugins:/usr/lib/kde4/plugins
+QT_GRAPHICSSYSTEM_CHECKED=1
+QTLIB=/usr/lib64/qt-3.3/lib
+QTINC=/usr/lib64/qt-3.3/include
+QTDIR=/usr/lib64/qt-3.3
+PT_V_HOME=/home/install/synopsys_tools/pT_v/prime/U-2022.12-SP3
+PT_HOME=/home/install/synopsys_tools/PrimeTime/prime/T-2022.03-SP2
+PRIMEWAVE_HOME=/home/install/synopsys_tools/prime_wave/primewave/U-2023.03
+PRIMESIM_HOME=/home/install/synopsys_tools/prime_sim/primesim/U-2023.03
+PRIMEPOWER_HOME=/home/install/synopsys_tools/prime_power/prime/U-2022.12-SP3
+OVA_UUM=0
+NANOTIME_HOME=/home/install/synopsys_tools/nanoTime/nt/U-2022.12-SP3
+MODULESHOME=/usr/share/Modules
+MODULEPATH=/usr/share/Modules/modulefiles:/etc/modulefiles
+LOADEDMODULES=
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LC_ALL=C
+KDEDIRS=/usr
+ICV_HOME_DIR=/home/install/synopsys_tools/hsimplus/icvalidator/U-2022.12-SP2
+ICC2_LM_HOME=/home/install/synopsys_tools/icc2/icc2/U-2022.12-SP3
+ICC2_HOME=/home/install/synopsys_tools/icc2/icc2/U-2022.12-SP3
+HSPICE_HOME=/home/install/synopsys_tools/hspice/hspice/U-2023.03/hspice
+HSIMPLUS_HOME=/home/install/synopsys_tools/hsimplus/hsim/U-2023.03/hsimplus
+HISTCONTROL=ignoredups
+FINESIM_HOME=/home/install/synopsys_tools/finesim/finesim/U-2023.03
+EUCLIDE_HOME=/home/install/synopsys_tools/euclide/linux.gtk.x86_64
+EMBEDIT_HOME=/home/install/synopsys_tools/embedit/embedit/U-2023.03-SP1
+DC_HOME=/home/install/synopsys_tools/syn_vT/syn/T-2022.03-SP5
+CUST_INFRA_HOME=/home/install/synopsys_tools/cust_infra/custominfrastructure/V-2023.12
+CUSTOM_COMPILER_HOME=/home/install/synopsys_tools/cust_infra/customcompiler/V-2023.12
+CUSTOMSIM_HOME=/home/install/synopsys_tools/custom_sim/xa/T-2022.06
+BASH_FUNC_module()=() {  eval `/usr/bin/modulecmd bash $*`_}
+0
+0
+74
+1796285718 ../Revital-X-SoC/src/bus/axi_lite/assertions.svh
+1796285718 ../Revital-X-SoC/src/bus/axi_lite/assign.svh
+1796285718 ../Revital-X-SoC/src/bus/axi_lite/registers.svh
+1796285718 ../Revital-X-SoC/src/bus/axi_lite/typedef.svh
+1796377102 tb_soc_top_axi_lite_apb.sv
+1796377102 soc_vips.sv
+1796372465 soc_ref_model_and_scoreboard.sv
+1796370334 soc_coverage_and_assertions.sv
+1796285718 ../Revital-X-SoC/src/peripherals/uart/apb_uart_sv.sv
+1796285479 ../Revital-X-SoC/src/peripherals/uart/uart_tx.sv
+1796285479 ../Revital-X-SoC/src/peripherals/uart/uart_rx.sv
+1796285479 ../Revital-X-SoC/src/peripherals/uart/uart_interrupt.sv
+1796285479 ../Revital-X-SoC/src/peripherals/uart/io_generic_fifo.sv
+1796285718 ../Revital-X-SoC/src/peripherals/timer/timer.sv
+1796285718 ../Revital-X-SoC/src/peripherals/timer/apb_timer.sv
+1796285718 ../Revital-X-SoC/src/peripherals/spi/spi_master_controller.sv
+1796285718 ../Revital-X-SoC/src/peripherals/spi/spi_master_apb_if.sv
+1796285718 ../Revital-X-SoC/src/peripherals/spi/apb_spi_master.sv
+1796285479 ../Revital-X-SoC/src/peripherals/spi/spi_master_tx.sv
+1796285479 ../Revital-X-SoC/src/peripherals/spi/spi_master_rx.sv
+1796285479 ../Revital-X-SoC/src/peripherals/spi/spi_master_fifo.sv
+1796285479 ../Revital-X-SoC/src/peripherals/spi/spi_master_clkgen.sv
+1796285718 ../Revital-X-SoC/src/peripherals/interrupt/apb_interrupt.sv
+1796285718 ../Revital-X-SoC/src/peripherals/i2c/i2c_master_byte_ctrl.sv
+1796285718 ../Revital-X-SoC/src/peripherals/i2c/i2c_master_bit_ctrl.sv
+1796285718 ../Revital-X-SoC/src/peripherals/i2c/apb_i2c.sv
+1796285718 ../Revital-X-SoC/src/peripherals/gpio/apb_gpio.sv
+1796285479 ../Revital-X-SoC/src/peripherals/apb/apb_master.sv
+1796285479 ../Revital-X-SoC/src/peripherals/apb/apb_if.sv
+1796285718 ../Revital-X-SoC/src/core/rtl/stall_controller.sv
+1796285718 ../Revital-X-SoC/src/core/rtl/instr_ram.sv
+1796377082 ../Revital-X-SoC/src/core/rtl/CoreRV.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/sp_ram.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/register_file.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/pc_mux.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/memtoreg_mux.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/interrupt_controller.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/immediate_generator.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/dp_ram.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/data_ram.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/csr_unit.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/csr_register_file.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/alu_mul_csr_mux.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/alu_in2_mux.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/alu_in1_mux.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/alu.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/Stage2.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/Stage1.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/Pipelined_M.sv
+1796377082 ../Revital-X-SoC/src/core/rtl/Memory_Ctrl.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/LSU_RVX.sv
+1796285479 ../Revital-X-SoC/src/core/rtl/Control_Unit.sv
+1796285718 ../Revital-X-SoC/src/bus/common_cells/cc_addr_decode_dync.sv
+1796285718 ../Revital-X-SoC/src/bus/common_cells/cc_addr_decode.sv
+1796285479 ../Revital-X-SoC/src/bus/common_cells/cc_spill_register_flushable.sv
+1796285479 ../Revital-X-SoC/src/bus/common_cells/cc_spill_register.sv
+1796285479 ../Revital-X-SoC/src/bus/common_cells/cc_rr_arb_tree.sv
+1796285479 ../Revital-X-SoC/src/bus/common_cells/cc_onehot_to_bin.sv
+1796285479 ../Revital-X-SoC/src/bus/common_cells/cc_lzc.sv
+1796285479 ../Revital-X-SoC/src/bus/common_cells/cc_fifo.sv
+1796285479 ../Revital-X-SoC/src/bus/common_cells/cc_fall_through_register.sv
+1796285718 ../Revital-X-SoC/src/bus/axi_lite/peripherals_pkg.sv
+1796285718 ../Revital-X-SoC/src/bus/axi_lite/axi_lite_to_apb.sv
+1796285718 ../Revital-X-SoC/src/bus/axi_lite/axi_intf.sv
+1796369097 ../Revital-X-SoC/src/bridge/corerv_axi_lite_top.sv
+1796285479 ../Revital-X-SoC/src/bridge/core2axi_lite.sv
+1796285718 ../Revital-X-SoC/src/SoC/soc_top_axi_lite_apb.sv
+1796285718 ../Revital-X-SoC/src/SoC/addr_map_pkg.sv
+1796285718 ../Revital-X-SoC/src/bus/axi_lite/axi_pkg.sv
+1796285718 ../Revital-X-SoC/src/bus/common_cells/cc_pkg.sv
+1677384585 /home/install/synopsys_tools/VCS/vcs/U-2023.03/include/cm_vcsd.tab
+1685268911 /home/install/synopsys_tools/verdi/verdi/U-2023.03-SP1/share/PLI/VCS/LINUX64/verdi.tab
+1796370334 cov_hier.cfg
+1677384340 /home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/vcsdp_lite.tab
+4
+1677385575 /home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/libvirsim.so
+1677385060 /home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/liberrorinf.so
+1677385018 /home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/libsnpsmalloc.so
+1677385055 /home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/libvfs.so
+1796377117 simv.daidir
+-1 partitionlib

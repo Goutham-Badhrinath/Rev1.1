@@ -1,0 +1,9 @@
+#!/bin/sh -h 
+PYTHONHOME=/home/install/synopsys_tools/VCS/vcs/U-2023.03/etc/search/pyh
+export PYTHONHOME
+PYTHONPATH=/home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/pylib27
+export PYTHONPATH
+LD_LIBRARY_PATH=/home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib:/home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/lib/pylib27
+export LD_LIBRARY_PATH
+/home/install/synopsys_tools/VCS/vcs/U-2023.03/linux64/bin/vcsfind_create_index.exe  -z  "/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/simv.daidir/debug_dump/fsearch/./idents_iGmkvU.xml.gz" "/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/simv.daidir/debug_dump/fsearch/./idents_tapi.xml.gz" -o "/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/simv.daidir/debug_dump/fsearch/fsearch.db_tmp"
+\mv "/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/simv.daidir/debug_dump/fsearch/fsearch.db_tmp" "/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/simv.daidir/debug_dump/fsearch/fsearch.db"

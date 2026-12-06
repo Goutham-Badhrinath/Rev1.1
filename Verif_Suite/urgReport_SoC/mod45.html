@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: core2axi_lite</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | <a href="groups.html" ><b>groups</b></a> | <a href="tests.html" ><b>tests</b></a> | <a href="asserts.html" ><b>asserts</b></a></div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_core2axi_lite'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_core2axi_lite')">core2axi_lite</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s7 cl rt"> 73.89</td>
+<td class="s9 cl rt"><a href="mod45.html#Line" > 96.36</a></td>
+<td class="s5 cl rt"><a href="mod45.html#Cond" > 55.56</a></td>
+<td class="s6 cl rt"><a href="mod45.html#Toggle" > 68.61</a></td>
+<td class="s7 cl rt"><a href="mod45.html#FSM" > 75.00</a></td>
+<td class="s7 cl rt"><a href="mod45.html#Branch" > 73.91</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/bridge/core2axi_lite.sv')">/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/bridge/core2axi_lite.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod45.html#inst_tag_1075"  onclick="showContent('inst_tag_1075')">tb_soc_top_axi_lite_apb.dut.corerv_i.i_obi_to_axi_lite</a></td>
+<td class="s7 cl rt"> 73.89</td>
+<td class="s9 cl rt"><a href="mod45.html#Line" > 96.36</a></td>
+<td class="s5 cl rt"><a href="mod45.html#Cond" > 55.56</a></td>
+<td class="s6 cl rt"><a href="mod45.html#Toggle" > 68.61</a></td>
+<td class="s7 cl rt"><a href="mod45.html#FSM" > 75.00</a></td>
+<td class="s7 cl rt"><a href="mod45.html#Branch" > 73.91</a></td>
+<td class="wht cl rt"></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_core2axi_lite'>
+<hr>
+<a name="inst_tag_1075"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy2.html#tag_urg_inst_1075" >tb_soc_top_axi_lite_apb.dut.corerv_i.i_obi_to_axi_lite</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s7 cl rt"> 73.89</td>
+<td class="s9 cl rt"><a href="mod45.html#Line" > 96.36</a></td>
+<td class="s5 cl rt"><a href="mod45.html#Cond" > 55.56</a></td>
+<td class="s6 cl rt"><a href="mod45.html#Toggle" > 68.61</a></td>
+<td class="s7 cl rt"><a href="mod45.html#FSM" > 75.00</a></td>
+<td class="s7 cl rt"><a href="mod45.html#Branch" > 73.91</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s7 cl rt"> 73.89</td>
+<td class="s9 cl rt"> 96.36</td>
+<td class="s5 cl rt"> 55.56</td>
+<td class="s6 cl rt"> 68.61</td>
+<td class="s7 cl rt"> 75.00</td>
+<td class="s7 cl rt"> 73.91</td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s7 cl rt"> 72.37</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td class="s7 cl rt"> 72.37</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td><a href="mod66.html#inst_tag_1114" >corerv_i</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td colspan=8>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_core2axi_lite'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod45.html" >core2axi_lite</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>55</td><td>53</td><td>96.36</td></tr>
+<tr class="s9"><td class="lf">ALWAYS</td><td>27</td><td>27</td><td>26</td><td>96.30</td></tr>
+<tr class="s9"><td class="lf">ALWAYS</td><td>73</td><td>28</td><td>27</td><td>96.43</td></tr>
+</table>
+<pre class="code"><br clear=all>
+26                        always_comb begin
+27         1/1              data_gnt_o    = 1'b0;
+28         1/1              data_rvalid_o = 1'b0;
+29         1/1              data_rdata_o  = master.r_data;
+30         1/1              data_err_o    = 1'b0;
+31                      
+32         1/1              master.aw_addr  = addr_q;
+33         1/1              master.aw_prot  = '0;
+34         1/1              master.aw_valid = 1'b0;
+35         1/1              master.w_data   = wdata_q;
+36         1/1              master.w_strb   = strb_q;
+37         1/1              master.w_valid  = 1'b0;
+38         1/1              master.b_ready  = 1'b0;
+39         1/1              master.ar_addr  = addr_q;
+40         1/1              master.ar_prot  = '0;
+41         1/1              master.ar_valid = 1'b0;
+42         1/1              master.r_ready  = 1'b0;
+43                      
+44         1/1              unique case (state_q)
+45                            IDLE: begin
+46                              // The core request is accepted only when its metadata is captured.
+47         1/1                  data_gnt_o = data_req_i;
+48                            end
+49                            WRITE: begin
+50                              // AXI-Lite AW and W are independent channels; keep either VALID high
+51                              // until that individual handshake completes.
+52         1/1                  master.aw_valid = ~aw_done_q;
+53         1/1                  master.w_valid  = ~w_done_q;
+54                            end
+55                            WRITE_RESP: begin
+56         1/1                  master.b_ready  = 1'b1;
+57         1/1                  data_rvalid_o   = master.b_valid; // completion indication to CoreRV
+58         1/1                  data_err_o      = master.b_valid &amp;&amp; (master.b_resp != axi_pkg::RESP_OKAY);
+59                            end
+60                            READ: begin
+61         1/1                  master.ar_valid = 1'b1;
+62                            end
+63                            READ_RESP: begin
+64         1/1                  master.r_ready  = 1'b1;
+65         1/1                  data_rvalid_o   = master.r_valid;
+66         1/1                  data_err_o      = master.r_valid &amp;&amp; (master.r_resp != axi_pkg::RESP_OKAY);
+67                            end
+68         <font color = "red">0/1     ==>        default: ;</font>
+69                          endcase
+70                        end
+71                      
+72                        always_ff @(posedge clk_i or negedge rst_ni) begin
+73         1/1              if (!rst_ni) begin
+74         1/1                state_q   &lt;= IDLE;
+75         1/1                addr_q    &lt;= '0;
+76         1/1                wdata_q   &lt;= '0;
+77         1/1                strb_q    &lt;= '0;
+78         1/1                aw_done_q &lt;= 1'b0;
+79         1/1                w_done_q  &lt;= 1'b0;
+80                          end else begin
+81         1/1                unique case (state_q)
+82         1/1                  IDLE: if (data_req_i) begin
+83         1/1                    addr_q    &lt;= data_addr_i;
+84         1/1                    wdata_q   &lt;= data_wdata_i;
+85         1/1                    strb_q    &lt;= data_be_i;
+86         1/1                    aw_done_q &lt;= 1'b0;
+87         1/1                    w_done_q  &lt;= 1'b0;
+88         1/1                    state_q   &lt;= data_we_i ? WRITE : READ;
+89                              end
+                        MISSING_ELSE
+90                              WRITE: begin
+91         2/2                    if (master.aw_valid &amp;&amp; master.aw_ready) aw_done_q &lt;= 1'b1;
+                   <font color = "red">==>  MISSING_ELSE</font>
+92         2/2                    if (master.w_valid  &amp;&amp; master.w_ready ) w_done_q  &lt;= 1'b1;
+                   <font color = "red">==>  MISSING_ELSE</font>
+93         1/1                    if ((aw_done_q || master.aw_ready) &amp;&amp; (w_done_q || master.w_ready))
+94         1/1                      state_q &lt;= WRITE_RESP;
+                   <font color = "red">==>  MISSING_ELSE</font>
+95                              end
+96         2/2                  WRITE_RESP: if (master.b_valid) state_q &lt;= IDLE;
+                        MISSING_ELSE
+97         2/2                  READ:       if (master.ar_ready) state_q &lt;= READ_RESP;
+                   <font color = "red">==>  MISSING_ELSE</font>
+98         2/2                  READ_RESP:  if (master.r_valid) state_q &lt;= IDLE;
+                        MISSING_ELSE
+99         <font color = "red">0/1     ==>          default: state_q &lt;= IDLE;</font>
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod45.html" >core2axi_lite</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s5"><td class="lf">Conditions</td><td>27</td><td>15</td><td>55.56</td></tr>
+<tr class="s5"><td class="lf">Logical</td><td>27</td><td>15</td><td>55.56</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       58
+ EXPRESSION (master.b_valid &amp;&amp; (master.b_resp != axi_pkg::RESP_OKAY))
+             -------1------    ------------------2------------------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       58
+ SUB-EXPRESSION (master.b_resp != axi_pkg::RESP_OKAY)
+                ------------------1------------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       66
+ EXPRESSION (master.r_valid &amp;&amp; (master.r_resp != axi_pkg::RESP_OKAY))
+             -------1------    ------------------2------------------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       66
+ SUB-EXPRESSION (master.r_resp != axi_pkg::RESP_OKAY)
+                ------------------1------------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       88
+ EXPRESSION (data_we_i ? WRITE : READ)
+             ----1----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       91
+ EXPRESSION (master.aw_valid &amp;&amp; master.aw_ready)
+             -------1-------    -------2-------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       92
+ EXPRESSION (master.w_valid &amp;&amp; master.w_ready)
+             -------1------    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       93
+ EXPRESSION ((aw_done_q || master.aw_ready) &amp;&amp; (w_done_q || master.w_ready))
+             ---------------1--------------    --------------2-------------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       93
+ SUB-EXPRESSION (aw_done_q || master.aw_ready)
+                 ----1----    -------2-------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       93
+ SUB-EXPRESSION (w_done_q || master.w_ready)
+                 ----1---    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod45.html" >core2axi_lite</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s5">
+<td>Totals</td>
+<td class="rt">17</td>
+<td class="rt">10</td>
+<td class="rt">58.82 </td>
+</tr><tr class="s6">
+<td>Total Bits</td>
+<td class="rt">360</td>
+<td class="rt">247</td>
+<td class="rt">68.61 </td>
+</tr><tr class="s7">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">180</td>
+<td class="rt">128</td>
+<td class="rt">71.11 </td>
+</tr><tr class="s6">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">180</td>
+<td class="rt">119</td>
+<td class="rt">66.11 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s6">
+<td>Ports</td>
+<td class="rt">11</td>
+<td class="rt">7</td>
+<td class="rt">63.64 </td>
+</tr><tr class="s7">
+<td>Port Bits</td>
+<td class="rt">214</td>
+<td class="rt">155</td>
+<td class="rt">72.43 </td>
+</tr><tr class="s7">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">107</td>
+<td class="rt">80</td>
+<td class="rt">74.77 </td>
+</tr><tr class="s7">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">107</td>
+<td class="rt">75</td>
+<td class="rt">70.09 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s5">
+<td>Signals</td>
+<td class="rt">6</td>
+<td class="rt">3</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s6">
+<td>Signal Bits</td>
+<td class="rt">146</td>
+<td class="rt">92</td>
+<td class="rt">63.01 </td>
+</tr><tr class="s6">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">73</td>
+<td class="rt">48</td>
+<td class="rt">65.75 </td>
+</tr><tr class="s6">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">73</td>
+<td class="rt">44</td>
+<td class="rt">60.27 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst_ni</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_req_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_gnt_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_rvalid_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_rdata_o[14:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_rdata_o[15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_rdata_o[16]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_rdata_o[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_rdata_o[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_rdata_o[26:19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_rdata_o[27]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_rdata_o[30:28]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_rdata_o[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>data_addr_i[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_addr_i[5:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_addr_i[11:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_addr_i[14:12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_addr_i[29:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_addr_i[30]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_addr_i[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_we_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_be_i[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_wdata_i[28:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_wdata_i[29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_wdata_i[31:30]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>data_err_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>state_q[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>addr_q[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>addr_q[5:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>addr_q[11:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>addr_q[14:12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>addr_q[29:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>addr_q[30]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>addr_q[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>wdata_q[28:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>wdata_q[29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>wdata_q[31:30]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>strb_q[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>strb_q[1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>strb_q[3:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>aw_done_q</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>w_done_q</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="FSM"></a>
+FSM Coverage for Module : <a href="mod45.html" >core2axi_lite</a><br clear=all>
+<table align=left class="noborder">
+<caption><b>Summary for FSM :: state_q</b></caption>
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th><th nowrap width=200></th></tr><tr class="wht">
+<td>States</td>
+<td class="rt">5</td>
+<td class="rt">5</td>
+<td class="rt">100.00</td>
+<td>(Not included in score)</td>
+</tr><tr class="s7">
+<td>Transitions</td>
+<td class="rt">8</td>
+<td class="rt">6</td>
+<td class="rt">75.00 </td>
+<td></td>
+</tr><tr class="wht">
+<td>Sequences</td>
+<td class="rt">0</td>
+<td class="rt">0</td>
+<td></td>
+<td></td>
+</tr></table><br clear=all>
+<b>State, Transition and Sequence Details for FSM :: state_q</b><hr>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">states</td><td>Line No.</td><td class="alfsrt">Covered</td></tr><tr class="uGreen">
+<td nowrap>IDLE</td>
+<td class="rt">74</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>READ</td>
+<td class="rt">88</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>READ_RESP</td>
+<td class="rt">97</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>WRITE</td>
+<td class="rt">88</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>WRITE_RESP</td>
+<td class="rt">94</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<br clear=all>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">transitions</td><td>Line No.</td><td class="alfsrt">Covered</td></tr><tr class="uGreen">
+<td nowrap>IDLE->READ</td>
+<td class="rt">88</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>IDLE->WRITE</td>
+<td class="rt">88</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td nowrap>READ->IDLE</td>
+<td class="rt">74</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>READ->READ_RESP</td>
+<td class="rt">97</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>READ_RESP->IDLE</td>
+<td class="rt">74</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td nowrap>WRITE->IDLE</td>
+<td class="rt">74</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>WRITE->WRITE_RESP</td>
+<td class="rt">94</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>WRITE_RESP->IDLE</td>
+<td class="rt">74</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod45.html" >core2axi_lite</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s7">
+<td>Branches</td>
+<td></td>
+<td class="rt">23</td>
+<td class="rt">17</td>
+<td class="rt">73.91 </td>
+</tr><tr class="s8">
+<td>CASE</td>
+<td class="rt">44</td>
+<td class="rt">6</td>
+<td class="rt">5</td>
+<td class="rt">83.33 </td>
+</tr><tr class="s7">
+<td>IF</td>
+<td class="rt">73</td>
+<td class="rt">17</td>
+<td class="rt">12</td>
+<td class="rt">70.59 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+44             unique case (state_q)
+                      <font color = "red">-1-</font>  
+45               IDLE: begin
+46                 // The core request is accepted only when its metadata is captured.
+47                 data_gnt_o = data_req_i;
+           <font color = "green">        ==></font>
+48               end
+49               WRITE: begin
+50                 // AXI-Lite AW and W are independent channels; keep either VALID high
+51                 // until that individual handshake completes.
+52                 master.aw_valid = ~aw_done_q;
+           <font color = "green">        ==></font>
+53                 master.w_valid  = ~w_done_q;
+54               end
+55               WRITE_RESP: begin
+56                 master.b_ready  = 1'b1;
+           <font color = "green">        ==></font>
+57                 data_rvalid_o   = master.b_valid; // completion indication to CoreRV
+58                 data_err_o      = master.b_valid && (master.b_resp != axi_pkg::RESP_OKAY);
+59               end
+60               READ: begin
+61                 master.ar_valid = 1'b1;
+           <font color = "green">        ==></font>
+62               end
+63               READ_RESP: begin
+64                 master.r_ready  = 1'b1;
+           <font color = "green">        ==></font>
+65                 data_rvalid_o   = master.r_valid;
+66                 data_err_o      = master.r_valid && (master.r_resp != axi_pkg::RESP_OKAY);
+67               end
+68               default: ;
+           <font color = "red">      ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>IDLE </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>WRITE </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>WRITE_RESP </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>READ </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>READ_RESP </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+73             if (!rst_ni) begin
+               <font color = "green">-1-</font>  
+74               state_q   <= IDLE;
+           <font color = "green">      ==></font>
+75               addr_q    <= '0;
+76               wdata_q   <= '0;
+77               strb_q    <= '0;
+78               aw_done_q <= 1'b0;
+79               w_done_q  <= 1'b0;
+80             end else begin
+81               unique case (state_q)
+                        <font color = "red">-2-</font>  
+82                 IDLE: if (data_req_i) begin
+                         <font color = "green">-3-</font>  
+83                   addr_q    <= data_addr_i;
+84                   wdata_q   <= data_wdata_i;
+85                   strb_q    <= data_be_i;
+86                   aw_done_q <= 1'b0;
+87                   w_done_q  <= 1'b0;
+88                   state_q   <= data_we_i ? WRITE : READ;
+                                            <font color = "green">-4-</font>  
+                                            <font color = "green">==></font>  
+                                            <font color = "green">==></font>  
+89                 end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+90                 WRITE: begin
+91                   if (master.aw_valid && master.aw_ready) aw_done_q <= 1'b1;
+                     <font color = "red">-5-</font>  
+           <font color = "green">          ==></font>
+                     MISSING_ELSE
+           <font color = "red">          ==></font>
+92                   if (master.w_valid  && master.w_ready ) w_done_q  <= 1'b1;
+                     <font color = "red">-6-</font>  
+           <font color = "green">          ==></font>
+                     MISSING_ELSE
+           <font color = "red">          ==></font>
+93                   if ((aw_done_q || master.aw_ready) && (w_done_q || master.w_ready))
+                     <font color = "red">-7-</font>  
+94                     state_q <= WRITE_RESP;
+           <font color = "green">            ==></font>
+                       MISSING_ELSE
+           <font color = "red">            ==></font>
+95                 end
+96                 WRITE_RESP: if (master.b_valid) state_q <= IDLE;
+                               <font color = "green">-8-</font>  
+           <font color = "green">        ==></font>
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+97                 READ:       if (master.ar_ready) state_q <= READ_RESP;
+                               <font color = "red">-9-</font>  
+           <font color = "green">        ==></font>
+                   MISSING_ELSE
+           <font color = "red">        ==></font>
+98                 READ_RESP:  if (master.r_valid) state_q <= IDLE;
+                               <font color = "green">-10-</font>  
+           <font color = "green">        ==></font>
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+99                 default: state_q <= IDLE;
+           <font color = "red">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>-7-</th><th nowrap width=80>-8-</th><th nowrap width=80>-9-</th><th nowrap width=80>-10-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>IDLE </td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>IDLE </td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>IDLE </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>WRITE </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>WRITE </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>WRITE </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>WRITE </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>WRITE </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>WRITE </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>WRITE_RESP </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>WRITE_RESP </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>READ </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>READ </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>READ_RESP </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>READ_RESP </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_1075">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#FSM">FSM</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_core2axi_lite">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#FSM">FSM</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

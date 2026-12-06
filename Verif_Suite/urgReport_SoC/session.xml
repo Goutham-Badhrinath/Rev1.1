@@ -1,0 +1,63 @@
+<session version="1.1" release="U-2023.03" timestp="2026-12-04 10:02:37 GMT">
+  <info>
+    <attr name="datetime" value="Fri Dec  4 15:33:15 2026
+"/>
+    <attr name="command" value="urg -dir cov_work/simv.vdb -report urgReport_SoC"/>
+    <attr name="top_instance" value="tb_soc_top_axi_lite_apb"/>
+  </info>
+  <hvp>
+    <datadef>
+      <metdef name="Line" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Cond" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Toggle" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="FSM" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Branch" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Assert" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Group" type="percent" aggregator="average" builtin="1" />
+    </datadef>
+  </hvp>
+  <old_coverage>
+  <scope type="top" name="top">
+    <metric name="Line" value="2026/2530" />
+    <metric name="Cond" value="5047/23690" />
+    <metric name="Toggle" value="19677/51594" />
+    <metric name="FSM" value="55/123" />
+    <metric name="Branch" value="907/1294" />
+    <metric name="Assert" value="25/33" />
+    <metric name="Group" value="90.6667%" />
+  </scope>
+  <scope type="instance" name="top">
+  </scope>
+  <scope type="group" name="top">
+    <scope type="group" name="tb_soc_top_axi_lite_apb.u_cov_sva::cg_axi_lite_bus">
+      <metric name="Group" value="83.3333%" />
+    </scope>
+    <scope type="group" name="tb_soc_top_axi_lite_apb.u_cov_sva::cg_core_and_adapter">
+      <metric name="Group" value="84.2857%" />
+    </scope>
+    <scope type="group" name="tb_soc_top_axi_lite_apb.u_cov_sva::cg_interrupt_subsystem">
+      <metric name="Group" value="85.7143%" />
+    </scope>
+    <scope type="group" name="tb_soc_top_axi_lite_apb.u_cov_sva::cg_peripheral_registers">
+      <metric name="Group" value="100%" />
+    </scope>
+    <scope type="group" name="tb_soc_top_axi_lite_apb.u_cov_sva::cg_apb_bus">
+      <metric name="Group" value="100%" />
+    </scope>
+  </scope>
+  <scope type="assert" name="Statistics">
+    <scorelist type="total" name="Design Hierarchy Assert">
+      <score name="Assert" value="25/33" />
+      <score name="Score" value="75.76" />
+    </scorelist>
+    <scorelist type="total" name="Module List Assert">
+      <score name="Assert" value="24/30" />
+      <score name="Score" value="80.00" />
+    </scorelist>
+    <scorelist type="total" name="Assertion">
+      <score name="Assert" value="25/33" />
+      <score name="Score" value="75.76" />
+    </scorelist>
+  </scope>
+  </old_coverage>
+</session>

@@ -1,0 +1,2206 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: apb_gpio</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | <a href="groups.html" ><b>groups</b></a> | <a href="tests.html" ><b>tests</b></a> | <a href="asserts.html" ><b>asserts</b></a></div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_apb_gpio'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_apb_gpio')">apb_gpio</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s6 cl rt"> 67.05</td>
+<td class="s8 cl rt"><a href="mod18.html#Line" > 85.37</a></td>
+<td class="s8 cl rt"><a href="mod18.html#Cond" > 82.76</a></td>
+<td class="s1 cl rt"><a href="mod18.html#Toggle" > 13.58</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod18.html#Branch" > 86.49</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/peripherals/gpio/apb_gpio.sv')">/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/peripherals/gpio/apb_gpio.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod18.html#inst_tag_23"  onclick="showContent('inst_tag_23')">tb_soc_top_axi_lite_apb.dut.i_gpio</a></td>
+<td class="s6 cl rt"> 67.05</td>
+<td class="s8 cl rt"><a href="mod18.html#Line" > 85.37</a></td>
+<td class="s8 cl rt"><a href="mod18.html#Cond" > 82.76</a></td>
+<td class="s1 cl rt"><a href="mod18.html#Toggle" > 13.58</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod18.html#Branch" > 86.49</a></td>
+<td class="wht cl rt"></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_apb_gpio'>
+<hr>
+<a name="inst_tag_23"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy2.html#tag_urg_inst_23" >tb_soc_top_axi_lite_apb.dut.i_gpio</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s6 cl rt"> 67.05</td>
+<td class="s8 cl rt"><a href="mod18.html#Line" > 85.37</a></td>
+<td class="s8 cl rt"><a href="mod18.html#Cond" > 82.76</a></td>
+<td class="s1 cl rt"><a href="mod18.html#Toggle" > 13.58</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod18.html#Branch" > 86.49</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s6 cl rt"> 67.05</td>
+<td class="s8 cl rt"> 85.37</td>
+<td class="s8 cl rt"> 82.76</td>
+<td class="s1 cl rt"> 13.58</td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"> 86.49</td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s1 cl rt"> 18.63</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td class="s1 cl rt"> 18.63</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td><a href="mod61.html#inst_tag_1094" >dut</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td colspan=8>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_apb_gpio'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod18.html" >apb_gpio</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s8"><td class="lf">TOTAL</td><td></td><td>82</td><td>70</td><td>85.37</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>84</td><td>4</td><td>4</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>99</td><td>3</td><td>3</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>112</td><td>7</td><td>7</td><td>100.00</td></tr>
+<tr class="s8"><td class="lf">ALWAYS</td><td>128</td><td>52</td><td>44</td><td>84.62</td></tr>
+<tr class="s7"><td class="lf">ALWAYS</td><td>213</td><td>16</td><td>12</td><td>75.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+83                              
+84         1/1                  s_gpio_intstatus_next = r_gpio_intstatus; // Keep previous interrupt status
+85                              
+86         1/1                  s_gpio_intstatus_next = s_gpio_intstatus_next &amp; ~s_intclr; // Clear requested interrupt bits
+87                      
+88         1/1                  s_gpio_intstatus_next = s_gpio_intstatus_next | s_is_int_all; // Add new hardware interrupts
+89                              
+90         1/1                  s_gpio_intstatus_next = s_gpio_intstatus_next | s_intset; // Software-triggered interrupts
+91                      
+92                          end
+93                      
+94                          // Interrupt status update
+95                          assign interrupt = HRESETn &amp; |(s_gpio_intstatus_next &amp; ~r_gpio_intmask); 
+96                      
+97                          always_ff @(posedge HCLK, negedge HRESETn)
+98                          begin
+99         1/1                  if(!HRESETn)
+100                             begin
+101        1/1                      r_gpio_intstatus  &lt;= 32'h0;
+102                             end
+103                             else
+104                             begin
+105        1/1                      r_gpio_intstatus &lt;= s_gpio_intstatus_next;
+106                             end
+107                         end
+108                     
+109                         // Metastable inputs
+110                         always_ff @(posedge HCLK, negedge HRESETn)
+111                         begin
+112        1/1                  if(!HRESETn)
+113                             begin
+114        1/1                      r_gpio_sync0    &lt;= 'h0;
+115        1/1                      r_gpio_sync1    &lt;= 'h0;
+116        1/1                      r_gpio_in       &lt;= 'h0;
+117                             end
+118                             else 
+119                             begin
+120        1/1                      r_gpio_sync0    &lt;= gpio_in;      //first 2 sync for metastability resolving
+121        1/1                      r_gpio_sync1    &lt;= r_gpio_sync0;
+122        1/1                      r_gpio_in       &lt;= r_gpio_sync1; //last reg used for edge detection
+123                             end
+124                         end
+125                     
+126                         always_ff @(posedge HCLK, negedge HRESETn) 
+127                         begin
+128        1/1                  if(!HRESETn) 
+129                             begin
+130        1/1                      r_gpio_inten    &lt;=  '0;
+131        1/1                      r_gpio_inttype0 &lt;=  '0;
+132        1/1                      r_gpio_inttype1 &lt;=  '0;
+133        1/1                      r_gpio_out      &lt;=  '0;
+134        1/1                      r_gpio_dir      &lt;=  '0;
+135        1/1                      r_gpio_intmask  &lt;=  '0;
+136        1/1                      for (int i=0;i&lt;32;i++)
+137        1/1                          gpio_padcfg[i]  &lt;=  4'b0010; // DS=high, PE=disabled
+138                             end
+139                             else
+140                             begin
+141        1/1                      if (write_enable)
+142                                 begin
+143        1/1                          case (PADDR)
+144                                     REG_PADDIR:
+145        1/1                              r_gpio_dir      &lt;= PWDATA;
+146                                     REG_PADOUT:
+147        1/1                              r_gpio_out      &lt;= PWDATA;
+148                                     REG_PADOUTSET:
+149        1/1                              r_gpio_out      &lt;= r_gpio_out | PWDATA;
+150                                     REG_PADOUTCLR:
+151        1/1                              r_gpio_out      &lt;= r_gpio_out &amp; ~PWDATA;
+152                                     REG_INTEN:
+153        1/1                              r_gpio_inten    &lt;= PWDATA;
+154                                     REG_INTMASK:
+155        1/1                              r_gpio_intmask  &lt;= PWDATA;
+156                                     REG_INTTYPE0:
+157        1/1                              r_gpio_inttype0 &lt;= PWDATA;
+158                                     REG_INTTYPE1:
+159        1/1                              r_gpio_inttype1 &lt;= PWDATA;
+160                                     REG_PADCFG0:
+161                                     begin
+162        <font color = "red">0/1     ==>                      gpio_padcfg[0]  &lt;= PWDATA[3:0];</font>
+163        <font color = "red">0/1     ==>                      gpio_padcfg[1]  &lt;= PWDATA[7:4];</font>
+164        <font color = "red">0/1     ==>                      gpio_padcfg[2]  &lt;= PWDATA[11:8];</font>
+165        <font color = "red">0/1     ==>                      gpio_padcfg[3]  &lt;= PWDATA[15:12];</font>
+166        <font color = "red">0/1     ==>                      gpio_padcfg[4]  &lt;= PWDATA[19:16];</font>
+167        <font color = "red">0/1     ==>                      gpio_padcfg[5]  &lt;= PWDATA[23:20];</font>
+168        <font color = "red">0/1     ==>                      gpio_padcfg[6]  &lt;= PWDATA[27:24];</font>
+169        <font color = "red">0/1     ==>                      gpio_padcfg[7]  &lt;= PWDATA[31:28];</font>
+170                                     end
+171                                     REG_PADCFG1:
+172                                     begin
+173        1/1                              gpio_padcfg[8]  &lt;= PWDATA[3:0];
+174        1/1                              gpio_padcfg[9]  &lt;= PWDATA[7:4];
+175        1/1                              gpio_padcfg[10] &lt;= PWDATA[11:8];
+176        1/1                              gpio_padcfg[11] &lt;= PWDATA[15:12];
+177        1/1                              gpio_padcfg[12] &lt;= PWDATA[19:16];
+178        1/1                              gpio_padcfg[13] &lt;= PWDATA[23:20];
+179        1/1                              gpio_padcfg[14] &lt;= PWDATA[27:24];
+180        1/1                              gpio_padcfg[15] &lt;= PWDATA[31:28];
+181                                     end
+182                                     REG_PADCFG2:
+183                                     begin
+184        1/1                              gpio_padcfg[16] &lt;= PWDATA[3:0];
+185        1/1                              gpio_padcfg[17] &lt;= PWDATA[7:4];
+186        1/1                              gpio_padcfg[18] &lt;= PWDATA[11:8];
+187        1/1                              gpio_padcfg[19] &lt;= PWDATA[15:12];
+188        1/1                              gpio_padcfg[20] &lt;= PWDATA[19:16];
+189        1/1                              gpio_padcfg[21] &lt;= PWDATA[23:20];
+190        1/1                              gpio_padcfg[22] &lt;= PWDATA[27:24];
+191        1/1                              gpio_padcfg[23] &lt;= PWDATA[31:28];
+192                                     end
+193                                     REG_PADCFG3:
+194                                     begin
+195        1/1                              gpio_padcfg[24] &lt;= PWDATA[3:0];
+196        1/1                              gpio_padcfg[25] &lt;= PWDATA[7:4];
+197        1/1                              gpio_padcfg[26] &lt;= PWDATA[11:8];
+198        1/1                              gpio_padcfg[27] &lt;= PWDATA[15:12];
+199        1/1                              gpio_padcfg[28] &lt;= PWDATA[19:16];
+200        1/1                              gpio_padcfg[29] &lt;= PWDATA[23:20];
+201        1/1                              gpio_padcfg[30] &lt;= PWDATA[27:24];
+202        1/1                              gpio_padcfg[31] &lt;= PWDATA[31:28];
+203                                     end
+204                                     default:
+205        1/1                              ; //invalid address write attempt
+206                                     endcase
+207                                 end
+                        MISSING_ELSE
+208                             end
+209                         end //always
+210                     
+211                         always_comb
+212                         begin
+213        1/1                  PRDATA = 32'h0;
+214        1/1                  if (read_enable)
+215                             begin
+216        1/1                      case (PADDR)
+217                                 REG_PADDIR:
+218        1/1                          PRDATA = r_gpio_dir;
+219                                 REG_PADIN:
+220        1/1                          PRDATA = r_gpio_sync1;
+221                                 REG_PADOUT:
+222        1/1                          PRDATA = r_gpio_out;
+223                                 REG_INTEN:
+224        <font color = "red">0/1     ==>                  PRDATA = r_gpio_inten;</font>
+225                                 REG_INTMASK:
+226        1/1                          PRDATA = r_gpio_intmask;
+227                                 REG_INTTYPE0:
+228        <font color = "red">0/1     ==>                  PRDATA = r_gpio_inttype0;</font>
+229                                 REG_INTTYPE1:
+230        <font color = "red">0/1     ==>                  PRDATA = r_gpio_inttype1;</font>
+231                                 REG_INTSTATUS:
+232        1/1                          PRDATA = s_gpio_intstatus_next;
+233                                 REG_PADCFG0:
+234        1/1                          PRDATA = {gpio_padcfg[7],gpio_padcfg[6],gpio_padcfg[5],gpio_padcfg[4],gpio_padcfg[3],gpio_padcfg[2],gpio_padcfg[1],gpio_padcfg[0]};
+235                                 REG_PADCFG1:
+236        1/1                          PRDATA = {gpio_padcfg[15],gpio_padcfg[14],gpio_padcfg[13],gpio_padcfg[12],gpio_padcfg[11],gpio_padcfg[10],gpio_padcfg[9],gpio_padcfg[8]};
+237                                 REG_PADCFG2:
+238        1/1                          PRDATA = {gpio_padcfg[23],gpio_padcfg[22],gpio_padcfg[21],gpio_padcfg[20],gpio_padcfg[19],gpio_padcfg[18],gpio_padcfg[17],gpio_padcfg[16]};
+239                                 REG_PADCFG3:
+240        1/1                          PRDATA = {gpio_padcfg[31],gpio_padcfg[30],gpio_padcfg[29],gpio_padcfg[28],gpio_padcfg[27],gpio_padcfg[26],gpio_padcfg[25],gpio_padcfg[24]};
+241                                 default:
+242        <font color = "red">0/1     ==>                  PRDATA = 32'h0;</font>
+243                                 endcase
+244                             end
+                        MISSING_ELSE
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod18.html" >apb_gpio</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s8"><td class="lf">Conditions</td><td>29</td><td>24</td><td>82.76</td></tr>
+<tr class="s8"><td class="lf">Logical</td><td>29</td><td>24</td><td>82.76</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       56
+ EXPRESSION (PSEL &amp;&amp; PENABLE &amp;&amp; PWRITE)
+             --1-    ---2---    ---3--
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       57
+ EXPRESSION (PSEL &amp;&amp; PENABLE &amp;&amp; ((!PWRITE)))
+             --1-    ---2---    -----3-----
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       78
+ EXPRESSION ((PSEL &amp;&amp; PENABLE &amp;&amp; PWRITE &amp;&amp; (s_apb_addr == gpio_pkg::REG_INTCLR)) ? PWDATA : 32'b0)
+             ---------------------------------1---------------------------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       78
+ SUB-EXPRESSION (PSEL &amp;&amp; PENABLE &amp;&amp; PWRITE &amp;&amp; (s_apb_addr == gpio_pkg::REG_INTCLR))
+                 --1-    ---2---    ---3--    ------------------4-----------------
+</pre>
+<table class="noborder">
+<col span="4" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>-4-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       78
+ SUB-EXPRESSION (s_apb_addr == gpio_pkg::REG_INTCLR)
+                ------------------1-----------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       79
+ EXPRESSION ((PSEL &amp;&amp; PENABLE &amp;&amp; PWRITE &amp;&amp; (s_apb_addr == gpio_pkg::REG_INTSET)) ? PWDATA : 32'b0)
+             ---------------------------------1---------------------------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       79
+ SUB-EXPRESSION (PSEL &amp;&amp; PENABLE &amp;&amp; PWRITE &amp;&amp; (s_apb_addr == gpio_pkg::REG_INTSET))
+                 --1-    ---2---    ---3--    ------------------4-----------------
+</pre>
+<table class="noborder">
+<col span="4" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>-4-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       79
+ SUB-EXPRESSION (s_apb_addr == gpio_pkg::REG_INTSET)
+                ------------------1-----------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       95
+ EXPRESSION (HRESETn &amp; ((|(s_gpio_intstatus_next &amp; (~r_gpio_intmask)))))
+             ---1---   ------------------------2-----------------------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod18.html" >apb_gpio</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s1">
+<td>Totals</td>
+<td class="rt">39</td>
+<td class="rt">7</td>
+<td class="rt">17.95 </td>
+</tr><tr class="s1">
+<td>Total Bits</td>
+<td class="rt">1988</td>
+<td class="rt">270</td>
+<td class="rt">13.58 </td>
+</tr><tr class="s1">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">994</td>
+<td class="rt">166</td>
+<td class="rt">16.70 </td>
+</tr><tr class="s1">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">994</td>
+<td class="rt">104</td>
+<td class="rt">10.46 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s3">
+<td>Ports</td>
+<td class="rt">16</td>
+<td class="rt">5</td>
+<td class="rt">31.25 </td>
+</tr><tr class="s2">
+<td>Port Bits</td>
+<td class="rt">680</td>
+<td class="rt">198</td>
+<td class="rt">29.12 </td>
+</tr><tr class="s3">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">340</td>
+<td class="rt">110</td>
+<td class="rt">32.35 </td>
+</tr><tr class="s2">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">340</td>
+<td class="rt">88</td>
+<td class="rt">25.88 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s0">
+<td>Signals</td>
+<td class="rt">23</td>
+<td class="rt">2</td>
+<td class="rt">8.70  </td>
+</tr><tr class="s0">
+<td>Signal Bits</td>
+<td class="rt">1308</td>
+<td class="rt">72</td>
+<td class="rt">5.50  </td>
+</tr><tr class="s0">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">654</td>
+<td class="rt">56</td>
+<td class="rt">8.56  </td>
+</tr><tr class="s0">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">654</td>
+<td class="rt">16</td>
+<td class="rt">2.45  </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>HCLK</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>HRESETn</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[5:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[11:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[28:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[31:30]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWRITE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PSEL</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PENABLE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PRDATA[10:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[14:12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[16:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[21]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[26:23]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[27]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[30:28]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PREADY</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PSLVERR</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_in[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>gpio_in[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>gpio_in[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>gpio_in_sync[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_in_sync[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_in_sync[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[10]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[16:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[17]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[20:19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[21]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_out[31:23]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[5:3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[8:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[10]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[16:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[17]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[21]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[24:23]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[25]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[27]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[28]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[30]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_dir[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[8][0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[8][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[8][2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[9][0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[9][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[9][2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[10][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[11][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[12][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[13][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[14][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[15][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[16][0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[16][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[16][2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[17][0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[17][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[17][2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[18][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[19][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[20][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[21][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[22][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[23][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[24][0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[24][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[24][2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[25][0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[25][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[25][2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[26][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[27][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[28][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[29][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[30][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>gpio_padcfg[31][1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>Other bits of gpio_padcfg[31:0][3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>interrupt</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>r_gpio_inten[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_inten[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_inten[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_intmask[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_intmask[1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_intmask[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_intmask[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_intmask[4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_intmask[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_intmask[6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_intmask[31:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_inttype0[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_inttype1[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_inttype1[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_inttype1[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_intstatus[0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_intstatus[4:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_intstatus[5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_intstatus[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_gpio_intstatus_next[0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_gpio_intstatus_next[4:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_gpio_intstatus_next[5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_gpio_intstatus_next[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_intclr[0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_intclr[4:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_intclr[5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_intclr[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_intset[0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_intset[31:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_out[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_out[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_out[6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_out[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_out[8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_out[9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_out[10]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_out[11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_out[12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_out[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_out[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_out[16:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_out[17]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_out[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_out[20:19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_out[21]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_out[22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_out[31:23]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[5:3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[8:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[10]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[16:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[17]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[21]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[24:23]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[25]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[27]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[28]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_dir[30]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_dir[31]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_sync0[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_sync0[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_sync0[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_sync1[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_sync1[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_sync1[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_in[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_gpio_in[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_gpio_in[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_gpio_rise[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_gpio_rise[5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_gpio_rise[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_gpio_fall[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_is_int_rise[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_is_int_rise[5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_is_int_rise[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_is_int_fall[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_is_int_lev0[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_is_int_lev1[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_is_int_all[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_is_int_all[5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_is_int_all[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>write_enable</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>read_enable</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_apb_addr[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_apb_addr[5:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_apb_addr[11:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod18.html" >apb_gpio</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s8">
+<td>Branches</td>
+<td></td>
+<td class="rt">37</td>
+<td class="rt">32</td>
+<td class="rt">86.49 </td>
+</tr><tr class="s10">
+<td>TERNARY</td>
+<td class="rt">78</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>TERNARY</td>
+<td class="rt">79</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">99</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">112</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s9">
+<td>IF</td>
+<td class="rt">128</td>
+<td class="rt">15</td>
+<td class="rt">14</td>
+<td class="rt">93.33 </td>
+</tr><tr class="s7">
+<td>IF</td>
+<td class="rt">214</td>
+<td class="rt">14</td>
+<td class="rt">10</td>
+<td class="rt">71.43 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+78             assign s_intclr = (PSEL && PENABLE && PWRITE && s_apb_addr == REG_INTCLR) ? PWDATA : 32'h0;
+                                                                                         <font color = "green">-1-</font>  
+                                                                                         <font color = "green">==></font>  
+                                                                                         <font color = "green">==></font>  
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+79             assign s_intset = (PSEL && PENABLE && PWRITE && s_apb_addr == REG_INTSET) ? PWDATA : 32'h0;
+                                                                                         <font color = "green">-1-</font>  
+                                                                                         <font color = "green">==></font>  
+                                                                                         <font color = "green">==></font>  
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+99                 if(!HRESETn)
+                   <font color = "green">-1-</font>  
+100                begin
+101                    r_gpio_intstatus  <= 32'h0;
+           <font color = "green">            ==></font>
+102                end
+103                else
+104                begin
+105                    r_gpio_intstatus <= s_gpio_intstatus_next;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+112                if(!HRESETn)
+                   <font color = "green">-1-</font>  
+113                begin
+114                    r_gpio_sync0    <= 'h0;
+           <font color = "green">            ==></font>
+115                    r_gpio_sync1    <= 'h0;
+116                    r_gpio_in       <= 'h0;
+117                end
+118                else 
+119                begin
+120                    r_gpio_sync0    <= gpio_in;      //first 2 sync for metastability resolving
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+128                if(!HRESETn) 
+                   <font color = "green">-1-</font>  
+129                begin
+130                    r_gpio_inten    <=  '0;
+           <font color = "green">            ==></font>
+131                    r_gpio_inttype0 <=  '0;
+132                    r_gpio_inttype1 <=  '0;
+133                    r_gpio_out      <=  '0;
+134                    r_gpio_dir      <=  '0;
+135                    r_gpio_intmask  <=  '0;
+136                    for (int i=0;i<32;i++)
+137                        gpio_padcfg[i]  <=  4'b0010; // DS=high, PE=disabled
+138                end
+139                else
+140                begin
+141                    if (write_enable)
+                       <font color = "green">-2-</font>  
+142                    begin
+143                        case (PADDR)
+                           <font color = "red">-3-</font>  
+144                        REG_PADDIR:
+145                            r_gpio_dir      <= PWDATA;
+           <font color = "green">                    ==></font>
+146                        REG_PADOUT:
+147                            r_gpio_out      <= PWDATA;
+           <font color = "green">                    ==></font>
+148                        REG_PADOUTSET:
+149                            r_gpio_out      <= r_gpio_out | PWDATA;
+           <font color = "green">                    ==></font>
+150                        REG_PADOUTCLR:
+151                            r_gpio_out      <= r_gpio_out & ~PWDATA;
+           <font color = "green">                    ==></font>
+152                        REG_INTEN:
+153                            r_gpio_inten    <= PWDATA;
+           <font color = "green">                    ==></font>
+154                        REG_INTMASK:
+155                            r_gpio_intmask  <= PWDATA;
+           <font color = "green">                    ==></font>
+156                        REG_INTTYPE0:
+157                            r_gpio_inttype0 <= PWDATA;
+           <font color = "green">                    ==></font>
+158                        REG_INTTYPE1:
+159                            r_gpio_inttype1 <= PWDATA;
+           <font color = "green">                    ==></font>
+160                        REG_PADCFG0:
+161                        begin
+162                            gpio_padcfg[0]  <= PWDATA[3:0];
+           <font color = "red">                    ==></font>
+163                            gpio_padcfg[1]  <= PWDATA[7:4];
+164                            gpio_padcfg[2]  <= PWDATA[11:8];
+165                            gpio_padcfg[3]  <= PWDATA[15:12];
+166                            gpio_padcfg[4]  <= PWDATA[19:16];
+167                            gpio_padcfg[5]  <= PWDATA[23:20];
+168                            gpio_padcfg[6]  <= PWDATA[27:24];
+169                            gpio_padcfg[7]  <= PWDATA[31:28];
+170                        end
+171                        REG_PADCFG1:
+172                        begin
+173                            gpio_padcfg[8]  <= PWDATA[3:0];
+           <font color = "green">                    ==></font>
+174                            gpio_padcfg[9]  <= PWDATA[7:4];
+175                            gpio_padcfg[10] <= PWDATA[11:8];
+176                            gpio_padcfg[11] <= PWDATA[15:12];
+177                            gpio_padcfg[12] <= PWDATA[19:16];
+178                            gpio_padcfg[13] <= PWDATA[23:20];
+179                            gpio_padcfg[14] <= PWDATA[27:24];
+180                            gpio_padcfg[15] <= PWDATA[31:28];
+181                        end
+182                        REG_PADCFG2:
+183                        begin
+184                            gpio_padcfg[16] <= PWDATA[3:0];
+           <font color = "green">                    ==></font>
+185                            gpio_padcfg[17] <= PWDATA[7:4];
+186                            gpio_padcfg[18] <= PWDATA[11:8];
+187                            gpio_padcfg[19] <= PWDATA[15:12];
+188                            gpio_padcfg[20] <= PWDATA[19:16];
+189                            gpio_padcfg[21] <= PWDATA[23:20];
+190                            gpio_padcfg[22] <= PWDATA[27:24];
+191                            gpio_padcfg[23] <= PWDATA[31:28];
+192                        end
+193                        REG_PADCFG3:
+194                        begin
+195                            gpio_padcfg[24] <= PWDATA[3:0];
+           <font color = "green">                    ==></font>
+196                            gpio_padcfg[25] <= PWDATA[7:4];
+197                            gpio_padcfg[26] <= PWDATA[11:8];
+198                            gpio_padcfg[27] <= PWDATA[15:12];
+199                            gpio_padcfg[28] <= PWDATA[19:16];
+200                            gpio_padcfg[29] <= PWDATA[23:20];
+201                            gpio_padcfg[30] <= PWDATA[27:24];
+202                            gpio_padcfg[31] <= PWDATA[31:28];
+203                        end
+204                        default:
+205                            ; //invalid address write attempt
+           <font color = "green">                    ==></font>
+206                        endcase
+207                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADDIR </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADOUT </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADOUTSET </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADOUTCLR </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_INTEN </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_INTMASK </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_INTTYPE0 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_INTTYPE1 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADCFG0 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADCFG1 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADCFG2 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADCFG3 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>default</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+214                if (read_enable)
+                   <font color = "green">-1-</font>  
+215                begin
+216                    case (PADDR)
+                       <font color = "red">-2-</font>  
+217                    REG_PADDIR:
+218                        PRDATA = r_gpio_dir;
+           <font color = "green">                ==></font>
+219                    REG_PADIN:
+220                        PRDATA = r_gpio_sync1;
+           <font color = "green">                ==></font>
+221                    REG_PADOUT:
+222                        PRDATA = r_gpio_out;
+           <font color = "green">                ==></font>
+223                    REG_INTEN:
+224                        PRDATA = r_gpio_inten;
+           <font color = "red">                ==></font>
+225                    REG_INTMASK:
+226                        PRDATA = r_gpio_intmask;
+           <font color = "green">                ==></font>
+227                    REG_INTTYPE0:
+228                        PRDATA = r_gpio_inttype0;
+           <font color = "red">                ==></font>
+229                    REG_INTTYPE1:
+230                        PRDATA = r_gpio_inttype1;
+           <font color = "red">                ==></font>
+231                    REG_INTSTATUS:
+232                        PRDATA = s_gpio_intstatus_next;
+           <font color = "green">                ==></font>
+233                    REG_PADCFG0:
+234                        PRDATA = {gpio_padcfg[7],gpio_padcfg[6],gpio_padcfg[5],gpio_padcfg[4],gpio_padcfg[3],gpio_padcfg[2],gpio_padcfg[1],gpio_padcfg[0]};
+           <font color = "green">                ==></font>
+235                    REG_PADCFG1:
+236                        PRDATA = {gpio_padcfg[15],gpio_padcfg[14],gpio_padcfg[13],gpio_padcfg[12],gpio_padcfg[11],gpio_padcfg[10],gpio_padcfg[9],gpio_padcfg[8]};
+           <font color = "green">                ==></font>
+237                    REG_PADCFG2:
+238                        PRDATA = {gpio_padcfg[23],gpio_padcfg[22],gpio_padcfg[21],gpio_padcfg[20],gpio_padcfg[19],gpio_padcfg[18],gpio_padcfg[17],gpio_padcfg[16]};
+           <font color = "green">                ==></font>
+239                    REG_PADCFG3:
+240                        PRDATA = {gpio_padcfg[31],gpio_padcfg[30],gpio_padcfg[29],gpio_padcfg[28],gpio_padcfg[27],gpio_padcfg[26],gpio_padcfg[25],gpio_padcfg[24]};
+           <font color = "green">                ==></font>
+241                    default:
+242                        PRDATA = 32'h0;
+           <font color = "red">                ==></font>
+243                    endcase
+244                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADDIR </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADIN </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADOUT </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_INTEN </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_INTMASK </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_INTTYPE0 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_INTTYPE1 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_INTSTATUS </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADCFG0 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADCFG1 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADCFG2 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>gpio_pkg::REG_PADCFG3 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_23">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_apb_gpio">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

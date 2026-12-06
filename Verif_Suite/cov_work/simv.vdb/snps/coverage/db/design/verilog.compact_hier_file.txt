@@ -1,0 +1,4 @@
+\$unit::../Revital-X-SoC/src/SoC/addr_map_pkg.sv::../Revital-X-SoC/src/SoC/soc_top_axi_lite_apb.sv...@2586417097 00
+tb_soc_top_axi_lite_apb00
+tb_soc_top_axi_lite_apb.dut4070
+tb_soc_top_axi_lite_apb.u_cov_sva4070

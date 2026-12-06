@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: instr_ram</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | <a href="groups.html" ><b>groups</b></a> | <a href="tests.html" ><b>tests</b></a> | <a href="asserts.html" ><b>asserts</b></a></div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_instr_ram'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_instr_ram')">instr_ram</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s4 cl rt"> 47.27</td>
+<td class="s6 cl rt"><a href="mod6.html#Line" > 67.27</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod6.html#Toggle" > 55.50</a></td>
+<td class="wht cl rt"></td>
+<td class="s1 cl rt"><a href="mod6.html#Branch" > 19.05</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/core/rtl/instr_ram.sv')">/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/core/rtl/instr_ram.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod6.html#inst_tag_10"  onclick="showContent('inst_tag_10')">tb_soc_top_axi_lite_apb.dut.corerv_i.core_i.s1.instr_mem</a></td>
+<td class="s4 cl rt"> 47.27</td>
+<td class="s6 cl rt"><a href="mod6.html#Line" > 67.27</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod6.html#Toggle" > 55.50</a></td>
+<td class="wht cl rt"></td>
+<td class="s1 cl rt"><a href="mod6.html#Branch" > 19.05</a></td>
+<td class="wht cl rt"></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_instr_ram'>
+<hr>
+<a name="inst_tag_10"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy2.html#tag_urg_inst_10" >tb_soc_top_axi_lite_apb.dut.corerv_i.core_i.s1.instr_mem</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s4 cl rt"> 47.27</td>
+<td class="s6 cl rt"><a href="mod6.html#Line" > 67.27</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod6.html#Toggle" > 55.50</a></td>
+<td class="wht cl rt"></td>
+<td class="s1 cl rt"><a href="mod6.html#Branch" > 19.05</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s5 cl rt"> 53.74</td>
+<td class="s6 cl rt"> 67.61</td>
+<td class="s5 cl rt"> 50.00</td>
+<td class="s5 cl rt"> 57.94</td>
+<td class="wht cl rt"></td>
+<td class="s3 cl rt"> 39.39</td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s8 cl rt"> 81.04</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s7 cl rt"> 71.43</td>
+<td class="s5 cl rt"> 52.73</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+<td class="wht cl rt"></td>
+<td><a href="mod15.html#inst_tag_20" >s1</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod38.html#inst_tag_1066" id="tag_urg_inst_1066">ram1</a></td>
+<td class="s4 cl rt"> 49.84</td>
+<td class="s5 cl rt"> 50.00</td>
+<td class="s3 cl rt"> 33.33</td>
+<td class="s4 cl rt"> 49.35</td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"> 66.67</td>
+<td class="wht cl rt"></td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod38.html#inst_tag_1067" id="tag_urg_inst_1067">ram3</a></td>
+<td class="s7 cl rt"> 78.53</td>
+<td class="s8 cl rt"> 87.50</td>
+<td class="s6 cl rt"> 66.67</td>
+<td class="s7 cl rt"> 76.62</td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"> 83.33</td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_instr_ram'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod6.html" >instr_ram</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s6"><td class="lf">TOTAL</td><td></td><td>55</td><td>37</td><td>67.27</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>43</td><td>3</td><td>3</td><td>100.00</td></tr>
+<tr class="s6"><td class="lf">ALWAYS</td><td>49</td><td>52</td><td>34</td><td>65.38</td></tr>
+</table>
+<pre class="code"><br clear=all>
+42                      always_ff @(posedge clk) begin
+43         1/1            if(en_b_i) begin
+44         1/1              be_b_i_reg &lt;= be_b_i;
+45         1/1              sign_ext_b_i_reg &lt;= sign_ext_b_i;
+46                        end
+                        MISSING_ELSE
+47                      end
+48                      always_comb begin
+49         1/1            en_1_i    = 1'b0;
+50         1/1            addr_1_i  = '0;
+51         1/1            wdata_1_i = '0;
+52         1/1            we_1_i    = 1'b0;
+53         1/1            be_1_i    = '0;
+54                      
+55         1/1            en_2_i    = 1'b0;
+56         1/1            addr_2_i  = '0;
+57         1/1            wdata_2_i = '0;
+58         1/1            we_2_i    = 1'b0;
+59         1/1            be_2_i    = '0;
+60                      
+61         1/1            rdata_a_o = 32'b0;
+62         1/1            rdata_b_o = 32'b0;
+63                      
+64         1/1            if (boot_mode) begin
+65                          // Fetch from boot memory
+66         1/1              en_1_i    = en_a_i;
+67         1/1              addr_1_i  = addr_boot_a_i;
+68         1/1              wdata_1_i = wdata_a_i;
+69         1/1              we_1_i    = we_a_i;
+70         1/1              be_1_i    = be_a_i;
+71         1/1              rdata_a_o = rdata_1_o;
+72                      
+73                          // MEM stage can access instruction memory
+74         1/1              en_2_i    = en_b_i;
+75         1/1              addr_2_i  = addr_b_i;
+76         1/1              wdata_2_i = wdata_b_i;
+77         1/1              we_2_i    = we_b_i;
+78         1/1              be_2_i    = be_b_i;
+79         1/1              if(sign_ext_b_i_reg) begin
+80         <font color = "red">0/1     ==>        case (be_b_i_reg)</font>
+81                            // byte loads/stores
+82         <font color = "red">0/1     ==>          4'b0001: rdata_b_o = {{24{rdata_2_o[7]}}, rdata_2_o[7:0]};</font>
+83         <font color = "red">0/1     ==>          4'b0010: rdata_b_o = {{24{rdata_2_o[15]}}, rdata_2_o[15:8]};</font>
+84         <font color = "red">0/1     ==>          4'b0100: rdata_b_o = {{24{rdata_2_o[23]}}, rdata_2_o[23:16]};</font>
+85         <font color = "red">0/1     ==>          4'b1000: rdata_b_o = {{24{rdata_2_o[31]}}, rdata_2_o[31:24]};</font>
+86                            // halfword loads/stores
+87         <font color = "red">0/1     ==>          4'b0011: rdata_b_o = {{16{rdata_2_o[15]}}, rdata_2_o[15:0]};</font>
+88         <font color = "red">0/1     ==>          4'b0110: rdata_b_o = {{16{rdata_2_o[23]}}, rdata_2_o[23:8]};</font>
+89         <font color = "red">0/1     ==>          4'b1100: rdata_b_o = {{16{rdata_2_o[31]}}, rdata_2_o[31:16]};</font>
+90         <font color = "red">0/1     ==>          4'b1001: rdata_b_o = {{16{rdata_2_o[31]}}, rdata_2_o[31:24], rdata_2_o[7:0]};</font>
+91         <font color = "red">0/1     ==>          default: rdata_b_o = rdata_2_o;</font>
+92                            endcase
+93                          end else begin
+94         1/1                case (be_b_i_reg)
+95                            // byte loads/stores
+96         <font color = "red">0/1     ==>          4'b0001: rdata_b_o = {24'b0, rdata_2_o[7:0]};</font>
+97         <font color = "red">0/1     ==>          4'b0010: rdata_b_o = {24'b0, rdata_2_o[15:8]};</font>
+98         <font color = "red">0/1     ==>          4'b0100: rdata_b_o = {24'b0, rdata_2_o[23:16]};</font>
+99         <font color = "red">0/1     ==>          4'b1000: rdata_b_o = {24'b0, rdata_2_o[31:24]};</font>
+100                           // halfword loads/stores
+101        <font color = "red">0/1     ==>          4'b0011: rdata_b_o = {16'b0, rdata_2_o[15:0]};</font>
+102        <font color = "red">0/1     ==>          4'b0110: rdata_b_o = {16'b0, rdata_2_o[23:8]};</font>
+103        <font color = "red">0/1     ==>          4'b1100: rdata_b_o = {16'b0, rdata_2_o[31:16]};</font>
+104        <font color = "red">0/1     ==>          4'b1001: rdata_b_o = {16'b0, rdata_2_o[31:24], rdata_2_o[7:0]};</font>
+105        1/1                  default: rdata_b_o = rdata_2_o;
+106                           endcase
+107                         end
+108                       end else begin
+109                         // Fetch from instruction memory
+110        1/1              en_2_i    = en_a_i;
+111        1/1              addr_2_i  = addr_instr_a_i;
+112        1/1              wdata_2_i = wdata_a_i;
+113        1/1              we_2_i    = we_a_i;
+114        1/1              be_2_i    = be_a_i;
+115        1/1              rdata_a_o = rdata_2_o;
+116                     
+117                         // Boot memory inaccessible, MEM port disabled
+118        1/1              rdata_b_o = 32'b0;
+</pre>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod6.html" >instr_ram</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s4">
+<td>Totals</td>
+<td class="rt">30</td>
+<td class="rt">13</td>
+<td class="rt">43.33 </td>
+</tr><tr class="s5">
+<td>Total Bits</td>
+<td class="rt">636</td>
+<td class="rt">353</td>
+<td class="rt">55.50 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">318</td>
+<td class="rt">176</td>
+<td class="rt">55.35 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">318</td>
+<td class="rt">177</td>
+<td class="rt">55.66 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s4">
+<td>Ports</td>
+<td class="rt">16</td>
+<td class="rt">7</td>
+<td class="rt">43.75 </td>
+</tr><tr class="s5">
+<td>Port Bits</td>
+<td class="rt">322</td>
+<td class="rt">163</td>
+<td class="rt">50.62 </td>
+</tr><tr class="s5">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">161</td>
+<td class="rt">81</td>
+<td class="rt">50.31 </td>
+</tr><tr class="s5">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">161</td>
+<td class="rt">82</td>
+<td class="rt">50.93 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s4">
+<td>Signals</td>
+<td class="rt">14</td>
+<td class="rt">6</td>
+<td class="rt">42.86 </td>
+</tr><tr class="s6">
+<td>Signal Bits</td>
+<td class="rt">314</td>
+<td class="rt">190</td>
+<td class="rt">60.51 </td>
+</tr><tr class="s6">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">157</td>
+<td class="rt">95</td>
+<td class="rt">60.51 </td>
+</tr><tr class="s6">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">157</td>
+<td class="rt">95</td>
+<td class="rt">60.51 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>boot_mode</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>en_a_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>addr_boot_a_i[5:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>addr_instr_a_i[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>addr_instr_a_i[5:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>wdata_a_i[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rdata_a_o[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>rdata_a_o[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>we_a_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>be_a_i[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>en_b_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>addr_b_i[5:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>wdata_b_i[14:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>wdata_b_i[16:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>wdata_b_i[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>wdata_b_i[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>wdata_b_i[26:19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>wdata_b_i[31:27]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rdata_b_o[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>rdata_b_o[3:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>rdata_b_o[4]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>rdata_b_o[31:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>we_b_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>be_b_i[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>sign_ext_b_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>en_1_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>we_1_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>addr_1_i[5:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>wdata_1_i[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rdata_1_o[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rdata_1_o[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>be_1_i[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>en_2_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>we_2_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>addr_2_i[5:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>wdata_2_i[14:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>wdata_2_i[16:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>wdata_2_i[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>wdata_2_i[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>wdata_2_i[26:19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>wdata_2_i[31:27]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rdata_2_o[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rdata_2_o[14:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rdata_2_o[16:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rdata_2_o[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rdata_2_o[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rdata_2_o[26:19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rdata_2_o[31:27]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>be_2_i[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>be_b_i_reg[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>sign_ext_b_i_reg</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod6.html" >instr_ram</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s1">
+<td>Branches</td>
+<td></td>
+<td class="rt">21</td>
+<td class="rt">4</td>
+<td class="rt">19.05 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">43</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s1">
+<td>IF</td>
+<td class="rt">64</td>
+<td class="rt">19</td>
+<td class="rt">2</td>
+<td class="rt">10.53 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+43           if(en_b_i) begin
+             <font color = "green">-1-</font>  
+44             be_b_i_reg <= be_b_i;
+           <font color = "green">    ==></font>
+45             sign_ext_b_i_reg <= sign_ext_b_i;
+46           end
+             MISSING_ELSE
+           <font color = "green">  ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+64           if (boot_mode) begin
+             <font color = "green">-1-</font>  
+65             // Fetch from boot memory
+66             en_1_i    = en_a_i;
+67             addr_1_i  = addr_boot_a_i;
+68             wdata_1_i = wdata_a_i;
+69             we_1_i    = we_a_i;
+70             be_1_i    = be_a_i;
+71             rdata_a_o = rdata_1_o;
+72         
+73             // MEM stage can access instruction memory
+74             en_2_i    = en_b_i;
+75             addr_2_i  = addr_b_i;
+76             wdata_2_i = wdata_b_i;
+77             we_2_i    = we_b_i;
+78             be_2_i    = be_b_i;
+79             if(sign_ext_b_i_reg) begin
+               <font color = "red">-2-</font>  
+80               case (be_b_i_reg)
+                 <font color = "red">-3-</font>  
+81               // byte loads/stores
+82                 4'b0001: rdata_b_o = {{24{rdata_2_o[7]}}, rdata_2_o[7:0]};
+           <font color = "red">        ==></font>
+83                 4'b0010: rdata_b_o = {{24{rdata_2_o[15]}}, rdata_2_o[15:8]};
+           <font color = "red">        ==></font>
+84                 4'b0100: rdata_b_o = {{24{rdata_2_o[23]}}, rdata_2_o[23:16]};
+           <font color = "red">        ==></font>
+85                 4'b1000: rdata_b_o = {{24{rdata_2_o[31]}}, rdata_2_o[31:24]};
+           <font color = "red">        ==></font>
+86               // halfword loads/stores
+87                 4'b0011: rdata_b_o = {{16{rdata_2_o[15]}}, rdata_2_o[15:0]};
+           <font color = "red">        ==></font>
+88                 4'b0110: rdata_b_o = {{16{rdata_2_o[23]}}, rdata_2_o[23:8]};
+           <font color = "red">        ==></font>
+89                 4'b1100: rdata_b_o = {{16{rdata_2_o[31]}}, rdata_2_o[31:16]};
+           <font color = "red">        ==></font>
+90                 4'b1001: rdata_b_o = {{16{rdata_2_o[31]}}, rdata_2_o[31:24], rdata_2_o[7:0]};
+           <font color = "red">        ==></font>
+91                 default: rdata_b_o = rdata_2_o;
+           <font color = "red">        ==></font>
+92               endcase
+93             end else begin
+94               case (be_b_i_reg)
+                 <font color = "red">-4-</font>  
+95               // byte loads/stores
+96                 4'b0001: rdata_b_o = {24'b0, rdata_2_o[7:0]};
+           <font color = "red">        ==></font>
+97                 4'b0010: rdata_b_o = {24'b0, rdata_2_o[15:8]};
+           <font color = "red">        ==></font>
+98                 4'b0100: rdata_b_o = {24'b0, rdata_2_o[23:16]};
+           <font color = "red">        ==></font>
+99                 4'b1000: rdata_b_o = {24'b0, rdata_2_o[31:24]};
+           <font color = "red">        ==></font>
+100              // halfword loads/stores
+101                4'b0011: rdata_b_o = {16'b0, rdata_2_o[15:0]};
+           <font color = "red">        ==></font>
+102                4'b0110: rdata_b_o = {16'b0, rdata_2_o[23:8]};
+           <font color = "red">        ==></font>
+103                4'b1100: rdata_b_o = {16'b0, rdata_2_o[31:16]};
+           <font color = "red">        ==></font>
+104                4'b1001: rdata_b_o = {16'b0, rdata_2_o[31:24], rdata_2_o[7:0]};
+           <font color = "red">        ==></font>
+105                default: rdata_b_o = rdata_2_o;
+           <font color = "green">        ==></font>
+106              endcase
+107            end
+108          end else begin
+109            // Fetch from instruction memory
+110            en_2_i    = en_a_i;
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>4'b0001 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>4'b0010 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>4'b0100 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>4'b1000 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>4'b0011 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>4'b0110 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>4'b1100 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>4'b1001 </td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>4'b0001 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>4'b0010 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>4'b0100 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>4'b1000 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>4'b0011 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>4'b0110 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>4'b1100 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>4'b1001 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_10">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_instr_ram">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

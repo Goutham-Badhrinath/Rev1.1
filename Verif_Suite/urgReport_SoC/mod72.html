@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: spi_master_apb_if</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | <a href="groups.html" ><b>groups</b></a> | <a href="tests.html" ><b>tests</b></a> | <a href="asserts.html" ><b>asserts</b></a></div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_spi_master_apb_if'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_spi_master_apb_if')">spi_master_apb_if</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s7 cl rt"> 79.86</td>
+<td class="s8 cl rt"><a href="mod72.html#Line" > 89.74</a></td>
+<td class="s10 cl rt"><a href="mod72.html#Cond" >100.00</a></td>
+<td class="s3 cl rt"><a href="mod72.html#Toggle" > 39.71</a></td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"><a href="mod72.html#Branch" > 90.00</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/peripherals/spi/spi_master_apb_if.sv')">/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/peripherals/spi/spi_master_apb_if.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod72.html#inst_tag_1136"  onclick="showContent('inst_tag_1136')">tb_soc_top_axi_lite_apb.dut.i_spi.u_axiregs</a></td>
+<td class="s7 cl rt"> 79.86</td>
+<td class="s8 cl rt"><a href="mod72.html#Line" > 89.74</a></td>
+<td class="s10 cl rt"><a href="mod72.html#Cond" >100.00</a></td>
+<td class="s3 cl rt"><a href="mod72.html#Toggle" > 39.71</a></td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"><a href="mod72.html#Branch" > 90.00</a></td>
+<td class="wht cl rt"></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_spi_master_apb_if'>
+<hr>
+<a name="inst_tag_1136"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy2.html#tag_urg_inst_1136" >tb_soc_top_axi_lite_apb.dut.i_spi.u_axiregs</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s7 cl rt"> 79.86</td>
+<td class="s8 cl rt"><a href="mod72.html#Line" > 89.74</a></td>
+<td class="s10 cl rt"><a href="mod72.html#Cond" >100.00</a></td>
+<td class="s3 cl rt"><a href="mod72.html#Toggle" > 39.71</a></td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"><a href="mod72.html#Branch" > 90.00</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s7 cl rt"> 79.86</td>
+<td class="s8 cl rt"> 89.74</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s3 cl rt"> 39.71</td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"> 90.00</td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s4 cl rt"> 46.99</td>
+<td class="s6 cl rt"> 68.89</td>
+<td class="s1 cl rt"> 16.13</td>
+<td class="s4 cl rt"> 46.09</td>
+<td class="s5 cl rt"> 50.00</td>
+<td class="s5 cl rt"> 53.85</td>
+<td class="wht cl rt"></td>
+<td><a href="mod77.html#inst_tag_1143" >i_spi</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td colspan=8>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_spi_master_apb_if'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod72.html" >spi_master_apb_if</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s8"><td class="lf">TOTAL</td><td></td><td>78</td><td>70</td><td>89.74</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>67</td><td>61</td><td>61</td><td>100.00</td></tr>
+<tr class="s5"><td class="lf">ALWAYS</td><td>169</td><td>17</td><td>9</td><td>52.94</td></tr>
+</table>
+<pre class="code"><br clear=all>
+66                          begin
+67         1/1                  if (!HRESETn)
+68                              begin
+69         1/1                      spi_swrst         &lt;= 1'b0;
+70         1/1                      spi_rd            &lt;= 1'b0;
+71         1/1                      spi_wr            &lt;= 1'b0;
+72         1/1                      spi_qrd           &lt;= 1'b0;
+73         1/1                      spi_qwr           &lt;= 1'b0;
+74         1/1                      spi_clk_div_valid &lt;= 1'b0; 
+75         1/1                      spi_clk_div       &lt;=  '0;
+76         1/1                      spi_cmd           &lt;=  '0;
+77         1/1                      spi_addr          &lt;=  '0;
+78         1/1                      spi_cmd_len       &lt;=  '0;
+79         1/1                      spi_addr_len      &lt;=  '0;
+80         1/1                      spi_data_len      &lt;=  '0;
+81         1/1                      spi_dummy_rd      &lt;=  '0;
+82         1/1                      spi_dummy_wr      &lt;=  '0;
+83         1/1                      spi_csreg         &lt;=  '0;
+84         1/1                      spi_int_th_tx     &lt;=  '0;
+85         1/1                      spi_int_th_rx     &lt;=  '0;
+86         1/1                      spi_int_cnt_tx    &lt;=  '0;
+87         1/1                      spi_int_cnt_rx    &lt;=  '0;
+88         1/1                      spi_int_cnt_en    &lt;= 1'b0; 
+89         1/1                      spi_int_en        &lt;= 1'b0; 
+90                              end
+91         1/1                  else  if (write_enable)
+92                                    begin
+93         1/1                            spi_swrst         &lt;= 1'b0;
+94         1/1                            spi_rd            &lt;= 1'b0;
+95         1/1                            spi_wr            &lt;= 1'b0;
+96         1/1                            spi_qrd           &lt;= 1'b0;
+97         1/1                            spi_qwr           &lt;= 1'b0;
+98         1/1                            spi_clk_div_valid &lt;= 1'b0;
+99                      
+100        1/1                            case(PADDR)
+101                     
+102                                         REG_STATUS:
+103                                         begin
+104        1/1                                  spi_rd    &lt;= PWDATA[0];
+105        1/1                                  spi_wr    &lt;= PWDATA[1];
+106        1/1                                  spi_qrd   &lt;= PWDATA[2];
+107        1/1                                  spi_qwr   &lt;= PWDATA[3];
+108        1/1                                  spi_swrst &lt;= PWDATA[4];
+109        1/1                                  spi_csreg &lt;= PWDATA[11:8];
+110                                         end
+111                     
+112                                         REG_CLKDIV:
+113                                         begin
+114        1/1                                  spi_clk_div       &lt;= PWDATA[7:0];
+115        1/1                                  spi_clk_div_valid &lt;= 1'b1;
+116                                         end
+117                     
+118                                         REG_SPICMD:
+119        1/1                                  spi_cmd &lt;= PWDATA;
+120                     
+121                                         REG_SPIADR:
+122        1/1                                  spi_addr &lt;= PWDATA;
+123                     
+124                                         REG_SPILEN:
+125                                         begin
+126        1/1                                  spi_cmd_len        &lt;= PWDATA[5:0];
+127        1/1                                  spi_addr_len       &lt;= PWDATA[13:8];
+128        1/1                                  spi_data_len[7:0]  &lt;= PWDATA[23:16];
+129        1/1                                  spi_data_len[15:8] &lt;= PWDATA[31:24];
+130                                         end
+131                     
+132                                         REG_SPIDUM:
+133                                         begin
+134        1/1                                  spi_dummy_rd[7:0]  &lt;= PWDATA[7:0];
+135        1/1                                  spi_dummy_rd[15:8] &lt;= PWDATA[15:8];
+136        1/1                                  spi_dummy_wr[7:0]  &lt;= PWDATA[23:16];
+137        1/1                                  spi_dummy_wr[15:8] &lt;= PWDATA[31:24];
+138                                         end
+139                     
+140                                         REG_INTCFG:
+141                                         begin
+142        1/1                                  spi_int_th_tx  &lt;= PWDATA[     LOG_BUFFER_DEPTH: 0];
+143        1/1                                  spi_int_th_rx  &lt;= PWDATA[ 8 + LOG_BUFFER_DEPTH: 8];
+144        1/1                                  spi_int_cnt_tx &lt;= PWDATA[16 + LOG_BUFFER_DEPTH:16];
+145        1/1                                  spi_int_cnt_rx &lt;= PWDATA[24 + LOG_BUFFER_DEPTH:24];
+146        1/1                                  spi_int_cnt_en &lt;= PWDATA[30];
+147        1/1                                  spi_int_en     &lt;= PWDATA[31];
+148                                         end
+149                     
+150                                             default:
+151        1/1                                      ;
+152                                       endcase
+153                                   end
+154                                   else
+155                                   begin
+156        1/1                            spi_swrst         &lt;= 1'b0;
+157        1/1                            spi_rd            &lt;= 1'b0;
+158        1/1                            spi_wr            &lt;= 1'b0;
+159        1/1                            spi_qrd           &lt;= 1'b0;
+160        1/1                            spi_qwr           &lt;= 1'b0;
+161        1/1                            spi_clk_div_valid &lt;= 1'b0;
+162                                   end
+163                         end // SLAVE_REG_WRITE_PROC
+164                     
+165                     
+166                       // implement slave model register read mux
+167                       always_comb
+168                         begin
+169        1/1                if(read_enable)begin  
+170        1/1                  case(PADDR)
+171                                 REG_STATUS:
+172        1/1                          PRDATA = spi_status;
+173                                 REG_CLKDIV:
+174        1/1                          PRDATA = {24'h00_0000,spi_clk_div};
+175                                 REG_SPICMD:
+176        1/1                          PRDATA = spi_cmd;
+177                                 REG_SPIADR:
+178        1/1                          PRDATA = spi_addr;
+179                                 REG_SPILEN:
+180        <font color = "red">0/1     ==>                  PRDATA = {spi_data_len,2'b00,spi_addr_len,2'b00,spi_cmd_len};</font>
+181                                 REG_SPIDUM:
+182        1/1                          PRDATA = {spi_dummy_wr,spi_dummy_rd};
+183                                 REG_RXFIFO:
+184        1/1                          PRDATA = spi_data_rx;
+185                                 REG_INTCFG:
+186                                 begin
+187        <font color = "red">0/1     ==>                  PRDATA                           = 32'h0;</font>
+188        <font color = "red">0/1     ==>                  PRDATA[     LOG_BUFFER_DEPTH: 0] = spi_int_th_tx;</font>
+189        <font color = "red">0/1     ==>                  PRDATA[ 8 + LOG_BUFFER_DEPTH: 8] = spi_int_th_rx;</font>
+190        <font color = "red">0/1     ==>                  PRDATA[16 + LOG_BUFFER_DEPTH:16] = spi_int_cnt_tx;</font>
+191        <font color = "red">0/1     ==>                  PRDATA[24 + LOG_BUFFER_DEPTH:24] = spi_int_cnt_rx;</font>
+192        <font color = "red">0/1     ==>                  PRDATA[30]                       = spi_int_cnt_en;</font>
+193        <font color = "red">0/1     ==>                  PRDATA[31]                       = spi_int_en;</font>
+194                                 end
+195                                 default:
+196        1/1                          PRDATA = 32'h0;
+197                             endcase
+198                           end
+                        MISSING_ELSE
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod72.html" >spi_master_apb_if</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s10"><td class="lf">Conditions</td><td>23</td><td>23</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">Logical</td><td>23</td><td>23</td><td>100.00</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       60
+ EXPRESSION (PSEL &amp;&amp; PENABLE &amp;&amp; PWRITE)
+             --1-    ---2---    ---3--
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       61
+ EXPRESSION (PSEL &amp;&amp; PENABLE &amp;&amp; ((!PWRITE)))
+             --1-    ---2---    -----3-----
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       63
+ EXPRESSION (read_enable &amp; (PADDR == spi_pkg::REG_INTSTA))
+             -----1-----   ---------------2--------------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       63
+ SUB-EXPRESSION (PADDR == spi_pkg::REG_INTSTA)
+                ---------------1--------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       202
+ EXPRESSION (write_enable &amp; (PADDR == spi_pkg::REG_TXFIFO))
+             ------1-----   ---------------2--------------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       202
+ SUB-EXPRESSION (PADDR == spi_pkg::REG_TXFIFO)
+                ---------------1--------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       203
+ EXPRESSION (read_enable &amp; (PADDR == spi_pkg::REG_RXFIFO))
+             -----1-----   ---------------2--------------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       203
+ SUB-EXPRESSION (PADDR == spi_pkg::REG_RXFIFO)
+                ---------------1--------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod72.html" >spi_master_apb_if</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s3">
+<td>Totals</td>
+<td class="rt">41</td>
+<td class="rt">14</td>
+<td class="rt">34.15 </td>
+</tr><tr class="s3">
+<td>Total Bits</td>
+<td class="rt">700</td>
+<td class="rt">278</td>
+<td class="rt">39.71 </td>
+</tr><tr class="s4">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">350</td>
+<td class="rt">150</td>
+<td class="rt">42.86 </td>
+</tr><tr class="s3">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">350</td>
+<td class="rt">128</td>
+<td class="rt">36.57 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s3">
+<td>Ports</td>
+<td class="rt">39</td>
+<td class="rt">12</td>
+<td class="rt">30.77 </td>
+</tr><tr class="s3">
+<td>Port Bits</td>
+<td class="rt">696</td>
+<td class="rt">274</td>
+<td class="rt">39.37 </td>
+</tr><tr class="s4">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">348</td>
+<td class="rt">148</td>
+<td class="rt">42.53 </td>
+</tr><tr class="s3">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">348</td>
+<td class="rt">126</td>
+<td class="rt">36.21 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s10">
+<td>Signals</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>Signal Bits</td>
+<td class="rt">4</td>
+<td class="rt">4</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>HCLK</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>HRESETn</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[5:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[11:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[28:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[31:30]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWRITE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PSEL</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PENABLE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PRDATA[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[2]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[14:4]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[16:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[25:19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[31:26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PREADY</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PSLVERR</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_clk_div[2:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_clk_div[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_clk_div[5:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_clk_div[7:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_clk_div_valid</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_status[0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_status[4:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_status[6:5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_status[15:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_status[16]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_status[23:17]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_status[24]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_status[31:25]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_addr[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_addr[1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_addr[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_addr[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_addr[4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_addr[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_addr[6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_addr[31:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_addr_len[5:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_cmd[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_cmd[1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_cmd[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_cmd[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_cmd[4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_cmd[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_cmd[6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_cmd[31:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_cmd_len[5:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_csreg[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_csreg[3:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_data_len[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_data_len[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_data_len[15:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_dummy_rd[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_dummy_rd[1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_dummy_rd[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_dummy_rd[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_dummy_rd[4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_dummy_rd[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_dummy_rd[6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_dummy_rd[15:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_dummy_wr[15:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_int_th_tx[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_int_th_tx[1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_int_th_tx[4:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_int_th_rx[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_int_cnt_tx[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_int_cnt_rx[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_int_en</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_int_cnt_en</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_int_rd_sta</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_swrst</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_rd</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_wr</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_qrd</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_qwr</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_data_tx[28:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_data_tx[29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_data_tx[31:30]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_data_tx_valid</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>spi_data_tx_ready</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_data_rx[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_data_rx[3:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_data_rx[14:4]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_data_rx[15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_data_rx[16]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_data_rx[17]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_data_rx[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_data_rx[25:19]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_data_rx[31:26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_data_rx_valid</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>spi_data_rx_ready</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>write_enable</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>read_enable</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod72.html" >spi_master_apb_if</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s9">
+<td>Branches</td>
+<td></td>
+<td class="rt">20</td>
+<td class="rt">18</td>
+<td class="rt">90.00 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">67</td>
+<td class="rt">10</td>
+<td class="rt">10</td>
+<td class="rt">100.00</td>
+</tr><tr class="s8">
+<td>IF</td>
+<td class="rt">169</td>
+<td class="rt">10</td>
+<td class="rt">8</td>
+<td class="rt">80.00 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+67                 if (!HRESETn)
+                   <font color = "green">-1-</font>  
+68                 begin
+69                     spi_swrst         <= 1'b0;
+           <font color = "green">            ==></font>
+70                     spi_rd            <= 1'b0;
+71                     spi_wr            <= 1'b0;
+72                     spi_qrd           <= 1'b0;
+73                     spi_qwr           <= 1'b0;
+74                     spi_clk_div_valid <= 1'b0; 
+75                     spi_clk_div       <=  '0;
+76                     spi_cmd           <=  '0;
+77                     spi_addr          <=  '0;
+78                     spi_cmd_len       <=  '0;
+79                     spi_addr_len      <=  '0;
+80                     spi_data_len      <=  '0;
+81                     spi_dummy_rd      <=  '0;
+82                     spi_dummy_wr      <=  '0;
+83                     spi_csreg         <=  '0;
+84                     spi_int_th_tx     <=  '0;
+85                     spi_int_th_rx     <=  '0;
+86                     spi_int_cnt_tx    <=  '0;
+87                     spi_int_cnt_rx    <=  '0;
+88                     spi_int_cnt_en    <= 1'b0; 
+89                     spi_int_en        <= 1'b0; 
+90                 end
+91                 else  if (write_enable)
+                         <font color = "green">-2-</font>  
+92                       begin
+93                           spi_swrst         <= 1'b0;
+94                           spi_rd            <= 1'b0;
+95                           spi_wr            <= 1'b0;
+96                           spi_qrd           <= 1'b0;
+97                           spi_qwr           <= 1'b0;
+98                           spi_clk_div_valid <= 1'b0;
+99         
+100                          case(PADDR)
+                             <font color = "green">-3-</font>  
+101        
+102                            REG_STATUS:
+103                            begin
+104                                spi_rd    <= PWDATA[0];
+           <font color = "green">                        ==></font>
+105                                spi_wr    <= PWDATA[1];
+106                                spi_qrd   <= PWDATA[2];
+107                                spi_qwr   <= PWDATA[3];
+108                                spi_swrst <= PWDATA[4];
+109                                spi_csreg <= PWDATA[11:8];
+110                            end
+111        
+112                            REG_CLKDIV:
+113                            begin
+114                                spi_clk_div       <= PWDATA[7:0];
+           <font color = "green">                        ==></font>
+115                                spi_clk_div_valid <= 1'b1;
+116                            end
+117        
+118                            REG_SPICMD:
+119                                spi_cmd <= PWDATA;
+           <font color = "green">                        ==></font>
+120        
+121                            REG_SPIADR:
+122                                spi_addr <= PWDATA;
+           <font color = "green">                        ==></font>
+123        
+124                            REG_SPILEN:
+125                            begin
+126                                spi_cmd_len        <= PWDATA[5:0];
+           <font color = "green">                        ==></font>
+127                                spi_addr_len       <= PWDATA[13:8];
+128                                spi_data_len[7:0]  <= PWDATA[23:16];
+129                                spi_data_len[15:8] <= PWDATA[31:24];
+130                            end
+131        
+132                            REG_SPIDUM:
+133                            begin
+134                                spi_dummy_rd[7:0]  <= PWDATA[7:0];
+           <font color = "green">                        ==></font>
+135                                spi_dummy_rd[15:8] <= PWDATA[15:8];
+136                                spi_dummy_wr[7:0]  <= PWDATA[23:16];
+137                                spi_dummy_wr[15:8] <= PWDATA[31:24];
+138                            end
+139        
+140                            REG_INTCFG:
+141                            begin
+142                                spi_int_th_tx  <= PWDATA[     LOG_BUFFER_DEPTH: 0];
+           <font color = "green">                        ==></font>
+143                                spi_int_th_rx  <= PWDATA[ 8 + LOG_BUFFER_DEPTH: 8];
+144                                spi_int_cnt_tx <= PWDATA[16 + LOG_BUFFER_DEPTH:16];
+145                                spi_int_cnt_rx <= PWDATA[24 + LOG_BUFFER_DEPTH:24];
+146                                spi_int_cnt_en <= PWDATA[30];
+147                                spi_int_en     <= PWDATA[31];
+148                            end
+149        
+150                                default:
+151                                    ;
+           <font color = "green">                            ==></font>
+152                          endcase
+153                      end
+154                      else
+155                      begin
+156                          spi_swrst         <= 1'b0;
+           <font color = "green">                  ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_STATUS </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_CLKDIV </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_SPICMD </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_SPIADR </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_SPILEN </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_SPIDUM </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_INTCFG </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>default</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+169              if(read_enable)begin  
+                 <font color = "green">-1-</font>  
+170                case(PADDR)
+                   <font color = "red">-2-</font>  
+171                    REG_STATUS:
+172                        PRDATA = spi_status;
+           <font color = "green">                ==></font>
+173                    REG_CLKDIV:
+174                        PRDATA = {24'h00_0000,spi_clk_div};
+           <font color = "green">                ==></font>
+175                    REG_SPICMD:
+176                        PRDATA = spi_cmd;
+           <font color = "green">                ==></font>
+177                    REG_SPIADR:
+178                        PRDATA = spi_addr;
+           <font color = "green">                ==></font>
+179                    REG_SPILEN:
+180                        PRDATA = {spi_data_len,2'b00,spi_addr_len,2'b00,spi_cmd_len};
+           <font color = "red">                ==></font>
+181                    REG_SPIDUM:
+182                        PRDATA = {spi_dummy_wr,spi_dummy_rd};
+           <font color = "green">                ==></font>
+183                    REG_RXFIFO:
+184                        PRDATA = spi_data_rx;
+           <font color = "green">                ==></font>
+185                    REG_INTCFG:
+186                    begin
+187                        PRDATA                           = 32'h0;
+           <font color = "red">                ==></font>
+188                        PRDATA[     LOG_BUFFER_DEPTH: 0] = spi_int_th_tx;
+189                        PRDATA[ 8 + LOG_BUFFER_DEPTH: 8] = spi_int_th_rx;
+190                        PRDATA[16 + LOG_BUFFER_DEPTH:16] = spi_int_cnt_tx;
+191                        PRDATA[24 + LOG_BUFFER_DEPTH:24] = spi_int_cnt_rx;
+192                        PRDATA[30]                       = spi_int_cnt_en;
+193                        PRDATA[31]                       = spi_int_en;
+194                    end
+195                    default:
+196                        PRDATA = 32'h0;
+           <font color = "green">                ==></font>
+197                endcase
+198              end
+                 MISSING_ELSE
+           <font color = "green">      ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_STATUS </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_CLKDIV </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_SPICMD </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_SPIADR </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_SPILEN </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_SPIDUM </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_RXFIFO </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>spi_pkg::REG_INTCFG </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>default</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_1136">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_spi_master_apb_if">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

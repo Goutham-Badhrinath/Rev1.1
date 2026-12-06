@@ -1,0 +1,1710 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: uart_rx</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | <a href="groups.html" ><b>groups</b></a> | <a href="tests.html" ><b>tests</b></a> | <a href="asserts.html" ><b>asserts</b></a></div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_uart_rx'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_uart_rx')">uart_rx</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s6 cl rt"> 67.00</td>
+<td class="s8 cl rt"><a href="mod20.html#Line" > 82.22</a></td>
+<td class="s9 cl rt"><a href="mod20.html#Cond" > 90.32</a></td>
+<td class="s5 cl rt"><a href="mod20.html#Toggle" > 54.79</a></td>
+<td class="s4 cl rt"><a href="mod20.html#FSM" > 45.45</a></td>
+<td class="s6 cl rt"><a href="mod20.html#Branch" > 62.22</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/peripherals/uart/uart_rx.sv')">/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/peripherals/uart/uart_rx.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod20.html#inst_tag_88"  onclick="showContent('inst_tag_88')">tb_soc_top_axi_lite_apb.dut.i_uart.uart_rx_i</a></td>
+<td class="s6 cl rt"> 67.00</td>
+<td class="s8 cl rt"><a href="mod20.html#Line" > 82.22</a></td>
+<td class="s9 cl rt"><a href="mod20.html#Cond" > 90.32</a></td>
+<td class="s5 cl rt"><a href="mod20.html#Toggle" > 54.79</a></td>
+<td class="s4 cl rt"><a href="mod20.html#FSM" > 45.45</a></td>
+<td class="s6 cl rt"><a href="mod20.html#Branch" > 62.22</a></td>
+<td class="wht cl rt"></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_uart_rx'>
+<hr>
+<a name="inst_tag_88"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy2.html#tag_urg_inst_88" >tb_soc_top_axi_lite_apb.dut.i_uart.uart_rx_i</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s6 cl rt"> 67.00</td>
+<td class="s8 cl rt"><a href="mod20.html#Line" > 82.22</a></td>
+<td class="s9 cl rt"><a href="mod20.html#Cond" > 90.32</a></td>
+<td class="s5 cl rt"><a href="mod20.html#Toggle" > 54.79</a></td>
+<td class="s4 cl rt"><a href="mod20.html#FSM" > 45.45</a></td>
+<td class="s6 cl rt"><a href="mod20.html#Branch" > 62.22</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s6 cl rt"> 67.00</td>
+<td class="s8 cl rt"> 82.22</td>
+<td class="s9 cl rt"> 90.32</td>
+<td class="s5 cl rt"> 54.79</td>
+<td class="s4 cl rt"> 45.45</td>
+<td class="s6 cl rt"> 62.22</td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s7 cl rt"> 74.74</td>
+<td class="s9 cl rt"> 93.33</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s2 cl rt"> 26.69</td>
+<td class="wht cl rt"></td>
+<td class="s7 cl rt"> 78.95</td>
+<td class="wht cl rt"></td>
+<td><a href="mod60.html#inst_tag_1093" >i_uart</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td colspan=8>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_uart_rx'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod20.html" >uart_rx</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s8"><td class="lf">TOTAL</td><td></td><td>90</td><td>74</td><td>82.22</td></tr>
+<tr class="s6"><td class="lf">ALWAYS</td><td>56</td><td>5</td><td>3</td><td>60.00</td></tr>
+<tr class="s7"><td class="lf">ALWAYS</td><td>70</td><td>47</td><td>37</td><td>78.72</td></tr>
+<tr class="s9"><td class="lf">ALWAYS</td><td>164</td><td>13</td><td>12</td><td>92.31</td></tr>
+<tr class="s7"><td class="lf">ALWAYS</td><td>189</td><td>5</td><td>4</td><td>80.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>202</td><td>14</td><td>14</td><td>100.00</td></tr>
+<tr class="s6"><td class="lf">ALWAYS</td><td>237</td><td>6</td><td>4</td><td>66.67</td></tr>
+</table>
+<pre class="code"><br clear=all>
+55                          begin
+56         1/1                  case(cfg_bits_i)
+57                                  2'b00:
+58         1/1                          s_target_bits = 3'h4;
+59                                  2'b01:
+60         <font color = "red">0/1     ==>                  s_target_bits = 3'h5;</font>
+61                                  2'b10:
+62         <font color = "red">0/1     ==>                  s_target_bits = 3'h6;</font>
+63                                  2'b11:
+64         1/1                          s_target_bits = 3'h7;
+                   <font color = "red">==>  MISSING_DEFAULT</font>
+65                              endcase
+66                          end
+67                      
+68                          always_comb
+69                          begin
+70         1/1                  NS = CS;
+71         1/1                  sampleData = 1'b0;
+72         1/1                  reg_bit_count_next  = reg_bit_count;
+73         1/1                  reg_data_next = reg_data;
+74         1/1                  rx_valid_o = 1'b0;
+75         1/1                  baudgen_en = 1'b0;
+76         1/1                  start_bit  = 1'b0;
+77         1/1                  parity_bit_next = parity_bit;
+78         1/1                  set_error  = 1'b0;
+79                      
+80         1/1                  case(CS)
+81                                  IDLE:
+82                                  begin
+83         1/1                          if (s_rx_fall)
+84                                      begin
+85         1/1                              NS = START_BIT;
+86         1/1                              baudgen_en = 1'b1;
+87         1/1                              start_bit  = 1'b1;
+88                                      end
+                        MISSING_ELSE
+89                                  end
+90                      
+91                                  START_BIT:
+92                                  begin
+93         1/1                          parity_bit_next = 1'b0;
+94         1/1                          baudgen_en = 1'b1;
+95         1/1                          start_bit  = 1'b1;
+96         1/1                          if (bit_done)
+97         1/1                              NS = DATA;
+                        MISSING_ELSE
+98                                  end
+99                      
+100                                 DATA:
+101                                 begin
+102        1/1                          baudgen_en = 1'b1;
+103        1/1                          parity_bit_next = parity_bit ^ reg_rx_sync[2];
+104        1/1                          case(cfg_bits_i)
+105                                         2'b00:
+106        <font color = "red">0/1     ==>                          reg_data_next = {3'b000,reg_rx_sync[2],reg_data[4:1]}; //4 bits</font>
+107                                         2'b01:
+108        <font color = "red">0/1     ==>                          reg_data_next = {2'b00,reg_rx_sync[2],reg_data[5:1]}; //6 bits</font>
+109                                         2'b10:
+110        <font color = "red">0/1     ==>                          reg_data_next = {1'b0,reg_rx_sync[2],reg_data[6:1]}; // 7 bits</font>
+111                                         2'b11:
+112        1/1                                  reg_data_next = {reg_rx_sync[2],reg_data[7:1]}; //8 bits received
+                   <font color = "red">==>  MISSING_DEFAULT</font>
+113                                     endcase
+114                     
+115        1/1                          if (bit_done)
+116                                     begin
+117        1/1                              sampleData = 1'b1;
+118        1/1                              if (reg_bit_count == s_target_bits)
+119                                         begin
+120        1/1                                  reg_bit_count_next = 'h0;
+121        1/1                                  NS = SAVE_DATA;
+122                                         end
+123                                         else
+124                                         begin
+125        1/1                                  reg_bit_count_next = reg_bit_count + 1;
+126                                         end
+127                                     end
+                        MISSING_ELSE
+128                                 end
+129                                 SAVE_DATA:
+130                                 begin
+131        1/1                          baudgen_en = 1'b1;
+132        1/1                          rx_valid_o = 1'b1;
+133        1/1                          if(rx_ready_i)
+134        1/1                              if (cfg_parity_en_i)
+135        <font color = "red">0/1     ==>                          NS = PARITY;</font>
+136                                         else
+137        1/1                                  NS = STOP_BIT;
+                   <font color = "red">==>  MISSING_ELSE</font>
+138                                 end
+139                                 PARITY:
+140                                 begin
+141        <font color = "red">0/1     ==>                  baudgen_en = 1'b1;</font>
+142        <font color = "red">0/1     ==>                  if (bit_done)</font>
+143                                     begin
+144        <font color = "red">0/1     ==>                      if(parity_bit != reg_rx_sync[2])</font>
+145        <font color = "red">0/1     ==>                          set_error = 1'b1;</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+146        <font color = "red">0/1     ==>                      NS = STOP_BIT;</font>
+147                                     end
+                   <font color = "red">==>  MISSING_ELSE</font>
+148                                 end
+149                                 STOP_BIT:
+150                                 begin
+151        1/1                          baudgen_en = 1'b1;
+152        1/1                          if (bit_done)
+153                                     begin
+154        1/1                              NS = IDLE;
+155                                     end
+                        MISSING_ELSE
+156                                 end
+157                                 default:
+158        <font color = "red">0/1     ==>                  NS = IDLE;</font>
+159                             endcase
+160                         end
+161                     
+162                         always_ff @(posedge clk_i or negedge rstn_i)
+163                         begin
+164        1/1                  if (rstn_i == 1'b0)
+165                             begin
+166        1/1                      CS             &lt;= IDLE;
+167        1/1                      reg_data       &lt;= 8'hFF;
+168        1/1                      reg_bit_count  &lt;=  'h0;
+169        1/1                      parity_bit     &lt;= 1'b0;
+170                             end
+171                             else
+172                             begin
+173        1/1                      if(bit_done)
+174        1/1                          parity_bit &lt;= parity_bit_next;
+                        MISSING_ELSE
+175        1/1                      if(sampleData)
+176        1/1                          reg_data &lt;= reg_data_next;
+                        MISSING_ELSE
+177                     
+178        1/1                      reg_bit_count  &lt;= reg_bit_count_next;
+179        1/1                      if(cfg_en_i)
+180        1/1                         CS &lt;= NS;
+181                                 else
+182        <font color = "red">0/1     ==>                 CS &lt;= IDLE;</font>
+183                             end
+184                         end
+185                     
+186                         assign s_rx_fall = ~reg_rx_sync[1] &amp; reg_rx_sync[2];
+187                         always_ff @(posedge clk_i or negedge rstn_i)
+188                         begin
+189        1/1                  if (rstn_i == 1'b0)
+190        1/1                      reg_rx_sync &lt;= 3'b111;
+191                             else
+192                             begin
+193        1/1                      if (cfg_en_i)
+194        1/1                          reg_rx_sync &lt;= {reg_rx_sync[1:0],rx_i};
+195                                 else
+196        <font color = "red">0/1     ==>                  reg_rx_sync &lt;= 3'b111;</font>
+197                             end
+198                         end
+199                     
+200                         always_ff @(posedge clk_i or negedge rstn_i)
+201                         begin
+202        1/1                  if (rstn_i == 1'b0)
+203                             begin
+204        1/1                      baud_cnt &lt;= 'h0;
+205        1/1                      bit_done &lt;= 1'b0;
+206                             end
+207                             else
+208                             begin
+209        1/1                      if(baudgen_en)
+210                                 begin
+211        1/1                          if(!start_bit &amp;&amp; (baud_cnt == cfg_div_i))
+212                                     begin
+213        1/1                              baud_cnt &lt;= 'h0;
+214        1/1                              bit_done &lt;= 1'b1;
+215                                     end
+216        1/1                          else if(start_bit &amp;&amp; (baud_cnt == {1'b0,cfg_div_i[15:1]}))
+217                                     begin
+218        1/1                              baud_cnt &lt;= 'h0;
+219        1/1                              bit_done &lt;= 1'b1;
+220                                     end
+221                                     else
+222                                     begin
+223        1/1                              baud_cnt &lt;= baud_cnt + 1;
+224        1/1                              bit_done &lt;= 1'b0;
+225                                     end
+226                                 end
+227                                 else
+228                                 begin
+229        1/1                          baud_cnt &lt;= 'h0;
+230        1/1                          bit_done &lt;= 1'b0;
+231                                 end
+232                             end
+233                         end
+234                     
+235                         always_ff @(posedge clk_i or negedge rstn_i)
+236                         begin
+237        1/1                  if (rstn_i == 1'b0)
+238                             begin
+239        1/1                      err_o &lt;= 1'b0;
+240                             end
+241                             else
+242                             begin
+243        1/1                      if(err_clr_i)
+244                                 begin
+245        1/1                          err_o &lt;= 1'b0;
+246                                 end
+247                                 else
+248                                 begin
+249        <font color = "red">0/1     ==>                  if(set_error)</font>
+250        <font color = "red">0/1     ==>                      err_o &lt;= 1'b1;</font>
+                   <font color = "red">==>  MISSING_ELSE</font>
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod20.html" >uart_rx</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">Conditions</td><td>31</td><td>28</td><td>90.32</td></tr>
+<tr class="s9"><td class="lf">Logical</td><td>31</td><td>28</td><td>90.32</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       52
+ EXPRESSION (CS != IDLE)
+            ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       103
+ EXPRESSION (parity_bit ^ reg_rx_sync[2])
+             -----1----   -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       118
+ EXPRESSION (reg_bit_count == s_target_bits)
+            ----------------1---------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       144
+ EXPRESSION (parity_bit != reg_rx_sync[2])
+            ---------------1--------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       164
+ EXPRESSION (rstn_i == 1'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       186
+ EXPRESSION (((~reg_rx_sync[1])) &amp; reg_rx_sync[2])
+             ---------1---------   -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       189
+ EXPRESSION (rstn_i == 1'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       202
+ EXPRESSION (rstn_i == 1'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       211
+ EXPRESSION (((!start_bit)) &amp;&amp; (baud_cnt == cfg_div_i))
+             -------1------    -----------2-----------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       211
+ SUB-EXPRESSION (baud_cnt == cfg_div_i)
+                -----------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       216
+ EXPRESSION (start_bit &amp;&amp; (baud_cnt == {1'b0, cfg_div_i[15:1]}))
+             ----1----    ------------------2------------------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       216
+ SUB-EXPRESSION (baud_cnt == {1'b0, cfg_div_i[15:1]})
+                ------------------1------------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       237
+ EXPRESSION (rstn_i == 1'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod20.html" >uart_rx</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s5">
+<td>Totals</td>
+<td class="rt">30</td>
+<td class="rt">16</td>
+<td class="rt">53.33 </td>
+</tr><tr class="s5">
+<td>Total Bits</td>
+<td class="rt">188</td>
+<td class="rt">103</td>
+<td class="rt">54.79 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">94</td>
+<td class="rt">53</td>
+<td class="rt">56.38 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">94</td>
+<td class="rt">50</td>
+<td class="rt">53.19 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s3">
+<td>Ports</td>
+<td class="rt">13</td>
+<td class="rt">4</td>
+<td class="rt">30.77 </td>
+</tr><tr class="s3">
+<td>Port Bits</td>
+<td class="rt">72</td>
+<td class="rt">25</td>
+<td class="rt">34.72 </td>
+</tr><tr class="s3">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">36</td>
+<td class="rt">14</td>
+<td class="rt">38.89 </td>
+</tr><tr class="s3">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">36</td>
+<td class="rt">11</td>
+<td class="rt">30.56 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s7">
+<td>Signals</td>
+<td class="rt">17</td>
+<td class="rt">12</td>
+<td class="rt">70.59 </td>
+</tr><tr class="s6">
+<td>Signal Bits</td>
+<td class="rt">116</td>
+<td class="rt">78</td>
+<td class="rt">67.24 </td>
+</tr><tr class="s6">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">58</td>
+<td class="rt">39</td>
+<td class="rt">67.24 </td>
+</tr><tr class="s6">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">58</td>
+<td class="rt">39</td>
+<td class="rt">67.24 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rstn_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rx_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>cfg_div_i[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>cfg_div_i[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>cfg_div_i[15:3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>cfg_en_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>cfg_parity_en_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>cfg_bits_i[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>busy_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>err_o</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>err_clr_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rx_data_o[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>rx_data_o[1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>rx_data_o[7:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>rx_valid_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>rx_ready_i</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>CS[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>NS[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>reg_data[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>reg_data[1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>reg_data[7:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>reg_data_next[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>reg_data_next[1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>reg_data_next[7:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>reg_rx_sync[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>reg_bit_count[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>reg_bit_count_next[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_target_bits[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_target_bits[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>parity_bit</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>parity_bit_next</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>sampleData</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>baud_cnt[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>baud_cnt[15:3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>baudgen_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>bit_done</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>start_bit</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>set_error</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_rx_fall</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="FSM"></a>
+FSM Coverage for Module : <a href="mod20.html" >uart_rx</a><br clear=all>
+<table align=left class="noborder">
+<caption><b>Summary for FSM :: CS</b></caption>
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th><th nowrap width=200></th></tr><tr class="wht">
+<td>States</td>
+<td class="rt">6</td>
+<td class="rt">5</td>
+<td class="rt">83.33 </td>
+<td>(Not included in score)</td>
+</tr><tr class="s4">
+<td>Transitions</td>
+<td class="rt">11</td>
+<td class="rt">5</td>
+<td class="rt">45.45 </td>
+<td></td>
+</tr><tr class="wht">
+<td>Sequences</td>
+<td class="rt">0</td>
+<td class="rt">0</td>
+<td></td>
+<td></td>
+</tr></table><br clear=all>
+<b>State, Transition and Sequence Details for FSM :: CS</b><hr>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">states</td><td>Line No.</td><td class="alfsrt">Covered</td></tr><tr class="uGreen">
+<td nowrap>DATA</td>
+<td class="rt">97</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>IDLE</td>
+<td class="rt">166</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td nowrap>PARITY</td>
+<td class="rt">135</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>SAVE_DATA</td>
+<td class="rt">121</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>START_BIT</td>
+<td class="rt">85</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>STOP_BIT</td>
+<td class="rt">137</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<br clear=all>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">transitions</td><td>Line No.</td><td class="alfsrt">Covered</td></tr><tr class="uRed">
+<td nowrap>DATA->IDLE</td>
+<td class="rt">166</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>DATA->SAVE_DATA</td>
+<td class="rt">121</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>IDLE->START_BIT</td>
+<td class="rt">85</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td nowrap>PARITY->IDLE</td>
+<td class="rt">166</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uRed">
+<td nowrap>PARITY->STOP_BIT</td>
+<td class="rt">146</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uRed">
+<td nowrap>SAVE_DATA->IDLE</td>
+<td class="rt">166</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uRed">
+<td nowrap>SAVE_DATA->PARITY</td>
+<td class="rt">135</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>SAVE_DATA->STOP_BIT</td>
+<td class="rt">137</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>START_BIT->DATA</td>
+<td class="rt">97</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td nowrap>START_BIT->IDLE</td>
+<td class="rt">166</td>
+<td>Not&nbsp;Covered</td>
+</tr><tr class="uGreen">
+<td nowrap>STOP_BIT->IDLE</td>
+<td class="rt">166</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod20.html" >uart_rx</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s6">
+<td>Branches</td>
+<td></td>
+<td class="rt">45</td>
+<td class="rt">28</td>
+<td class="rt">62.22 </td>
+</tr><tr class="s4">
+<td>CASE</td>
+<td class="rt">56</td>
+<td class="rt">5</td>
+<td class="rt">2</td>
+<td class="rt">40.00 </td>
+</tr><tr class="s5">
+<td>CASE</td>
+<td class="rt">80</td>
+<td class="rt">21</td>
+<td class="rt">11</td>
+<td class="rt">52.38 </td>
+</tr><tr class="s8">
+<td>IF</td>
+<td class="rt">164</td>
+<td class="rt">7</td>
+<td class="rt">6</td>
+<td class="rt">85.71 </td>
+</tr><tr class="s6">
+<td>IF</td>
+<td class="rt">189</td>
+<td class="rt">3</td>
+<td class="rt">2</td>
+<td class="rt">66.67 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">202</td>
+<td class="rt">5</td>
+<td class="rt">5</td>
+<td class="rt">100.00</td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">237</td>
+<td class="rt">4</td>
+<td class="rt">2</td>
+<td class="rt">50.00 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+56                 case(cfg_bits_i)
+                   <font color = "red">-1-</font>  
+57                     2'b00:
+58                         s_target_bits = 3'h4;
+           <font color = "green">                ==></font>
+59                     2'b01:
+60                         s_target_bits = 3'h5;
+           <font color = "red">                ==></font>
+61                     2'b10:
+62                         s_target_bits = 3'h6;
+           <font color = "red">                ==></font>
+63                     2'b11:
+64                         s_target_bits = 3'h7;
+           <font color = "green">                ==></font>
+                           MISSING_DEFAULT
+           <font color = "red">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>2'b00 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>2'b01 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>2'b10 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b11 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>MISSING_DEFAULT</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+80                 case(CS)
+                   <font color = "red">-1-</font>  
+81                     IDLE:
+82                     begin
+83                         if (s_rx_fall)
+                           <font color = "green">-2-</font>  
+84                         begin
+85                             NS = START_BIT;
+           <font color = "green">                    ==></font>
+86                             baudgen_en = 1'b1;
+87                             start_bit  = 1'b1;
+88                         end
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+89                     end
+90         
+91                     START_BIT:
+92                     begin
+93                         parity_bit_next = 1'b0;
+94                         baudgen_en = 1'b1;
+95                         start_bit  = 1'b1;
+96                         if (bit_done)
+                           <font color = "green">-3-</font>  
+97                             NS = DATA;
+           <font color = "green">                    ==></font>
+                               MISSING_ELSE
+           <font color = "green">                    ==></font>
+98                     end
+99         
+100                    DATA:
+101                    begin
+102                        baudgen_en = 1'b1;
+103                        parity_bit_next = parity_bit ^ reg_rx_sync[2];
+104                        case(cfg_bits_i)
+                           <font color = "red">-4-</font>  
+105                            2'b00:
+106                                reg_data_next = {3'b000,reg_rx_sync[2],reg_data[4:1]}; //4 bits
+           <font color = "red">                        ==></font>
+107                            2'b01:
+108                                reg_data_next = {2'b00,reg_rx_sync[2],reg_data[5:1]}; //6 bits
+           <font color = "red">                        ==></font>
+109                            2'b10:
+110                                reg_data_next = {1'b0,reg_rx_sync[2],reg_data[6:1]}; // 7 bits
+           <font color = "red">                        ==></font>
+111                            2'b11:
+112                                reg_data_next = {reg_rx_sync[2],reg_data[7:1]}; //8 bits received
+           <font color = "green">                        ==></font>
+                                   MISSING_DEFAULT
+           <font color = "red">                        ==></font>
+113                        endcase
+114        
+115                        if (bit_done)
+                           <font color = "green">-5-</font>  
+116                        begin
+117                            sampleData = 1'b1;
+118                            if (reg_bit_count == s_target_bits)
+                               <font color = "green">-6-</font>  
+119                            begin
+120                                reg_bit_count_next = 'h0;
+           <font color = "green">                        ==></font>
+121                                NS = SAVE_DATA;
+122                            end
+123                            else
+124                            begin
+125                                reg_bit_count_next = reg_bit_count + 1;
+           <font color = "green">                        ==></font>
+126                            end
+127                        end
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+128                    end
+129                    SAVE_DATA:
+130                    begin
+131                        baudgen_en = 1'b1;
+132                        rx_valid_o = 1'b1;
+133                        if(rx_ready_i)
+                           <font color = "red">-7-</font>  
+134                            if (cfg_parity_en_i)
+                               <font color = "red">-8-</font>  
+                               MISSING_ELSE
+           <font color = "red">                    ==></font>
+135                                NS = PARITY;
+           <font color = "red">                        ==></font>
+136                            else
+137                                NS = STOP_BIT;
+           <font color = "green">                        ==></font>
+138                    end
+139                    PARITY:
+140                    begin
+141                        baudgen_en = 1'b1;
+142                        if (bit_done)
+                           <font color = "red">-9-</font>  
+143                        begin
+144                            if(parity_bit != reg_rx_sync[2])
+                               <font color = "red">-10-</font>  
+145                                set_error = 1'b1;
+           <font color = "red">                        ==></font>
+                                   MISSING_ELSE
+           <font color = "red">                        ==></font>
+146                            NS = STOP_BIT;
+147                        end
+                           MISSING_ELSE
+           <font color = "red">                ==></font>
+148                    end
+149                    STOP_BIT:
+150                    begin
+151                        baudgen_en = 1'b1;
+152                        if (bit_done)
+                           <font color = "green">-11-</font>  
+153                        begin
+154                            NS = IDLE;
+           <font color = "green">                    ==></font>
+155                        end
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+156                    end
+157                    default:
+158                        NS = IDLE;
+           <font color = "red">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>-7-</th><th nowrap width=80>-8-</th><th nowrap width=80>-9-</th><th nowrap width=80>-10-</th><th nowrap width=80>-11-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>IDLE </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>IDLE </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>START_BIT </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>START_BIT </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>2'b00 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>2'b01 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>2'b10 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>2'b11 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>MISSING_DEFAULT</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>SAVE_DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>SAVE_DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>SAVE_DATA </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>PARITY </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>PARITY </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>PARITY </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>STOP_BIT </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>STOP_BIT </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+164                if (rstn_i == 1'b0)
+                   <font color = "green">-1-</font>  
+165                begin
+166                    CS             <= IDLE;
+           <font color = "green">            ==></font>
+167                    reg_data       <= 8'hFF;
+168                    reg_bit_count  <=  'h0;
+169                    parity_bit     <= 1'b0;
+170                end
+171                else
+172                begin
+173                    if(bit_done)
+                       <font color = "green">-2-</font>  
+174                        parity_bit <= parity_bit_next;
+           <font color = "green">                ==></font>
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+175                    if(sampleData)
+                       <font color = "green">-3-</font>  
+176                        reg_data <= reg_data_next;
+           <font color = "green">                ==></font>
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+177        
+178                    reg_bit_count  <= reg_bit_count_next;
+179                    if(cfg_en_i)
+                       <font color = "red">-4-</font>  
+180                       CS <= NS;
+           <font color = "green">               ==></font>
+181                    else
+182                       CS <= IDLE;
+           <font color = "red">               ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+189                if (rstn_i == 1'b0)
+                   <font color = "green">-1-</font>  
+190                    reg_rx_sync <= 3'b111;
+           <font color = "green">            ==></font>
+191                else
+192                begin
+193                    if (cfg_en_i)
+                       <font color = "red">-2-</font>  
+194                        reg_rx_sync <= {reg_rx_sync[1:0],rx_i};
+           <font color = "green">                ==></font>
+195                    else
+196                        reg_rx_sync <= 3'b111;
+           <font color = "red">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+202                if (rstn_i == 1'b0)
+                   <font color = "green">-1-</font>  
+203                begin
+204                    baud_cnt <= 'h0;
+           <font color = "green">            ==></font>
+205                    bit_done <= 1'b0;
+206                end
+207                else
+208                begin
+209                    if(baudgen_en)
+                       <font color = "green">-2-</font>  
+210                    begin
+211                        if(!start_bit && (baud_cnt == cfg_div_i))
+                           <font color = "green">-3-</font>  
+212                        begin
+213                            baud_cnt <= 'h0;
+           <font color = "green">                    ==></font>
+214                            bit_done <= 1'b1;
+215                        end
+216                        else if(start_bit && (baud_cnt == {1'b0,cfg_div_i[15:1]}))
+                                <font color = "green">-4-</font>  
+217                        begin
+218                            baud_cnt <= 'h0;
+           <font color = "green">                    ==></font>
+219                            bit_done <= 1'b1;
+220                        end
+221                        else
+222                        begin
+223                            baud_cnt <= baud_cnt + 1;
+           <font color = "green">                    ==></font>
+224                            bit_done <= 1'b0;
+225                        end
+226                    end
+227                    else
+228                    begin
+229                        baud_cnt <= 'h0;
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+237                if (rstn_i == 1'b0)
+                   <font color = "green">-1-</font>  
+238                begin
+239                    err_o <= 1'b0;
+           <font color = "green">            ==></font>
+240                end
+241                else
+242                begin
+243                    if(err_clr_i)
+                       <font color = "red">-2-</font>  
+244                    begin
+245                        err_o <= 1'b0;
+           <font color = "green">                ==></font>
+246                    end
+247                    else
+248                    begin
+249                        if(set_error)
+                           <font color = "red">-3-</font>  
+250                            err_o <= 1'b1;
+           <font color = "red">                    ==></font>
+                               MISSING_ELSE
+           <font color = "red">                    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_88">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#FSM">FSM</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_uart_rx">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#FSM">FSM</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

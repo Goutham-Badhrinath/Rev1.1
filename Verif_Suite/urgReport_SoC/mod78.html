@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: apb_i2c</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | <a href="groups.html" ><b>groups</b></a> | <a href="tests.html" ><b>tests</b></a> | <a href="asserts.html" ><b>asserts</b></a></div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_apb_i2c'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_apb_i2c')">apb_i2c</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s7 cl rt"> 71.78</td>
+<td class="s9 cl rt"><a href="mod78.html#Line" > 93.02</a></td>
+<td class="s6 cl rt"><a href="mod78.html#Cond" > 66.67</a></td>
+<td class="s4 cl rt"><a href="mod78.html#Toggle" > 44.82</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod78.html#Branch" > 82.61</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/peripherals/i2c/apb_i2c.sv')">/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/peripherals/i2c/apb_i2c.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod78.html#inst_tag_1144"  onclick="showContent('inst_tag_1144')">tb_soc_top_axi_lite_apb.dut.i_i2c</a></td>
+<td class="s7 cl rt"> 71.78</td>
+<td class="s9 cl rt"><a href="mod78.html#Line" > 93.02</a></td>
+<td class="s6 cl rt"><a href="mod78.html#Cond" > 66.67</a></td>
+<td class="s4 cl rt"><a href="mod78.html#Toggle" > 44.82</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod78.html#Branch" > 82.61</a></td>
+<td class="wht cl rt"></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_apb_i2c'>
+<hr>
+<a name="inst_tag_1144"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy2.html#tag_urg_inst_1144" >tb_soc_top_axi_lite_apb.dut.i_i2c</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s7 cl rt"> 71.78</td>
+<td class="s9 cl rt"><a href="mod78.html#Line" > 93.02</a></td>
+<td class="s6 cl rt"><a href="mod78.html#Cond" > 66.67</a></td>
+<td class="s4 cl rt"><a href="mod78.html#Toggle" > 44.82</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod78.html#Branch" > 82.61</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s7 cl rt"> 70.66</td>
+<td class="s8 cl rt"> 86.79</td>
+<td class="s7 cl rt"> 77.45</td>
+<td class="s5 cl rt"> 51.74</td>
+<td class="s5 cl rt"> 54.17</td>
+<td class="s8 cl rt"> 83.18</td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s1 cl rt"> 18.63</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td class="s1 cl rt"> 18.63</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td><a href="mod61.html#inst_tag_1094" >dut</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod59.html#inst_tag_1092" id="tag_urg_inst_1092">byte_controller</a></td>
+<td class="s7 cl rt"> 72.75</td>
+<td class="s8 cl rt"> 85.65</td>
+<td class="s8 cl rt"> 82.61</td>
+<td class="s5 cl rt"> 58.01</td>
+<td class="s5 cl rt"> 54.17</td>
+<td class="s8 cl rt"> 83.33</td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_apb_i2c'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod78.html" >apb_i2c</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>43</td><td>40</td><td>93.02</td></tr>
+<tr class="s9"><td class="lf">ALWAYS</td><td>63</td><td>21</td><td>19</td><td>90.48</td></tr>
+<tr class="s9"><td class="lf">ALWAYS</td><td>105</td><td>10</td><td>9</td><td>90.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>168</td><td>9</td><td>9</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>187</td><td>3</td><td>3</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+62                          begin
+63         1/1                  if(!HRESETn)
+64                              begin
+65         1/1                      r_pre  &lt;= 'h0;
+66         1/1                      r_ctrl &lt;= 'h0;
+67         1/1                      r_tx   &lt;= 'h0;
+68         1/1                      r_cmd  &lt;= 'h0;
+69                              end
+70         1/1                  else if (write_enable)
+71                                      begin
+72         1/1                              if (s_done | i2c_al)
+73         <font color = "red">0/1     ==>                          r_cmd[7:4] &lt;= 4'h0;          // clear command bits when done</font>
+                        MISSING_ELSE
+74                                                                          // or when aribitration lost
+75         1/1                              r_cmd[2:1] &lt;= 2'b0;                 // reserved bits
+76         1/1                              r_cmd[0]   &lt;= 1'b0;                 // clear IRQ_ACK bit
+77         1/1                              case (PADDR)
+78                                              REG_CLK_PRESCALER:
+79         1/1                                      r_pre &lt;= PWDATA[15:0];
+80                                              REG_CTRL:
+81         1/1                                      r_ctrl &lt;= PWDATA[7:0];
+82                                              REG_TX:
+83         1/1                                      r_tx &lt;= PWDATA[7:0];
+84                                              REG_CMD:
+85                                              begin
+86         1/1                                      if(s_core_en)
+87         1/1                                          r_cmd &lt;= PWDATA[7:0];
+                   <font color = "red">==>  MISSING_ELSE</font>
+88                                              end
+89                                              default:
+90         <font color = "red">0/1     ==>                              ;</font>
+91                                          endcase
+92                                      end
+93                                  else
+94                                      begin
+95         1/1                              if (s_done | i2c_al)
+96         1/1                                  r_cmd[7:4] &lt;= 4'h0;           // clear command bits when done
+                        MISSING_ELSE
+97                                                                          // or when aribitration lost
+98         1/1                              r_cmd[2:1] &lt;= 2'b0;               // reserved bits
+99         1/1                              r_cmd[0]   &lt;= 1'b0;               // clear IRQ_ACK bit
+100                                     end
+101                         end //always
+102                     
+103                         always_comb
+104                         begin
+105        1/1                  PRDATA = 32'h0;
+106        1/1                  if(read_enable)
+107                             begin
+108        1/1                      case (PADDR)
+109                                     REG_CLK_PRESCALER:
+110        1/1                              PRDATA = {16'h0,r_pre};
+111                                     REG_CTRL:
+112        1/1                              PRDATA = {24'h0,r_ctrl};
+113                                     REG_RX:
+114        1/1                              PRDATA = {24'h0,s_rx};
+115                                     REG_STATUS: 
+116        1/1                              PRDATA = {24'h0,s_status};
+117                                     REG_TX:    
+118        1/1                              PRDATA = {24'h0,r_tx};
+119                                     REG_CMD:
+120        1/1                              PRDATA = {24'h0,r_cmd};
+121                                     default:
+122        <font color = "red">0/1     ==>                      PRDATA = 32'h0;</font>
+123                                 endcase
+124                             end
+                        MISSING_ELSE
+125                         end
+126                     
+127                         // decode command register
+128                         wire sta  = r_cmd[7];
+129                         wire sto  = r_cmd[6];
+130                         wire rd   = r_cmd[5];
+131                         wire wr   = r_cmd[4];
+132                         wire ack  = r_cmd[3];
+133                         wire iack = r_cmd[0];
+134                     
+135                         // decode control register
+136                         assign s_core_en = r_ctrl[7];
+137                         assign s_ien     = r_ctrl[6];
+138                     
+139                         // hookup byte controller block
+140                         i2c_master_byte_ctrl byte_controller 
+141                         (
+142                                 .clk      ( HCLK         ),
+143                                 .nReset   ( HRESETn      ),
+144                                 .ena      ( s_core_en    ),
+145                                 .clk_cnt  ( r_pre        ),
+146                                 .start    ( sta          ),
+147                                 .stop     ( sto          ),
+148                                 .read     ( rd           ),
+149                                 .write    ( wr           ),
+150                                 .ack_in   ( ack          ),
+151                                 .din      ( r_tx         ),
+152                                 .cmd_ack  ( s_done       ),
+153                                 .ack_out  ( s_irxack     ),
+154                                 .dout     ( s_rx         ),
+155                                 .i2c_busy ( i2c_busy     ),
+156                                 .i2c_al   ( i2c_al       ),
+157                                 .scl_i    ( scl_pad_i    ),
+158                                 .scl_o    ( scl_pad_o    ),
+159                                 .scl_oen  ( scl_padoen_o ),
+160                                 .sda_i    ( sda_pad_i    ),
+161                                 .sda_o    ( sda_pad_o    ),
+162                                 .sda_oen  ( sda_padoen_o )
+163                         );
+164                     
+165                         // status register block + interrupt request signal
+166                         always_ff @(posedge HCLK, negedge HRESETn)
+167                         begin
+168        1/1                  if (!HRESETn)
+169                                 begin
+170        1/1                          al       &lt;= 1'b0;
+171        1/1                          rxack    &lt;= 1'b0;
+172        1/1                          tip      &lt;= 1'b0;
+173        1/1                          irq_flag &lt;= 1'b0;
+174                                 end 
+175                             else
+176                                 begin
+177        1/1                          al       &lt;= i2c_al | (al &amp; ~sta);
+178        1/1                          rxack    &lt;= s_irxack;
+179        1/1                          tip      &lt;= (rd | wr);
+180        1/1                          irq_flag &lt;= (s_done | i2c_al | irq_flag) &amp; ~iack; // interrupt request flag is always generated
+181                                 end
+182                         end
+183                     
+184                         // generate interrupt request signals
+185                         always_ff @(posedge HCLK, negedge HRESETn)
+186                         begin
+187        1/1                  if (!HRESETn)
+188        1/1                      interrupt_o &lt;= 1'b0;
+189                             else
+190        1/1                      interrupt_o &lt;= irq_flag &amp;&amp; s_ien; // interrupt signal is only generated when IEN (interrupt enable bit is set)
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod78.html" >apb_i2c</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s6"><td class="lf">Conditions</td><td>33</td><td>22</td><td>66.67</td></tr>
+<tr class="s6"><td class="lf">Logical</td><td>33</td><td>22</td><td>66.67</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       55
+ EXPRESSION (PSEL &amp;&amp; PENABLE &amp;&amp; PWRITE)
+             --1-    ---2---    ---3--
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       56
+ EXPRESSION (PSEL &amp;&amp; PENABLE &amp;&amp; ((!PWRITE)))
+             --1-    ---2---    -----3-----
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       72
+ EXPRESSION (s_done | i2c_al)
+             ---1--   ---2--
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       95
+ EXPRESSION (s_done | i2c_al)
+             ---1--   ---2--
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       177
+ EXPRESSION (i2c_al | (al &amp; ((~sta))))
+             ---1--   -------2-------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       177
+ SUB-EXPRESSION (al &amp; ((~sta)))
+                 -1   ----2---
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       179
+ EXPRESSION (rd | wr)
+             -1   -2
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       180
+ EXPRESSION ((s_done | i2c_al | irq_flag) &amp; ((~iack)))
+             --------------1-------------   ----2----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       180
+ SUB-EXPRESSION (s_done | i2c_al | irq_flag)
+                 ---1--   ---2--   ----3---
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       190
+ EXPRESSION (irq_flag &amp;&amp; s_ien)
+             ----1---    --2--
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod78.html" >apb_i2c</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s4">
+<td>Totals</td>
+<td class="rt">41</td>
+<td class="rt">17</td>
+<td class="rt">41.46 </td>
+</tr><tr class="s4">
+<td>Total Bits</td>
+<td class="rt">328</td>
+<td class="rt">147</td>
+<td class="rt">44.82 </td>
+</tr><tr class="s4">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">164</td>
+<td class="rt">80</td>
+<td class="rt">48.78 </td>
+</tr><tr class="s4">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">164</td>
+<td class="rt">67</td>
+<td class="rt">40.85 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s4">
+<td>Ports</td>
+<td class="rt">17</td>
+<td class="rt">8</td>
+<td class="rt">47.06 </td>
+</tr><tr class="s5">
+<td>Port Bits</td>
+<td class="rt">180</td>
+<td class="rt">94</td>
+<td class="rt">52.22 </td>
+</tr><tr class="s5">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">90</td>
+<td class="rt">48</td>
+<td class="rt">53.33 </td>
+</tr><tr class="s5">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">90</td>
+<td class="rt">46</td>
+<td class="rt">51.11 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s3">
+<td>Signals</td>
+<td class="rt">24</td>
+<td class="rt">9</td>
+<td class="rt">37.50 </td>
+</tr><tr class="s3">
+<td>Signal Bits</td>
+<td class="rt">148</td>
+<td class="rt">53</td>
+<td class="rt">35.81 </td>
+</tr><tr class="s4">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">74</td>
+<td class="rt">32</td>
+<td class="rt">43.24 </td>
+</tr><tr class="s2">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">74</td>
+<td class="rt">21</td>
+<td class="rt">28.38 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>HCLK</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>HRESETn</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[5:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[11:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[28:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[31:30]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWRITE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PSEL</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PENABLE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PRDATA[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[3:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[5:4]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[31:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PREADY</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PSLVERR</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>interrupt_o</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>scl_pad_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>scl_pad_o</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>scl_padoen_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>sda_pad_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>sda_pad_o</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>sda_padoen_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>r_pre[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_pre[1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_pre[3:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_pre[5:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_pre[15:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_ctrl[5:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_ctrl[7:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_tx[4:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_tx[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_tx[6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_tx[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_rx[7:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_cmd[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_cmd[4]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>r_cmd[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>r_cmd[7:6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_status[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_status[1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_status[5:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_status[6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_status[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>s_done</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_core_en</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_ien</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>s_irxack</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rxack</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>tip</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>irq_flag</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>i2c_busy</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>i2c_al</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>al</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>write_enable</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>read_enable</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>sta</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>sto</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rd</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>wr</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ack</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>iack</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod78.html" >apb_i2c</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s8">
+<td>Branches</td>
+<td></td>
+<td class="rt">23</td>
+<td class="rt">19</td>
+<td class="rt">82.61 </td>
+</tr><tr class="s7">
+<td>IF</td>
+<td class="rt">63</td>
+<td class="rt">11</td>
+<td class="rt">8</td>
+<td class="rt">72.73 </td>
+</tr><tr class="s8">
+<td>IF</td>
+<td class="rt">106</td>
+<td class="rt">8</td>
+<td class="rt">7</td>
+<td class="rt">87.50 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">168</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">187</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+63                 if(!HRESETn)
+                   <font color = "green">-1-</font>  
+64                 begin
+65                     r_pre  <= 'h0;
+           <font color = "green">            ==></font>
+66                     r_ctrl <= 'h0;
+67                     r_tx   <= 'h0;
+68                     r_cmd  <= 'h0;
+69                 end
+70                 else if (write_enable)
+                        <font color = "green">-2-</font>  
+71                         begin
+72                             if (s_done | i2c_al)
+                               <font color = "red">-3-</font>  
+73                                 r_cmd[7:4] <= 4'h0;          // clear command bits when done
+           <font color = "red">                        ==></font>
+                                   MISSING_ELSE
+           <font color = "green">                        ==></font>
+74                                                             // or when aribitration lost
+75                             r_cmd[2:1] <= 2'b0;                 // reserved bits
+76                             r_cmd[0]   <= 1'b0;                 // clear IRQ_ACK bit
+77                             case (PADDR)
+                               <font color = "red">-4-</font>  
+78                                 REG_CLK_PRESCALER:
+79                                     r_pre <= PWDATA[15:0];
+           <font color = "green">                            ==></font>
+80                                 REG_CTRL:
+81                                     r_ctrl <= PWDATA[7:0];
+           <font color = "green">                            ==></font>
+82                                 REG_TX:
+83                                     r_tx <= PWDATA[7:0];
+           <font color = "green">                            ==></font>
+84                                 REG_CMD:
+85                                 begin
+86                                     if(s_core_en)
+                                       <font color = "red">-5-</font>  
+87                                         r_cmd <= PWDATA[7:0];
+           <font color = "green">                                ==></font>
+                                           MISSING_ELSE
+           <font color = "red">                                ==></font>
+88                                 end
+89                                 default:
+90                                     ;
+           <font color = "red">                            ==></font>
+91                             endcase
+92                         end
+93                     else
+94                         begin
+95                             if (s_done | i2c_al)
+                               <font color = "green">-6-</font>  
+96                                 r_cmd[7:4] <= 4'h0;           // clear command bits when done
+           <font color = "green">                        ==></font>
+                                   MISSING_ELSE
+           <font color = "green">                        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center>i2c_pkg::REG_CLK_PRESCALER </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center>i2c_pkg::REG_CTRL </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center>i2c_pkg::REG_TX </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center>i2c_pkg::REG_CMD </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center>i2c_pkg::REG_CMD </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+106                if(read_enable)
+                   <font color = "green">-1-</font>  
+107                begin
+108                    case (PADDR)
+                       <font color = "red">-2-</font>  
+109                        REG_CLK_PRESCALER:
+110                            PRDATA = {16'h0,r_pre};
+           <font color = "green">                    ==></font>
+111                        REG_CTRL:
+112                            PRDATA = {24'h0,r_ctrl};
+           <font color = "green">                    ==></font>
+113                        REG_RX:
+114                            PRDATA = {24'h0,s_rx};
+           <font color = "green">                    ==></font>
+115                        REG_STATUS: 
+116                            PRDATA = {24'h0,s_status};
+           <font color = "green">                    ==></font>
+117                        REG_TX:    
+118                            PRDATA = {24'h0,r_tx};
+           <font color = "green">                    ==></font>
+119                        REG_CMD:
+120                            PRDATA = {24'h0,r_cmd};
+           <font color = "green">                    ==></font>
+121                        default:
+122                            PRDATA = 32'h0;
+           <font color = "red">                    ==></font>
+123                    endcase
+124                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>i2c_pkg::REG_CLK_PRESCALER </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>i2c_pkg::REG_CTRL </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>i2c_pkg::REG_RX </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>i2c_pkg::REG_STATUS </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>i2c_pkg::REG_TX </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>i2c_pkg::REG_CMD </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+168                if (!HRESETn)
+                   <font color = "green">-1-</font>  
+169                    begin
+170                        al       <= 1'b0;
+           <font color = "green">                ==></font>
+171                        rxack    <= 1'b0;
+172                        tip      <= 1'b0;
+173                        irq_flag <= 1'b0;
+174                    end 
+175                else
+176                    begin
+177                        al       <= i2c_al | (al & ~sta);
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+187                if (!HRESETn)
+                   <font color = "green">-1-</font>  
+188                    interrupt_o <= 1'b0;
+           <font color = "green">            ==></font>
+189                else
+190                    interrupt_o <= irq_flag && s_ien; // interrupt signal is only generated when IEN (interrupt enable bit is set)
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_1144">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_apb_i2c">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

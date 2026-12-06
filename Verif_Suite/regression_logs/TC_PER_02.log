@@ -1,0 +1,31 @@
+Command: /home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/./simv -no_save +TESTNAME=TC_PER_02 -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_work/simv.vdb -cm_name TC_PER_02 -l regression_logs/TC_PER_02.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec  4 15:08 2026
+******************************************************************
+ Revital-X-SoC Full Verification Suite Starting (TESTNAME=TC_PER_02)
+******************************************************************
+
+==================================================================
+ Running TC_PER_02: Timer0/Timer1 Prescaler & Auto-Reload Timing
+==================================================================
+[TIMING PASS] Timer0 Period = 44 clks (Expected = 44 +/- 2 clks)
+
+******************************************************************
+ Revital-X-SoC Verification Summary (TESTNAME=TC_PER_02)
+   Total Scoreboard & Timing Checks : 1
+   Total Passed                     : 1
+   Total Failed                     : 0
+   OVERALL STATUS                   : *** TEST PASSED ***
+******************************************************************
+
+$finish called from file "tb_soc_top_axi_lite_apb.sv", line 1567.
+$finish at simulation time              3546000
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 3546000 ps
+CPU Time:      0.190 seconds;       Data structure size:   2.3Mb
+Fri Dec  4 15:08:41 2026

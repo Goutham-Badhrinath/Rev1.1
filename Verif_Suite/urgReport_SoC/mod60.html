@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: apb_uart_sv</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | <a href="groups.html" ><b>groups</b></a> | <a href="tests.html" ><b>tests</b></a> | <a href="asserts.html" ><b>asserts</b></a></div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_apb_uart_sv'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_apb_uart_sv')">apb_uart_sv</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s7 cl rt"> 74.74</td>
+<td class="s9 cl rt"><a href="mod60.html#Line" > 93.33</a></td>
+<td class="s10 cl rt"><a href="mod60.html#Cond" >100.00</a></td>
+<td class="s2 cl rt"><a href="mod60.html#Toggle" > 26.69</a></td>
+<td class="wht cl rt"></td>
+<td class="s7 cl rt"><a href="mod60.html#Branch" > 78.95</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/peripherals/uart/apb_uart_sv.sv')">/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/peripherals/uart/apb_uart_sv.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod60.html#inst_tag_1093"  onclick="showContent('inst_tag_1093')">tb_soc_top_axi_lite_apb.dut.i_uart</a></td>
+<td class="s7 cl rt"> 74.74</td>
+<td class="s9 cl rt"><a href="mod60.html#Line" > 93.33</a></td>
+<td class="s10 cl rt"><a href="mod60.html#Cond" >100.00</a></td>
+<td class="s2 cl rt"><a href="mod60.html#Toggle" > 26.69</a></td>
+<td class="wht cl rt"></td>
+<td class="s7 cl rt"><a href="mod60.html#Branch" > 78.95</a></td>
+<td class="wht cl rt"></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_apb_uart_sv'>
+<hr>
+<a name="inst_tag_1093"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy2.html#tag_urg_inst_1093" >tb_soc_top_axi_lite_apb.dut.i_uart</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s7 cl rt"> 74.74</td>
+<td class="s9 cl rt"><a href="mod60.html#Line" > 93.33</a></td>
+<td class="s10 cl rt"><a href="mod60.html#Cond" >100.00</a></td>
+<td class="s2 cl rt"><a href="mod60.html#Toggle" > 26.69</a></td>
+<td class="wht cl rt"></td>
+<td class="s7 cl rt"><a href="mod60.html#Branch" > 78.95</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s6 cl rt"> 60.37</td>
+<td class="s8 cl rt"> 83.22</td>
+<td class="s7 cl rt"> 75.89</td>
+<td class="s3 cl rt"> 34.94</td>
+<td class="s4 cl rt"> 40.91</td>
+<td class="s6 cl rt"> 66.89</td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s1 cl rt"> 18.63</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td class="s1 cl rt"> 18.63</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td><a href="mod61.html#inst_tag_1094" >dut</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod41.html#inst_tag_1071" id="tag_urg_inst_1071">uart_interrupt_i</a></td>
+<td class="s3 cl rt"> 39.84</td>
+<td class="s5 cl rt"> 56.00</td>
+<td class="s4 cl rt"> 47.37</td>
+<td class="s1 cl rt"> 17.11</td>
+<td class="wht cl rt"></td>
+<td class="s3 cl rt"> 38.89</td>
+<td class="wht cl rt"></td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod11.html#inst_tag_15" id="tag_urg_inst_15">uart_rx_fifo_i</a></td>
+<td class="s6 cl rt"> 65.07</td>
+<td class="s8 cl rt"> 81.48</td>
+<td class="s6 cl rt"> 69.70</td>
+<td class="s3 cl rt"> 34.09</td>
+<td class="wht cl rt"></td>
+<td class="s7 cl rt"> 75.00</td>
+<td class="wht cl rt"></td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod20.html#inst_tag_88" id="tag_urg_inst_88">uart_rx_i</a></td>
+<td class="s6 cl rt"> 67.00</td>
+<td class="s8 cl rt"> 82.22</td>
+<td class="s9 cl rt"> 90.32</td>
+<td class="s5 cl rt"> 54.79</td>
+<td class="s4 cl rt"> 45.45</td>
+<td class="s6 cl rt"> 62.22</td>
+<td class="wht cl rt"></td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod11.html#inst_tag_16" id="tag_urg_inst_16">uart_tx_fifo_i</a></td>
+<td class="s6 cl rt"> 69.13</td>
+<td class="s9 cl rt"> 92.59</td>
+<td class="s6 cl rt"> 66.67</td>
+<td class="s2 cl rt"> 29.76</td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"> 87.50</td>
+<td class="wht cl rt"></td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod14.html#inst_tag_19" id="tag_urg_inst_19">uart_tx_i</a></td>
+<td class="s6 cl rt"> 68.37</td>
+<td class="s8 cl rt"> 82.67</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s5 cl rt"> 55.17</td>
+<td class="s3 cl rt"> 36.36</td>
+<td class="s6 cl rt"> 67.65</td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_apb_uart_sv'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod60.html" >apb_uart_sv</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>60</td><td>56</td><td>93.33</td></tr>
+<tr class="s9"><td class="lf">ALWAYS</td><td>189</td><td>23</td><td>22</td><td>95.65</td></tr>
+<tr class="s8"><td class="lf">ALWAYS</td><td>251</td><td>20</td><td>17</td><td>85.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>305</td><td>17</td><td>17</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+188                         begin
+189        1/1                  regs_n          = regs_q;
+190        1/1                  trigger_level_n = trigger_level_q;
+191                     
+192        1/1                  fifo_tx_valid   = 1'b0;
+193        1/1                  tx_fifo_clr_n   = 1'b0; // self clearing
+194        1/1                  rx_fifo_clr_n   = 1'b0; // self clearing
+195                     
+196                             // rx status
+197        1/1                  regs_n[LSR][0] = fifo_rx_valid; // fifo is empty
+198                     
+199                             // parity error on receiving part has occured
+200        1/1                  regs_n[LSR][2] = fifo_rx_data[8]; // parity error is detected when element is retrieved
+201                     
+202                             // tx status register
+203        1/1                  regs_n[LSR][5] = ~ (|tx_elements); // fifo is empty
+204        1/1                  regs_n[LSR][6] = tx_ready &amp; ~ (|tx_elements); // shift register and fifo are empty
+205                     
+206        1/1                  if (PSEL &amp;&amp; PENABLE &amp;&amp; PWRITE)
+207                             begin
+208        1/1                      case (register_adr)
+209                     
+210                                     REG_THR: // either THR or DLL
+211                                     begin
+212        1/1                              if (regs_q[LCR][7]) // Divisor Latch Access Bit (DLAB)
+213                                         begin
+214        1/1                                  regs_n[DLL + 'd8] = PWDATA[7:0];
+215                                         end
+216                                         else
+217                                         begin
+218        1/1                                  fifo_tx_data = PWDATA[7:0];
+219        1/1                                  fifo_tx_valid = 1'b1;
+220                                         end
+221                                     end
+222                     
+223                                     REG_IER: // either IER or DLM
+224                                     begin
+225        1/1                              if (regs_q[LCR][7]) // Divisor Latch Access Bit (DLAB)
+226        1/1                                  regs_n[DLM + 'd8] = PWDATA[7:0];
+227                                         else
+228        1/1                                  regs_n[IER] = PWDATA[7:0];
+229                                     end
+230                     
+231                                     REG_LCR:
+232        1/1                              regs_n[LCR] = PWDATA[7:0];
+233                     
+234                                     REG_FCR: // write only register, fifo control register
+235                                     begin
+236        1/1                              rx_fifo_clr_n   = PWDATA[1];
+237        1/1                              tx_fifo_clr_n   = PWDATA[2];
+238        1/1                              trigger_level_n = PWDATA[7:6];
+239                                     end
+240                     
+241        <font color = "red">0/1     ==>                  default: ;</font>
+242                                 endcase
+243                     
+244                             end
+                        MISSING_ELSE
+245                     
+246                         end
+247                     
+248                         // register read logic
+249                         always_comb
+250                         begin
+251        1/1                  PRDATA = 'b0;
+252        1/1                  apb_rx_ready = 1'b0;
+253        1/1                  fifo_rx_ready = 1'b0;
+254        1/1                  clr_int      = 4'b0;
+255                     
+256        1/1                  if (PSEL &amp;&amp; PENABLE &amp;&amp; !PWRITE)
+257                             begin
+258        1/1                      case (register_adr)
+259                                     REG_RBR: // either RBR or DLL
+260                                     begin
+261        1/1                              if (regs_q[LCR][7]) // Divisor Latch Access Bit (DLAB)
+262        <font color = "red">0/1     ==>                          PRDATA = {24'b0, regs_q[DLL + 'd8]};</font>
+263                                         else
+264                                         begin
+265                     
+266        1/1                                  fifo_rx_ready = 1'b1;
+267                     
+268        1/1                                  PRDATA = {24'b0, fifo_rx_data[7:0]};
+269                     
+270        1/1                                  clr_int = 4'b1000; // clear Received Data Available interrupt
+271                                         end
+272                                     end
+273                     
+274                                     REG_LSR: // Line Status Register
+275                                     begin
+276        1/1                              PRDATA = {24'b0, regs_q[LSR]};
+277        1/1                              clr_int = 4'b1100; // clear parrity interrupt error
+278                                     end
+279                     
+280                                     REG_LCR: // Line Control Register
+281        1/1                              PRDATA = {24'b0, regs_q[LCR]};
+282                     
+283                                     REG_IER: // either IER or DLM
+284                                     begin
+285        1/1                              if (regs_q[LCR][7]) // Divisor Latch Access Bit (DLAB)
+286        <font color = "red">0/1     ==>                          PRDATA = {24'b0, regs_q[DLM + 'd8]};</font>
+287                                         else
+288        1/1                                  PRDATA = {24'b0, regs_q[IER]};
+289                                     end
+290                     
+291                                     REG_IIR: // interrupt identification register read only
+292                                     begin
+293        1/1                              PRDATA = {24'b0, 1'b1, 1'b1, 2'b0, IIR_o};
+294        1/1                              clr_int = 4'b0100; // clear Transmitter Holding Register Empty
+295                                     end
+296                     
+297        <font color = "red">0/1     ==>                  default: ;</font>
+298                                 endcase
+299                             end
+                        MISSING_ELSE
+300                         end
+301                     
+302                         // synchronouse part
+303                         always_ff @(posedge CLK, negedge RSTN)
+304                         begin
+305        1/1                  if(~RSTN)
+306                             begin
+307                     
+308        1/1                      regs_q[IER]       &lt;= 8'h0;
+309        1/1                      regs_q[IIR]       &lt;= 8'h1;
+310        1/1                      regs_q[LCR]       &lt;= 8'h0;
+311        1/1                      regs_q[MCR]       &lt;= 8'h0;
+312        1/1                      regs_q[LSR]       &lt;= 8'h60;
+313        1/1                      regs_q[MSR]       &lt;= 8'h0;
+314        1/1                      regs_q[SCR]       &lt;= 8'h0;
+315        1/1                      regs_q[DLM + 'd8] &lt;= 8'h0;
+316        1/1                      regs_q[DLL + 'd8] &lt;= 8'h0;
+317                     
+318        1/1                      trigger_level_q &lt;= 2'b00;
+319        1/1                      tx_fifo_clr_q   &lt;= 1'b0;
+320        1/1                      rx_fifo_clr_q   &lt;= 1'b0;
+321                     
+322                             end
+323                             else
+324                             begin
+325        1/1                      regs_q &lt;= regs_n;
+326                     
+327        1/1                      trigger_level_q &lt;= trigger_level_n;
+328        1/1                      tx_fifo_clr_q   &lt;= tx_fifo_clr_n;
+329        1/1                      rx_fifo_clr_q   &lt;= rx_fifo_clr_n;
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod60.html" >apb_uart_sv</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s10"><td class="lf">Conditions</td><td>11</td><td>11</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">Logical</td><td>11</td><td>11</td><td>100.00</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       204
+ EXPRESSION (tx_ready &amp; ((~(|tx_elements))))
+             ----1---   ---------2---------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       206
+ EXPRESSION (PSEL &amp;&amp; PENABLE &amp;&amp; PWRITE)
+             --1-    ---2---    ---3--
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       256
+ EXPRESSION (PSEL &amp;&amp; PENABLE &amp;&amp; ((!PWRITE)))
+             --1-    ---2---    -----3-----
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod60.html" >apb_uart_sv</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s3">
+<td>Totals</td>
+<td class="rt">39</td>
+<td class="rt">15</td>
+<td class="rt">38.46 </td>
+</tr><tr class="s2">
+<td>Total Bits</td>
+<td class="rt">652</td>
+<td class="rt">174</td>
+<td class="rt">26.69 </td>
+</tr><tr class="s2">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">326</td>
+<td class="rt">95</td>
+<td class="rt">29.14 </td>
+</tr><tr class="s2">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">326</td>
+<td class="rt">79</td>
+<td class="rt">24.23 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s4">
+<td>Ports</td>
+<td class="rt">13</td>
+<td class="rt">6</td>
+<td class="rt">46.15 </td>
+</tr><tr class="s5">
+<td>Port Bits</td>
+<td class="rt">172</td>
+<td class="rt">93</td>
+<td class="rt">54.07 </td>
+</tr><tr class="s5">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">86</td>
+<td class="rt">47</td>
+<td class="rt">54.65 </td>
+</tr><tr class="s5">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">86</td>
+<td class="rt">46</td>
+<td class="rt">53.49 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s3">
+<td>Signals</td>
+<td class="rt">26</td>
+<td class="rt">9</td>
+<td class="rt">34.62 </td>
+</tr><tr class="s1">
+<td>Signal Bits</td>
+<td class="rt">480</td>
+<td class="rt">81</td>
+<td class="rt">16.88 </td>
+</tr><tr class="s2">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">240</td>
+<td class="rt">48</td>
+<td class="rt">20.00 </td>
+</tr><tr class="s1">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">240</td>
+<td class="rt">33</td>
+<td class="rt">13.75 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>CLK</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>RSTN</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[5:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PADDR[11:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[28:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWDATA[31:30]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PWRITE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PSEL</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PENABLE</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>PRDATA[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[4:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[7:5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PRDATA[31:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PREADY</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>PSLVERR</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>rx_i</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>tx_o</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>event_o</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>register_adr[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>register_adr[5:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>register_adr[11:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>regs_q[1][0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regs_q[3][1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regs_q[3][7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regs_q[5][0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regs_q[5][6:5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regs_q[8][2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>Other bits of regs_q[9:0][7:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>regs_n[1][0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regs_n[3][1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regs_n[3][7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regs_n[5][0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regs_n[5][6:5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>regs_n[8][2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>Other bits of regs_n[9:0][7:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>trigger_level_n[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>trigger_level_q[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rx_data[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rx_data[1]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rx_data[7:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>parity_error</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>IIR_o[3:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>clr_int[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>clr_int[3:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>tx_ready</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>apb_rx_ready</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rx_valid</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>tx_fifo_clr_n</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>tx_fifo_clr_q</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rx_fifo_clr_n</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rx_fifo_clr_q</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fifo_tx_valid</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>tx_valid</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fifo_rx_valid</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fifo_rx_ready</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rx_ready</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>fifo_tx_data[7:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>fifo_rx_data[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fifo_rx_data[1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>fifo_rx_data[2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fifo_rx_data[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>fifo_rx_data[4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fifo_rx_data[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>fifo_rx_data[6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>fifo_rx_data[8:7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>tx_data[0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>tx_data[1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>tx_data[2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>tx_data[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>tx_data[4]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>tx_data[5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>tx_data[6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>tx_data[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>tx_elements[0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>tx_elements[4:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rx_elements[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rx_elements[4:1]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod60.html" >apb_uart_sv</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s7">
+<td>Branches</td>
+<td></td>
+<td class="rt">19</td>
+<td class="rt">15</td>
+<td class="rt">78.95 </td>
+</tr><tr class="s8">
+<td>IF</td>
+<td class="rt">206</td>
+<td class="rt">8</td>
+<td class="rt">7</td>
+<td class="rt">87.50 </td>
+</tr><tr class="s6">
+<td>IF</td>
+<td class="rt">256</td>
+<td class="rt">9</td>
+<td class="rt">6</td>
+<td class="rt">66.67 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">305</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+206                if (PSEL && PENABLE && PWRITE)
+                   <font color = "green">-1-</font>  
+207                begin
+208                    case (register_adr)
+                       <font color = "red">-2-</font>  
+209        
+210                        REG_THR: // either THR or DLL
+211                        begin
+212                            if (regs_q[LCR][7]) // Divisor Latch Access Bit (DLAB)
+                               <font color = "green">-3-</font>  
+213                            begin
+214                                regs_n[DLL + 'd8] = PWDATA[7:0];
+           <font color = "green">                        ==></font>
+215                            end
+216                            else
+217                            begin
+218                                fifo_tx_data = PWDATA[7:0];
+           <font color = "green">                        ==></font>
+219                                fifo_tx_valid = 1'b1;
+220                            end
+221                        end
+222        
+223                        REG_IER: // either IER or DLM
+224                        begin
+225                            if (regs_q[LCR][7]) // Divisor Latch Access Bit (DLAB)
+                               <font color = "green">-4-</font>  
+226                                regs_n[DLM + 'd8] = PWDATA[7:0];
+           <font color = "green">                        ==></font>
+227                            else
+228                                regs_n[IER] = PWDATA[7:0];
+           <font color = "green">                        ==></font>
+229                        end
+230        
+231                        REG_LCR:
+232                            regs_n[LCR] = PWDATA[7:0];
+           <font color = "green">                    ==></font>
+233        
+234                        REG_FCR: // write only register, fifo control register
+235                        begin
+236                            rx_fifo_clr_n   = PWDATA[1];
+           <font color = "green">                    ==></font>
+237                            tx_fifo_clr_n   = PWDATA[2];
+238                            trigger_level_n = PWDATA[7:6];
+239                        end
+240        
+241                        default: ;
+           <font color = "red">                ==></font>
+242                    endcase
+243        
+244                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_THR </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_THR </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_IER </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_IER </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_LCR </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_FCR </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+256                if (PSEL && PENABLE && !PWRITE)
+                   <font color = "green">-1-</font>  
+257                begin
+258                    case (register_adr)
+                       <font color = "red">-2-</font>  
+259                        REG_RBR: // either RBR or DLL
+260                        begin
+261                            if (regs_q[LCR][7]) // Divisor Latch Access Bit (DLAB)
+                               <font color = "red">-3-</font>  
+262                                PRDATA = {24'b0, regs_q[DLL + 'd8]};
+           <font color = "red">                        ==></font>
+263                            else
+264                            begin
+265        
+266                                fifo_rx_ready = 1'b1;
+           <font color = "green">                        ==></font>
+267        
+268                                PRDATA = {24'b0, fifo_rx_data[7:0]};
+269        
+270                                clr_int = 4'b1000; // clear Received Data Available interrupt
+271                            end
+272                        end
+273        
+274                        REG_LSR: // Line Status Register
+275                        begin
+276                            PRDATA = {24'b0, regs_q[LSR]};
+           <font color = "green">                    ==></font>
+277                            clr_int = 4'b1100; // clear parrity interrupt error
+278                        end
+279        
+280                        REG_LCR: // Line Control Register
+281                            PRDATA = {24'b0, regs_q[LCR]};
+           <font color = "green">                    ==></font>
+282        
+283                        REG_IER: // either IER or DLM
+284                        begin
+285                            if (regs_q[LCR][7]) // Divisor Latch Access Bit (DLAB)
+                               <font color = "red">-4-</font>  
+286                                PRDATA = {24'b0, regs_q[DLM + 'd8]};
+           <font color = "red">                        ==></font>
+287                            else
+288                                PRDATA = {24'b0, regs_q[IER]};
+           <font color = "green">                        ==></font>
+289                        end
+290        
+291                        REG_IIR: // interrupt identification register read only
+292                        begin
+293                            PRDATA = {24'b0, 1'b1, 1'b1, 2'b0, IIR_o};
+           <font color = "green">                    ==></font>
+294                            clr_int = 4'b0100; // clear Transmitter Holding Register Empty
+295                        end
+296        
+297                        default: ;
+           <font color = "red">                ==></font>
+298                    endcase
+299                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_RBR </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_RBR </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_LSR </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_LCR </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_IER </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_IER </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center>uart_pkg::REG_IIR </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>1</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+305                if(~RSTN)
+                   <font color = "green">-1-</font>  
+306                begin
+307        
+308                    regs_q[IER]       <= 8'h0;
+           <font color = "green">            ==></font>
+309                    regs_q[IIR]       <= 8'h1;
+310                    regs_q[LCR]       <= 8'h0;
+311                    regs_q[MCR]       <= 8'h0;
+312                    regs_q[LSR]       <= 8'h60;
+313                    regs_q[MSR]       <= 8'h0;
+314                    regs_q[SCR]       <= 8'h0;
+315                    regs_q[DLM + 'd8] <= 8'h0;
+316                    regs_q[DLL + 'd8] <= 8'h0;
+317        
+318                    trigger_level_q <= 2'b00;
+319                    tx_fifo_clr_q   <= 1'b0;
+320                    rx_fifo_clr_q   <= 1'b0;
+321        
+322                end
+323                else
+324                begin
+325                    regs_q <= regs_n;
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_1093">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_apb_uart_sv">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

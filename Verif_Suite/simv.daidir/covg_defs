@@ -1,0 +1,781 @@
+global coverage_group 0 soc_coverage_and_assertions::cg_core_and_adapter __coverage_cg_core_and_adapter unused_cg_core_and_adapter_loop_label soc_coverage_and_assertions 0 0 0 0 0  ( 0 
+)
+ 1 1
+ 0 80 /home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/soc_coverage_and_assertions.sv
+ 134 0 0 0 0 0 0 0 0  1
+0
+26 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 74 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_17
+0
+0
+0
+64
+0
+ 0
+
+5
+0
+0
+0
+ 12 cp_boot_mode 136 0 0 0 0 0 71 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn 71 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 0 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 3 1 1 0 0 1 1 15 boot_rom_active 137 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_0 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 16 instr_ram_active 138 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_1 0 0 0 0 0 0 0
+ 0
+ 1 4 0 0 1 1 16 boot_to_app_exit 139 0 0 4 0 -1 0 0 0 0 0 0 1 2 0 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_0 0 0 0 0 0 0 0
+ 0
+ 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_1 0 0 0 0 0 0 0
+ 0
+
+ 14 cp_adapter_fsm 141 0 0 0 0 0 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_2 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_2 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 3 0 0 0 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 7 1 1 0 0 1 1 4 IDLE 142 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_3 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 5 WRITE 143 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_4 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 10 WRITE_RESP 144 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_5 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 4 READ 145 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_6 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 READ_RESP 146 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_7 0 0 0 0 0 0 0
+ 0
+ 1 4 0 0 1 1 7 wr_flow 147 0 0 4 0 -1 0 0 0 0 0 0 1 4 1 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_3 0 0 0 0 0 0 0
+ 0
+ 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_4 0 0 0 0 0 0 0
+ 0
+ 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_5 0 0 0 0 0 0 0
+ 0
+ 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_3 0 0 0 0 0 0 0
+ 0
+ 1 4 0 0 1 1 7 rd_flow 148 0 0 4 0 -1 0 0 0 0 0 0 1 4 1 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_3 0 0 0 0 0 0 0
+ 0
+ 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_6 0 0 0 0 0 0 0
+ 0
+ 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_7 0 0 0 0 0 0 0
+ 0
+ 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_3 0 0 0 0 0 0 0
+ 0
+
+ 9 cp_lsu_we 150 0 0 0 0 0 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_8 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_8 0 0 0 0 0 0 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_9 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 0 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 2 1 1 0 0 1 1 8 lsu_read 151 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_1 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 lsu_write 152 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_0 0 0 0 0 0 0 0
+ 0
+
+ 9 cp_lsu_be 154 0 0 0 0 0 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_a 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_a 0 0 0 0 0 0 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_9 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 4 0 0 0 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 4 1 1 0 0 1 1 6 byte_0 155 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_b 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 byte_1 156 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_c 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 half_low 157 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_d 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 full_word 158 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_e 0 0 0 0 0 0 0
+ 0
+
+ 19 cp_stalls_and_traps 160 0 0 0 0 0 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_f 73 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_f 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 5 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 6 1 1 0 0 1 1 11 normal_exec 161 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 74 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_10 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 13 lsu_or_mul_st 162 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 74 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_11 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 12 load_use_haz 163 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 2 1 1 74 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_12 0 0 0 0 0 0 0
+ 1 1 74 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_13 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 12 branch_taken 164 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 74 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_14 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 10 jump_taken 165 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 74 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_15 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 irq_trap 166 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 74 cg_core_and_adapter::soc_coverage_and_assertions_cg_core_and_adapter_fn_16 0 0 0 0 0 0 0
+ 0
+
+end_coverage_group
+global coverage_group 0 soc_coverage_and_assertions::cg_axi_lite_bus __coverage_cg_axi_lite_bus unused_cg_axi_lite_bus_loop_label soc_coverage_and_assertions 0 1 0 0 0  ( 0 
+)
+ 0 171 0 0 0 0 0 0 0 0  1
+0
+26 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_e
+0
+0
+0
+64
+0
+ 0
+
+3
+0
+0
+0
+ 8 cp_bresp 173 0 0 0 0 0 63 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn 63 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn 0 0 0 0 0 0 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 2 0 0 0 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 2 1 1 0 0 1 1 9 RESP_OKAY 174 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_1 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 11 RESP_DECERR 175 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_2 0 0 0 0 0 0 0
+ 0
+
+ 8 cp_rresp 177 0 0 0 0 0 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_3 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_3 0 0 0 0 0 0 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_4 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 2 0 0 0 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 2 1 1 0 0 1 1 9 RESP_OKAY 178 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_1 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 11 RESP_DECERR 179 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_2 0 0 0 0 0 0 0
+ 0
+
+ 8 cp_wstrb 181 0 0 0 0 0 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_5 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_5 0 0 0 0 0 0 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_6 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 4 0 0 0 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 2 1 1 0 0 1 1 9 strb_word 182 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_7 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 strb_sub 183 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 6 1 1 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_8 0 0 0 0 0 0 0
+ 1 1 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_9 0 0 0 0 0 0 0
+ 1 1 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_a 0 0 0 0 0 0 0
+ 1 1 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_b 0 0 0 0 0 0 0
+ 1 1 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_c 0 0 0 0 0 0 0
+ 1 1 65 cg_axi_lite_bus::soc_coverage_and_assertions_cg_axi_lite_bus_fn_d 0 0 0 0 0 0 0
+ 0
+
+end_coverage_group
+global coverage_group 0 soc_coverage_and_assertions::cg_apb_bus __coverage_cg_apb_bus unused_cg_apb_bus_loop_label soc_coverage_and_assertions 0 1 0 0 0  ( 0 
+)
+ 0 188 0 0 0 0 0 0 0 0  1
+0
+26 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 55 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn_9
+0
+0
+0
+64
+0
+ 0
+
+2
+0
+1
+0
+ 7 cp_psel 190 0 0 0 0 0 53 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn 53 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 6 0 0 0 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 6 1 1 0 0 1 1 9 SLV0_GPIO 191 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 55 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn_0 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 10 SLV1_TIMER 192 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 55 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn_1 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 SLV2_SPI 193 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 55 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn_2 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 SLV3_I2C 194 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 55 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn_3 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 SLV4_UART 195 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 55 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn_4 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 SLV5_INTC 196 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 55 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn_5 0 0 0 0 0 0 0
+ 0
+
+ 9 cp_pwrite 198 0 0 0 0 0 55 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn_6 55 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn_6 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 0 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 2 1 1 0 0 1 1 8 apb_read 199 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 55 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn_7 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 apb_write 200 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 55 cg_apb_bus::soc_coverage_and_assertions_cg_apb_bus_fn_8 0 0 0 0 0 0 0
+ 0
+
+ 11 cx_slave_rw 0 202 0 0 -1 0 0 0 0 2 0 1 -1 0 0 0
+ 0
+ 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+end_coverage_group
+global coverage_group 0 soc_coverage_and_assertions::cg_peripheral_registers __coverage_cg_peripheral_registers unused_cg_peripheral_registers_loop_label soc_coverage_and_assertions 0 1 0 0 0  ( 0 
+)
+ 0 206 0 0 0 0 0 0 0 0  1
+0
+26 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 82 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_16
+0
+0
+0
+64
+0
+ 0
+
+6
+0
+0
+0
+ 12 cp_gpio_regs 208 0 0 0 0 0 79 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn 79 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn 0 0 0 0 0 0 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 12 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 13 1 1 0 0 1 1 6 PADDIR 209 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_1 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 5 PADIN 210 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_2 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 PADOUT 211 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_3 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 PADOUTSET 212 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_4 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 PADOUTCLR 213 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_5 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 5 INTEN 214 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_6 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 7 INTMASK 215 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_7 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 INTSET 216 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_8 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 INTCLR 217 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_9 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 INTSTATUS 218 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_a 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 INTTYPE0 219 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_b 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 INTTYPE1 220 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_c 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 PADCFG 221 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 4 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_d 0 0 0 0 0 0 0
+ 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_e 0 0 0 0 0 0 0
+ 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_f 0 0 0 0 0 0 0
+ 1 1 82 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_10 0 0 0 0 0 0 0
+ 0
+
+ 13 cp_timer_regs 223 0 0 0 0 0 79 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn 79 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn 0 0 0 0 0 0 82 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_11 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 12 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 6 1 1 0 0 1 1 8 TMR0_VAL 224 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_1 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 TMR0_CTRL 225 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_2 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 TMR0_CMP 226 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_3 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 TMR1_VAL 227 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_5 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 TMR1_CTRL 228 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_6 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 TMR1_CMP 229 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_7 0 0 0 0 0 0 0
+ 0
+
+ 11 cp_spi_regs 231 0 0 0 0 0 79 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn 79 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn 0 0 0 0 0 0 82 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_12 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 12 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 10 1 1 0 0 1 1 6 STATUS 232 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_1 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 CLKDIV 233 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_2 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 SPICMD 234 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_3 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 SPIADR 235 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_4 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 SPILEN 236 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_5 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 SPIDUM 237 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_6 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 TXFIFO 238 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_7 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 RXFIFO 239 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_9 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 INTCFG 240 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_a 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 INTSTA 241 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_b 0 0 0 0 0 0 0
+ 0
+
+ 11 cp_i2c_regs 243 0 0 0 0 0 79 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn 79 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn 0 0 0 0 0 0 82 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_13 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 12 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 6 1 1 0 0 1 1 9 PRESCALER 244 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_1 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 4 CTRL 245 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_2 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 2 RX 246 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_3 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 STATUS 247 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_4 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 2 TX 248 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_5 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 3 CMD 249 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_6 0 0 0 0 0 0 0
+ 0
+
+ 12 cp_uart_regs 251 0 0 0 0 0 79 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn 79 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn 0 0 0 0 0 0 82 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_14 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 12 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 5 1 1 0 0 1 1 11 RBR_THR_DLL 252 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_1 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 7 IER_DLM 253 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_2 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 7 IIR_FCR 254 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_3 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 3 LCR 255 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_4 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 3 LSR 256 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_6 0 0 0 0 0 0 0
+ 0
+
+ 12 cp_intc_regs 258 0 0 0 0 0 79 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn 79 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn 0 0 0 0 0 0 82 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_15 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 12 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 5 1 1 0 0 1 1 10 INT_ENABLE 259 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_1 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 11 INT_PENDING 260 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_2 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 15 INT_SET_PENDING 261 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_3 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 15 INT_CLR_PENDING 262 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_4 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 12 INT_CLAIM_ID 263 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 81 cg_peripheral_registers::soc_coverage_and_assertions_cg_peripheral_registers_fn_5 0 0 0 0 0 0 0
+ 0
+
+end_coverage_group
+global coverage_group 0 soc_coverage_and_assertions::cg_interrupt_subsystem __coverage_cg_interrupt_subsystem unused_cg_interrupt_subsystem_loop_label soc_coverage_and_assertions 0 1 0 0 0  ( 0 
+)
+ 0 268 0 0 0 0 0 0 0 0  1
+0
+26 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 80 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_10
+0
+0
+0
+64
+0
+ 0
+
+7
+0
+0
+0
+ 11 cp_gpio_irq 270 0 0 0 0 0 77 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn 77 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 1 1 1 0 0 1 1 6 active 270 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_0 0 0 0 0 0 0 0
+ 0
+
+ 11 cp_uart_irq 271 0 0 0 0 0 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_1 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 1 1 1 0 0 1 1 6 active 271 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_0 0 0 0 0 0 0 0
+ 0
+
+ 10 cp_i2c_irq 272 0 0 0 0 0 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_2 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_2 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 1 1 1 0 0 1 1 6 active 272 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_0 0 0 0 0 0 0 0
+ 0
+
+ 10 cp_spi_irq 273 0 0 0 0 0 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_3 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_3 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 1 1 1 0 0 1 1 6 active 273 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_0 0 0 0 0 0 0 0
+ 0
+
+ 11 cp_tmr0_irq 274 0 0 0 0 0 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_4 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_4 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 1 1 1 0 0 1 1 6 active 274 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_0 0 0 0 0 0 0 0
+ 0
+
+ 11 cp_tmr1_irq 275 0 0 0 0 0 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_5 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_5 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 1 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 1 1 1 0 0 1 1 6 active 275 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_0 0 0 0 0 0 0 0
+ 0
+
+ 11 cp_claim_id 276 0 0 0 0 0 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_6 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_6 0 0 0 0 0 0 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_7 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 5 0 0 0 0 1 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 8 1 1 0 0 1 1 7 ID0_SPI 277 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_8 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 ID1_GPIO 278 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_9 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 7 ID2_I2C 279 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_a 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 7 ID3_TC0 280 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_b 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 7 ID4_TO0 281 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_c 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 7 ID5_TC1 282 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_d 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 7 ID6_TO1 283 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_e 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 ID7_UART 284 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 79 cg_interrupt_subsystem::soc_coverage_and_assertions_cg_interrupt_subsystem_fn_f 0 0 0 0 0 0 0
+ 0
+
+end_coverage_group

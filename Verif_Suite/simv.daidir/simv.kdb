@@ -1,0 +1,21 @@
+rc file Version 1.0
+
+[Design]
+COMPILE_PATH=/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite
+VCS_HOME=/home/install/synopsys_tools/VCS/vcs/U-2023.03
+VERDI_HOME=/home/install/synopsys_tools/verdi/verdi/U-2023.03-SP1
+SystemC=FALSE
+UUM=FALSE
+KDB=FALSE
+USE_NOVAS_HOME=FALSE
+COSIM=FALSE
+TOP=tb_soc_top_axi_lite_apb 
+OPTION=-ssv -ssy 
+ELAB_OPTION=-ssv -ssy 
+
+[Value]
+WREALX=ffff534e50535f58
+WREALZ=ffff534e50535f5a
+
+[CompInfo]
+FLOW_OPTS=-ssv -ssy 

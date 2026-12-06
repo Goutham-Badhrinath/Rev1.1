@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: Control_Unit</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | <a href="groups.html" ><b>groups</b></a> | <a href="tests.html" ><b>tests</b></a> | <a href="asserts.html" ><b>asserts</b></a></div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_Control_Unit'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_Control_Unit')">Control_Unit</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s8 cl rt"> 82.99</td>
+<td class="s8 cl rt"><a href="mod9.html#Line" > 87.16</a></td>
+<td class="s7 cl rt"><a href="mod9.html#Cond" > 76.92</a></td>
+<td class="s10 cl rt"><a href="mod9.html#Toggle" >100.00</a></td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"><a href="mod9.html#Branch" > 67.86</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/core/rtl/Control_Unit.sv')">/home/user1/1TOPS/Goutham/work/Rev1.1/Verif_Suite/../Revital-X-SoC/src/core/rtl/Control_Unit.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod9.html#inst_tag_13"  onclick="showContent('inst_tag_13')">tb_soc_top_axi_lite_apb.dut.corerv_i.core_i.s1.cu</a></td>
+<td class="s8 cl rt"> 82.99</td>
+<td class="s8 cl rt"><a href="mod9.html#Line" > 87.16</a></td>
+<td class="s7 cl rt"><a href="mod9.html#Cond" > 76.92</a></td>
+<td class="s10 cl rt"><a href="mod9.html#Toggle" >100.00</a></td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"><a href="mod9.html#Branch" > 67.86</a></td>
+<td class="wht cl rt"></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_Control_Unit'>
+<hr>
+<a name="inst_tag_13"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy2.html#tag_urg_inst_13" >tb_soc_top_axi_lite_apb.dut.corerv_i.core_i.s1.cu</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s8 cl rt"> 82.99</td>
+<td class="s8 cl rt"><a href="mod9.html#Line" > 87.16</a></td>
+<td class="s7 cl rt"><a href="mod9.html#Cond" > 76.92</a></td>
+<td class="s10 cl rt"><a href="mod9.html#Toggle" >100.00</a></td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"><a href="mod9.html#Branch" > 67.86</a></td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s8 cl rt"> 82.99</td>
+<td class="s8 cl rt"> 87.16</td>
+<td class="s7 cl rt"> 76.92</td>
+<td class="s10 cl rt">100.00</td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"> 67.86</td>
+<td class="wht cl rt"></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s8 cl rt"> 81.04</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s7 cl rt"> 71.43</td>
+<td class="s5 cl rt"> 52.73</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+<td class="wht cl rt"></td>
+<td><a href="mod15.html#inst_tag_20" >s1</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td colspan=8>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_Control_Unit'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod9.html" >Control_Unit</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s8"><td class="lf">TOTAL</td><td></td><td>148</td><td>129</td><td>87.16</td></tr>
+<tr class="s8"><td class="lf">ALWAYS</td><td>37</td><td>125</td><td>110</td><td>88.00</td></tr>
+<tr class="s8"><td class="lf">ALWAYS</td><td>231</td><td>23</td><td>19</td><td>82.61</td></tr>
+</table>
+<pre class="code"><br clear=all>
+36                              // Default values (avoid latches)
+37         1/1                  RegWrite   = 0;
+38         1/1                  ALUSrc     = 0;
+39         1/1                  Lui        = 0;
+40         1/1                  MemtoReg   = 2'b00;
+41         1/1                  Jump       = 0;
+42         1/1                  Branch     = 0;
+43         1/1                  ALUOp      = 2'b00;
+44         1/1                  lsu_req    = 0;
+45         1/1                  lsu_we     = 0;
+46         1/1                  lsu_type   = 2'b00;
+47         1/1                  lsu_sign_ext = 0;
+48         1/1                  csr_en = 0;
+49         1/1                  csr_we = 0;
+50         1/1                  mret = 0;
+51         1/1                  case (opcode)
+52                      
+53                                  // LOAD (lw)
+54                                  7'b0000011: begin
+55         1/1                          RegWrite  = 1;
+56         1/1                          ALUSrc    = 1;
+57         1/1                          Lui       = 0;
+58         1/1                          MemtoReg  = 2'b01;
+59         1/1                          Jump      = 0;
+60         1/1                          Branch    = 0;
+61         1/1                          ALUOp     = 2'b00;
+62         1/1                          lsu_req    = 1;
+63         1/1                          lsu_we     = 0;
+64         1/1                          case(funct3)
+65                                      3'b000: begin
+66         <font color = "red">0/1     ==>                      lsu_type   = 2'b10;</font>
+67         <font color = "red">0/1     ==>                      lsu_sign_ext = 1;</font>
+68                                      end
+69                                      3'b001: begin
+70         <font color = "red">0/1     ==>                      lsu_type   = 2'b01;</font>
+71         <font color = "red">0/1     ==>                      lsu_sign_ext = 1;</font>
+72                                      end
+73                                      3'b010: begin
+74         1/1                              lsu_type   = 2'b00;
+75         1/1                              lsu_sign_ext = 1;
+76                                      end
+77                                      3'b100: begin
+78         1/1                              lsu_type   = 2'b10;
+79         1/1                              lsu_sign_ext = 0;
+80                                      end
+81                                      3'b101: begin
+82         1/1                              lsu_type   = 2'b01;
+83         1/1                              lsu_sign_ext = 0;
+84                                      end
+85                                      default :begin
+86         <font color = "red">0/1     ==>                      lsu_type   = 2'b00;</font>
+87         <font color = "red">0/1     ==>                      lsu_sign_ext = 1;</font>
+88                                      end
+89                                      endcase
+90                                  end
+91                      
+92                                  // STORE (sw)
+93                                  7'b0100011: begin
+94         1/1                          RegWrite  = 0;
+95         1/1                          ALUSrc    = 1;
+96         1/1                          Lui       = 0;
+97         1/1                          MemtoReg  = 2'b00;
+98         1/1                          Jump      = 0;
+99         1/1                          Branch    = 0;
+100        1/1                          ALUOp     = 2'b00;
+101        1/1                          lsu_req    = 1;
+102        1/1                          lsu_we     = 1;
+103        1/1                          case(funct3)
+104                                     3'b000:
+105        1/1                              lsu_type   = 2'b10;
+106                                     3'b001: 
+107        <font color = "red">0/1     ==>                      lsu_type   = 2'b01;</font>
+108                                     3'b010: 
+109        1/1                              lsu_type   = 2'b00;
+110                                     default:
+111        <font color = "red">0/1     ==>                      lsu_type   = 2'b00;</font>
+112                                 endcase
+113                                 end
+114                     
+115                                 // R-TYPE // MUL (M extension)
+116                                 7'b0110011: begin
+117        1/1                          RegWrite  = 1;
+118        1/1                          ALUSrc    = 0;
+119        1/1                          Lui       = 0;
+120        1/1                          MemtoReg  = 2'b00;
+121        1/1                          Jump      = 0;
+122        1/1                          Branch    = 0;
+123        1/1                          ALUOp     = 2'b10;
+124                                 end
+125                     
+126                                 // BRANCH 
+127                                 7'b1100011: begin
+128        1/1                          RegWrite  = 0;
+129        1/1                          ALUSrc    = 0;
+130        1/1                          Lui       = 0;
+131        1/1                          MemtoReg  = 2'b00;
+132        1/1                          Jump      = 0;
+133        1/1                          Branch    = 1;
+134        1/1                          ALUOp     = 2'b01;
+135                                 end
+136                     
+137                                 // I-TYPE ALU
+138                                 7'b0010011: begin
+139        1/1                          RegWrite  = 1;
+140        1/1                          ALUSrc    = 1;
+141        1/1                          Lui       = 0;
+142        1/1                          MemtoReg  = 2'b00;
+143        1/1                          Jump      = 0;
+144        1/1                          Branch    = 0;
+145        1/1                          ALUOp     = 2'b10;
+146                                 end
+147                     
+148                                 // JAL
+149                                 7'b1101111: begin
+150        1/1                          RegWrite  = 1;
+151        1/1                          ALUSrc    = 1; // PC= PC + imm ccurs in ALU and is sent to PC mux when Jump = 1
+152        1/1                          Lui       = 1;
+153        1/1                          MemtoReg  = 2'b10; // rd = PC + 4
+154        1/1                          Jump      = 1;
+155        1/1                          Branch    = 0;
+156        1/1                          ALUOp     = 2'b00;
+157                                 end
+158                                 // JALR
+159                                 7'b1100111: begin
+160        1/1                          RegWrite  = 1;
+161        1/1                          ALUSrc    = 1; // PC = rs1 + imm occurs in ALU and is sent to PC mux when Jump = 1
+162        1/1                          Lui       = 0;
+163        1/1                          MemtoReg  = 2'b10; // rd = PC + 4
+164        1/1                          Jump      = 1;
+165        1/1                          Branch    = 0;
+166        1/1                          ALUOp     = 2'b00;
+167                                 end
+168                                 // LUI
+169                                 7'b0110111: begin
+170        1/1                          RegWrite  = 1;
+171        1/1                          ALUSrc    = 0; 
+172        1/1                          Lui       =  1;
+173        1/1                          MemtoReg  = 2'b00; // ALU will be configured to pass imm directly to rd
+174        1/1                          Jump      = 0;
+175        1/1                          Branch    = 0;
+176        1/1                          ALUOp     = 2'b00;
+177                                 end
+178                                 // AUIPC
+179                                 7'b0010111: begin
+180        <font color = "red">0/1     ==>                  RegWrite  = 1;</font>
+181        <font color = "red">0/1     ==>                  ALUSrc    = 1;</font>
+182        <font color = "red">0/1     ==>                  Lui       = 1; </font>
+183        <font color = "red">0/1     ==>                  MemtoReg  = 2'b00; // ALU will be configured to add imm to PC and pass result to rd</font>
+184        <font color = "red">0/1     ==>                  Jump      = 0;</font>
+185        <font color = "red">0/1     ==>                  Branch    = 0;</font>
+186        <font color = "red">0/1     ==>                  ALUOp     = 2'b00;</font>
+187                                 end
+188                                 //CSR (CSSRW, CSRRS, CSRRC, CSRRWI, CSRRSI, CSRRCI)
+189                                 7'b1110011: begin
+190        1/1                          if (funct3 == 3'b000) begin
+191        1/1                              RegWrite  = 0;
+192        1/1                              csr_en = 0;
+193        1/1                              csr_we = 0;
+194        1/1                              if (system_imm == 12'h302) begin
+195        1/1                                  mret = 1;
+196                                         end
+                   <font color = "red">==>  MISSING_ELSE</font>
+197                                     end else begin
+198        1/1                              RegWrite  = 1;
+199        1/1                              csr_en = 1;
+200        1/1                              csr_we = 1;
+201        1/1                              mret = 0;
+202                                     end
+203        1/1                          ALUSrc    = 0; 
+204        1/1                          Lui       = 0;
+205        1/1                          MemtoReg  = 2'b00; // ALU will be configured to pass old CSR value to rd
+206        1/1                          Jump      = 0;
+207        1/1                          Branch    = 0;
+208        1/1                          ALUOp     = 2'b00;
+209                                 end
+210                                 default: begin
+211        1/1                          RegWrite   = 0;
+212        1/1                          ALUSrc     = 0;
+213        1/1                          Lui        = 0;
+214        1/1                          MemtoReg   = 2'b00;
+215        1/1                          Jump       = 0;
+216        1/1                          Branch     = 0;
+217        1/1                          ALUOp      = 2'b00;
+218        1/1                          csr_en = 0;
+219        1/1                          csr_we = 0;
+220                                 end
+221                     
+222                             endcase
+223                         end
+224                     
+225                     
+226                         // =========================
+227                         // ALU DECODER
+228                         // =========================
+229                         always_comb begin
+230                     
+231        1/1                  ALUControl = 4'b0000;
+232        1/1                  Mul = 0;
+233        1/1                  M_ctrl = 0;
+234        1/1                  case (ALUOp)
+235                     
+236                                 // ADD (lw, sw, JAL, JALR, LUI, AUIPC etc)
+237                                 2'b00: begin 
+238        1/1                          ALUControl = 4'b0000;
+239        1/1                          Mul = 0;
+240        1/1                          M_ctrl = 0;
+241                                 end  
+242                     
+243                                 // Branch use funct3 directly to determine the type of branch
+244                                 2'b01: begin
+245        1/1                          ALUControl = {1'b1, funct3};
+246        1/1                          Mul = 0;
+247        1/1                          M_ctrl = 0;
+248                                 end
+249                                 // R-type / I-type ALU ops / MUL (M extension)
+250                                 2'b10: begin
+251                                     // Using same ALUControl for M-EXT Multiplier to reduce pipeline registers.
+252        1/1                          if (opcode == 7'b0010011) begin 
+253        1/1                              if (funct3 == 3'b101)
+254        <font color = "red">0/1     ==>                          ALUControl = {funct7_5, funct3};</font>
+255                                         else
+256        1/1                                  ALUControl = {1'b0, funct3};
+257        1/1                          Mul = 0;
+258        1/1                          M_ctrl = 0;
+259                                     end
+260        1/1                          else if (opcode == 7'b0110011) begin
+261        1/1                              ALUControl = {funct7_5, funct3};
+262        1/1                              Mul = funct7_0;
+263        1/1                              M_ctrl = funct3[0] | funct3[1];
+264                                     end
+                        MISSING_ELSE
+265                                 end
+266                                 // Use funct7 bit 5 to distinguish between ADD/SUB
+267                                 // Use funct7 bit 0 to distinguish between MUL and other R-type ops (M extension)
+268                                 default: begin 
+269        <font color = "red">0/1     ==>                  ALUControl = 4'b0000;</font>
+270        <font color = "red">0/1     ==>                  Mul = 0;</font>
+271        <font color = "red">0/1     ==>                  M_ctrl = 0;</font>
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod9.html" >Control_Unit</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s7"><td class="lf">Conditions</td><td>13</td><td>10</td><td>76.92</td></tr>
+<tr class="s7"><td class="lf">Logical</td><td>13</td><td>10</td><td>76.92</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       190
+ EXPRESSION (funct3 == 3'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       194
+ EXPRESSION (system_imm == 12'h302)
+            -----------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       252
+ EXPRESSION (opcode == 7'b0010011)
+            -----------1----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       253
+ EXPRESSION (funct3 == 3'b101)
+            ---------1--------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       260
+ EXPRESSION (opcode == 7'b0110011)
+            -----------1----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       263
+ EXPRESSION (funct3[0] | funct3[1])
+             ----1----   ----2----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod9.html" >Control_Unit</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s10">
+<td>Totals</td>
+<td class="rt">22</td>
+<td class="rt">22</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>Total Bits</td>
+<td class="rt">94</td>
+<td class="rt">94</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">47</td>
+<td class="rt">47</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">47</td>
+<td class="rt">47</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s10">
+<td>Ports</td>
+<td class="rt">21</td>
+<td class="rt">21</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>Port Bits</td>
+<td class="rt">90</td>
+<td class="rt">90</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">45</td>
+<td class="rt">45</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">45</td>
+<td class="rt">45</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s10">
+<td>Signals</td>
+<td class="rt">1</td>
+<td class="rt">1</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>Signal Bits</td>
+<td class="rt">4</td>
+<td class="rt">4</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>opcode[6:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>funct3[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>funct7_5</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>funct7_0</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>system_imm[11:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>mret</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>RegWrite</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>MemtoReg[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>ALUSrc</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>Lui</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>ALUControl[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>Jump</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>Branch</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>Mul</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>M_ctrl</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>lsu_req</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>lsu_we</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>lsu_type[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>lsu_sign_ext</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_we</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>ALUOp[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod9.html" >Control_Unit</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s6">
+<td>Branches</td>
+<td></td>
+<td class="rt">28</td>
+<td class="rt">19</td>
+<td class="rt">67.86 </td>
+</tr><tr class="s6">
+<td>CASE</td>
+<td class="rt">51</td>
+<td class="rt">21</td>
+<td class="rt">14</td>
+<td class="rt">66.67 </td>
+</tr><tr class="s7">
+<td>CASE</td>
+<td class="rt">234</td>
+<td class="rt">7</td>
+<td class="rt">5</td>
+<td class="rt">71.43 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+51                 case (opcode)
+                   <font color = "red">-1-</font>  
+52         
+53                     // LOAD (lw)
+54                     7'b0000011: begin
+55                         RegWrite  = 1;
+56                         ALUSrc    = 1;
+57                         Lui       = 0;
+58                         MemtoReg  = 2'b01;
+59                         Jump      = 0;
+60                         Branch    = 0;
+61                         ALUOp     = 2'b00;
+62                         lsu_req    = 1;
+63                         lsu_we     = 0;
+64                         case(funct3)
+                           <font color = "red">-2-</font>  
+65                         3'b000: begin
+66                             lsu_type   = 2'b10;
+           <font color = "red">                    ==></font>
+67                             lsu_sign_ext = 1;
+68                         end
+69                         3'b001: begin
+70                             lsu_type   = 2'b01;
+           <font color = "red">                    ==></font>
+71                             lsu_sign_ext = 1;
+72                         end
+73                         3'b010: begin
+74                             lsu_type   = 2'b00;
+           <font color = "green">                    ==></font>
+75                             lsu_sign_ext = 1;
+76                         end
+77                         3'b100: begin
+78                             lsu_type   = 2'b10;
+           <font color = "green">                    ==></font>
+79                             lsu_sign_ext = 0;
+80                         end
+81                         3'b101: begin
+82                             lsu_type   = 2'b01;
+           <font color = "green">                    ==></font>
+83                             lsu_sign_ext = 0;
+84                         end
+85                         default :begin
+86                             lsu_type   = 2'b00;
+           <font color = "red">                    ==></font>
+87                             lsu_sign_ext = 1;
+88                         end
+89                         endcase
+90                     end
+91         
+92                     // STORE (sw)
+93                     7'b0100011: begin
+94                         RegWrite  = 0;
+95                         ALUSrc    = 1;
+96                         Lui       = 0;
+97                         MemtoReg  = 2'b00;
+98                         Jump      = 0;
+99                         Branch    = 0;
+100                        ALUOp     = 2'b00;
+101                        lsu_req    = 1;
+102                        lsu_we     = 1;
+103                        case(funct3)
+                           <font color = "red">-3-</font>  
+104                        3'b000:
+105                            lsu_type   = 2'b10;
+           <font color = "green">                    ==></font>
+106                        3'b001: 
+107                            lsu_type   = 2'b01;
+           <font color = "red">                    ==></font>
+108                        3'b010: 
+109                            lsu_type   = 2'b00;
+           <font color = "green">                    ==></font>
+110                        default:
+111                            lsu_type   = 2'b00;
+           <font color = "red">                    ==></font>
+112                    endcase
+113                    end
+114        
+115                    // R-TYPE // MUL (M extension)
+116                    7'b0110011: begin
+117                        RegWrite  = 1;
+           <font color = "green">                ==></font>
+118                        ALUSrc    = 0;
+119                        Lui       = 0;
+120                        MemtoReg  = 2'b00;
+121                        Jump      = 0;
+122                        Branch    = 0;
+123                        ALUOp     = 2'b10;
+124                    end
+125        
+126                    // BRANCH 
+127                    7'b1100011: begin
+128                        RegWrite  = 0;
+           <font color = "green">                ==></font>
+129                        ALUSrc    = 0;
+130                        Lui       = 0;
+131                        MemtoReg  = 2'b00;
+132                        Jump      = 0;
+133                        Branch    = 1;
+134                        ALUOp     = 2'b01;
+135                    end
+136        
+137                    // I-TYPE ALU
+138                    7'b0010011: begin
+139                        RegWrite  = 1;
+           <font color = "green">                ==></font>
+140                        ALUSrc    = 1;
+141                        Lui       = 0;
+142                        MemtoReg  = 2'b00;
+143                        Jump      = 0;
+144                        Branch    = 0;
+145                        ALUOp     = 2'b10;
+146                    end
+147        
+148                    // JAL
+149                    7'b1101111: begin
+150                        RegWrite  = 1;
+           <font color = "green">                ==></font>
+151                        ALUSrc    = 1; // PC= PC + imm ccurs in ALU and is sent to PC mux when Jump = 1
+152                        Lui       = 1;
+153                        MemtoReg  = 2'b10; // rd = PC + 4
+154                        Jump      = 1;
+155                        Branch    = 0;
+156                        ALUOp     = 2'b00;
+157                    end
+158                    // JALR
+159                    7'b1100111: begin
+160                        RegWrite  = 1;
+           <font color = "green">                ==></font>
+161                        ALUSrc    = 1; // PC = rs1 + imm occurs in ALU and is sent to PC mux when Jump = 1
+162                        Lui       = 0;
+163                        MemtoReg  = 2'b10; // rd = PC + 4
+164                        Jump      = 1;
+165                        Branch    = 0;
+166                        ALUOp     = 2'b00;
+167                    end
+168                    // LUI
+169                    7'b0110111: begin
+170                        RegWrite  = 1;
+           <font color = "green">                ==></font>
+171                        ALUSrc    = 0; 
+172                        Lui       =  1;
+173                        MemtoReg  = 2'b00; // ALU will be configured to pass imm directly to rd
+174                        Jump      = 0;
+175                        Branch    = 0;
+176                        ALUOp     = 2'b00;
+177                    end
+178                    // AUIPC
+179                    7'b0010111: begin
+180                        RegWrite  = 1;
+           <font color = "red">                ==></font>
+181                        ALUSrc    = 1;
+182                        Lui       = 1; 
+183                        MemtoReg  = 2'b00; // ALU will be configured to add imm to PC and pass result to rd
+184                        Jump      = 0;
+185                        Branch    = 0;
+186                        ALUOp     = 2'b00;
+187                    end
+188                    //CSR (CSSRW, CSRRS, CSRRC, CSRRWI, CSRRSI, CSRRCI)
+189                    7'b1110011: begin
+190                        if (funct3 == 3'b000) begin
+                           <font color = "green">-4-</font>  
+191                            RegWrite  = 0;
+192                            csr_en = 0;
+193                            csr_we = 0;
+194                            if (system_imm == 12'h302) begin
+                               <font color = "red">-5-</font>  
+195                                mret = 1;
+           <font color = "green">                        ==></font>
+196                            end
+                               MISSING_ELSE
+           <font color = "red">                    ==></font>
+197                        end else begin
+198                            RegWrite  = 1;
+           <font color = "green">                    ==></font>
+199                            csr_en = 1;
+200                            csr_we = 1;
+201                            mret = 0;
+202                        end
+203                        ALUSrc    = 0; 
+204                        Lui       = 0;
+205                        MemtoReg  = 2'b00; // ALU will be configured to pass old CSR value to rd
+206                        Jump      = 0;
+207                        Branch    = 0;
+208                        ALUOp     = 2'b00;
+209                    end
+210                    default: begin
+211                        RegWrite   = 0;
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>7'b0000011 </td>
+<td align=center>3'b000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0000011 </td>
+<td align=center>3'b001 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center>3'b100 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0000011 </td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0100011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0100011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b001 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0100011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0100011 </td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1101111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1100111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0010111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+234                case (ALUOp)
+                   <font color = "red">-1-</font>  
+235        
+236                    // ADD (lw, sw, JAL, JALR, LUI, AUIPC etc)
+237                    2'b00: begin 
+238                        ALUControl = 4'b0000;
+           <font color = "green">                ==></font>
+239                        Mul = 0;
+240                        M_ctrl = 0;
+241                    end  
+242        
+243                    // Branch use funct3 directly to determine the type of branch
+244                    2'b01: begin
+245                        ALUControl = {1'b1, funct3};
+           <font color = "green">                ==></font>
+246                        Mul = 0;
+247                        M_ctrl = 0;
+248                    end
+249                    // R-type / I-type ALU ops / MUL (M extension)
+250                    2'b10: begin
+251                        // Using same ALUControl for M-EXT Multiplier to reduce pipeline registers.
+252                        if (opcode == 7'b0010011) begin 
+                           <font color = "green">-2-</font>  
+253                            if (funct3 == 3'b101)
+                               <font color = "red">-3-</font>  
+254                                ALUControl = {funct7_5, funct3};
+           <font color = "red">                        ==></font>
+255                            else
+256                                ALUControl = {1'b0, funct3};
+           <font color = "green">                        ==></font>
+257                        Mul = 0;
+258                        M_ctrl = 0;
+259                        end
+260                        else if (opcode == 7'b0110011) begin
+                                <font color = "green">-4-</font>  
+261                            ALUControl = {funct7_5, funct3};
+           <font color = "green">                    ==></font>
+262                            Mul = funct7_0;
+263                            M_ctrl = funct3[0] | funct3[1];
+264                        end
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+265                    end
+266                    // Use funct7 bit 5 to distinguish between ADD/SUB
+267                    // Use funct7 bit 0 to distinguish between MUL and other R-type ops (M extension)
+268                    default: begin 
+269                        ALUControl = 4'b0000;
+           <font color = "red">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>2'b00 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b01 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>2'b10 </td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b10 </td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b10 </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>2'b10 </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_13">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_Control_Unit">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>
