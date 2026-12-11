@@ -1,0 +1,59 @@
+<Command name="schRTLInfo"  delimiter="."  >
+<RTLBlock >
+<RTLInfo   name="rx_CS_0"  type="2"  fileName="../Revital-X-SoC/src/peripherals/spi/spi_master_rx.sv"  >
+    <Seg beginLine="67"  endLine="124"  />
+  </RTLInfo>
+<Instance name="tb_soc_top_axi_lite_apb.dut.i_spi.u_spictrl.u_rxreg"  />
+</RTLBlock>
+<RTLBlock >
+<RTLInfo   name="state_1"  type="2"  fileName="../Revital-X-SoC/src/peripherals/spi/spi_master_controller.sv"  >
+    <Seg beginLine="231"  endLine="526"  />
+  </RTLInfo>
+<Instance name="tb_soc_top_axi_lite_apb.dut.i_spi.u_spictrl"  />
+</RTLBlock>
+<RTLBlock >
+<RTLInfo   name="CS_2"  type="2"  fileName="../Revital-X-SoC/src/peripherals/uart/uart_tx.sv"  >
+    <Seg beginLine="78"  endLine="157"  />
+  </RTLInfo>
+<Instance name="tb_soc_top_axi_lite_apb.dut.i_uart.uart_tx_i"  />
+</RTLBlock>
+<RTLBlock >
+<RTLInfo   name="CS_3"  type="2"  fileName="../Revital-X-SoC/src/peripherals/uart/uart_rx.sv"  >
+    <Seg beginLine="85"  endLine="166"  />
+  </RTLInfo>
+<Instance name="tb_soc_top_axi_lite_apb.dut.i_uart.uart_rx_i"  />
+</RTLBlock>
+<RTLBlock >
+<RTLInfo   name="state_4"  type="2"  fileName="../Revital-X-SoC/src/core/rtl/LSU_RVX.sv"  >
+    <Seg beginLine="96"  endLine="119"  />
+  </RTLInfo>
+<Instance name="tb_soc_top_axi_lite_apb.dut.corerv_i.core_i.lsu"  />
+</RTLBlock>
+<RTLBlock >
+<RTLInfo   name="state_q_5"  type="2"  fileName="../Revital-X-SoC/src/bridge/core2axi_lite.sv"  >
+    <Seg beginLine="74"  endLine="97"  />
+  </RTLInfo>
+<Instance name="tb_soc_top_axi_lite_apb.dut.corerv_i.i_obi_to_axi_lite"  />
+</RTLBlock>
+<RTLBlock >
+<RTLInfo   name="c_state_6"  type="2"  fileName="../Revital-X-SoC/src/peripherals/i2c/i2c_master_bit_ctrl.sv"  >
+    <Seg beginLine="268"  endLine="434"  />
+  </RTLInfo>
+<Instance name="tb_soc_top_axi_lite_apb.dut.i_i2c.byte_controller.bit_controller"  />
+</RTLBlock>
+<RTLBlock >
+<RTLInfo   name="c_state_7"  type="2"  fileName="../Revital-X-SoC/src/peripherals/i2c/i2c_master_byte_ctrl.sv"  >
+    <Seg beginLine="128"  endLine="203"  />
+  </RTLInfo>
+<Instance name="tb_soc_top_axi_lite_apb.dut.i_i2c.byte_controller"  />
+</RTLBlock>
+<RTLBlock >
+<RTLInfo   name="r_state_rx_8"  type="2"  fileName="../Revital-X-SoC/src/peripherals/spi/apb_spi_master.sv"  >
+    <Seg beginLine="118"  endLine="217"  />
+  </RTLInfo>
+<RTLInfo   name="r_state_tx_9"  type="2"  fileName="../Revital-X-SoC/src/peripherals/spi/apb_spi_master.sv"  >
+    <Seg beginLine="117"  endLine="176"  />
+  </RTLInfo>
+<Instance name="tb_soc_top_axi_lite_apb.dut.i_spi"  />
+</RTLBlock>
+</Command>

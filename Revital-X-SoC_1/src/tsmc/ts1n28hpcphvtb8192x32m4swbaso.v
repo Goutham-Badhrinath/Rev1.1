@@ -1,0 +1,1 @@
+/home/user1/1TOPS/Darshan/synthesis/Synthesis_32KB_SRAM_4KB_ROM/macro/32KB SRAM/ts1n28hpcphvtb8192x32m4swbaso_180a_tt1v25c.v
