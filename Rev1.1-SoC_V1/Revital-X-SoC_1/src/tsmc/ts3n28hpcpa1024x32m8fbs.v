@@ -1,0 +1,1 @@
+/home/user1/1TOPS/Darshan/synthesis/Synthesis_32KB_SRAM_4KB_ROM/macro/4KB ROM/ts3n28hpcpa1024x32m8fbs_130a_tt1v25c.v
